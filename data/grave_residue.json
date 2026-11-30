@@ -5,31 +5,31 @@
    "auto-corrected": {
     "grave_lemmas": 1,
     "grave_tokens": 1,
-    "lemmatized_tokens_in_this_class": 19136528,
+    "lemmatized_tokens_in_this_class": 19137219,
     "rate": 0.0
    },
    "manual": {
     "grave_lemmas": 0,
     "grave_tokens": 0,
-    "lemmatized_tokens_in_this_class": 5518606,
+    "lemmatized_tokens_in_this_class": 5518738,
     "rate": 0.0
    },
    "mixed-unassessed": {
     "grave_lemmas": 0,
     "grave_tokens": 0,
-    "lemmatized_tokens_in_this_class": 794731,
+    "lemmatized_tokens_in_this_class": 794730,
     "rate": 0.0
    },
    "not-ocr": {
     "grave_lemmas": 5,
     "grave_tokens": 55,
-    "lemmatized_tokens_in_this_class": 35307212,
+    "lemmatized_tokens_in_this_class": 35307226,
     "rate": 2e-06
    },
    "raw-ocr": {
     "grave_lemmas": 0,
     "grave_tokens": 0,
-    "lemmatized_tokens_in_this_class": 2423283,
+    "lemmatized_tokens_in_this_class": 2423347,
     "rate": 0.0
    }
   },
@@ -117,7 +117,7 @@
  "headword_backed": {
   "control": {
    "grave_lemmas_le_10_tokens_backed": 0.0,
-   "non_grave_lemmas_le_10_tokens_backed": 0.677,
+   "non_grave_lemmas_le_10_tokens_backed": 0.6771,
    "what": "the same test on lemmas that carry no grave, at the same rarity, because rare lemmas are rare in dictionaries too"
   },
   "excluded_sources": {
@@ -204,7 +204,7 @@
   "lemmas": 0,
   "tokens": 0
  },
- "share_of_lemmatized_corpus": 8.864e-07,
+ "share_of_lemmatized_corpus": 8.863e-07,
  "source": "data/work_lemma_counts.tsv.gz, plus the `correction` column of data/corpus_catalog.tsv for the by_correction_status block",
  "superseded": {
   "measured_the_old_way_tokens": 23,

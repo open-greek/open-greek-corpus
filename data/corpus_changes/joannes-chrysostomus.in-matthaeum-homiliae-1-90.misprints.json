@@ -1,0 +1,24 @@
+{
+ "date": "2026-11-24",
+ "edition": "qwen36-pg57",
+ "issues": [],
+ "misprints": [
+  {
+   "corpus": "προσῆλθον",
+   "locus": "pg58_0196.1",
+   "page": "p. 196 of the scan, scan https://archive.org/download/patrologiae_cursus_completus_gr_vol_058_chrysostom_matthew_homilies_2/page/n195.jpg, box 1912,643,2091,742 and 386,721,617,822 (pixels of the page image: left, top, right, bottom)",
+   "print": "προσῆλθυν",
+   "reason": "the page prints υ for ο (προσῆλθον)"
+  },
+  {
+   "corpus": "οὐκ ἔστιν",
+   "locus": "pg58_0268.5",
+   "page": "p. 268 of the scan, scan https://archive.org/download/patrologiae_cursus_completus_gr_vol_058_chrysostom_matthew_homilies_2/page/n267.jpg, box 3787,5369,3866,5470 and 2210,5444,2364,5555 (pixels of the page image: left, top, right, bottom)",
+   "print": "οὐ ἔστιν",
+   "reason": "the page leaves out κ (οὐκ ἔστιν)"
+  }
+ ],
+ "misprints_note": "Each entry is a word of the printed edition that the page misprints. The corpus text reads `corpus` in the passage `locus`; the page image and the boxes on it that `page` gives print `print`. `reason` says why the printed form is a misprint.",
+ "source_urn": "joannes-chrysostomus.in-matthaeum-homiliae-1-90",
+ "what": "Words the corpus corrects where the printed edition has an evident misprint"
+}
