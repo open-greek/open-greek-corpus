@@ -11,8 +11,8 @@
  "by_edition": [
   {
    "edition": "migne-ocr-qwen36",
-   "rate": 0.000985,
-   "tokens": 11331
+   "rate": 0.000981,
+   "tokens": 11291
   },
   {
    "edition": "cgpg",
@@ -22,17 +22,17 @@
   {
    "edition": "1st1K-grc1",
    "rate": 0.000378,
-   "tokens": 7710
+   "tokens": 7709
   },
   {
    "edition": "qwen36-eustathius-iliad-stallbaum",
-   "rate": 0.001034,
-   "tokens": 1106
+   "rate": 0.001033,
+   "tokens": 1105
   },
   {
    "edition": "eustathius-odyssey-stallbaum-qwen36-pagekey",
-   "rate": 0.001827,
-   "tokens": 986
+   "rate": 0.001823,
+   "tokens": 984
   },
   {
    "edition": "opp-grc1",
@@ -61,13 +61,13 @@
   },
   {
    "edition": "qwen36-pg57",
-   "rate": 0.000992,
-   "tokens": 312
+   "rate": 0.000985,
+   "tokens": 310
   },
   {
    "edition": "qwen36-mansi_ephesus_t5",
-   "rate": 0.004625,
-   "tokens": 290
+   "rate": 0.004609,
+   "tokens": 289
   },
   {
    "edition": "qwen36-scholia_aeschylum_depauw_stanley-singlecol",
@@ -86,8 +86,8 @@
   },
   {
    "edition": "qwen36-etym-gudianum-sturz-bsb",
-   "rate": 0.00073,
-   "tokens": 236
+   "rate": 0.000721,
+   "tokens": 233
   },
   {
    "edition": "qwen36-isidorus_scholasticus_anthol_didot",
@@ -106,8 +106,8 @@
   },
   {
    "edition": "qwen36-nausiphanes_diels_fvs2",
-   "rate": 0.000865,
-   "tokens": 192
+   "rate": 0.000842,
+   "tokens": 187
   },
   {
    "edition": "qwen36-hierocl_aureum_mullach_fpg1",
@@ -137,14 +137,14 @@
  ],
  "by_source": [
   {
-   "rate": 0.00095,
+   "rate": 0.000947,
    "source": "ocr",
-   "tokens": 23557
+   "tokens": 23489
   },
   {
    "rate": 0.000395,
    "source": "first1k",
-   "tokens": 8638
+   "tokens": 8637
   },
   {
    "rate": 0.001914,
@@ -193,7 +193,7 @@
   }
  ],
  "counting_basis": "Greek regex runs in the checked frequency projection: shared collated attestations count once; unresolved, damaged, restored, and incomplete readings are excluded where explicit lexical eligibility is supplied",
- "forms": 25668,
+ "forms": 25611,
  "issue": "open-greek/open-greek-corpus#31",
  "largest_forms": [
   {
@@ -230,7 +230,7 @@
      "form": "τᾶλλα"
     },
     "crasis": {
-     "attested": 32,
+     "attested": 27,
      "form": "τἀλλα"
     },
     "dropped": {
@@ -244,7 +244,7 @@
    "form": "ἂρα",
    "shapes": {
     "acute": {
-     "attested": 45943,
+     "attested": 45944,
      "form": "ἄρα"
     },
     "circumflex": {
@@ -420,7 +420,7 @@
    "form": "ἳνα",
    "shapes": {
     "acute": {
-     "attested": 68013,
+     "attested": 68015,
      "form": "ἵνα"
     },
     "circumflex": {
@@ -564,7 +564,7 @@
      "form": "ἠ̓δὲ"
     },
     "dropped": {
-     "attested": 1206,
+     "attested": 1207,
      "form": "ἠδὲ"
     }
    },
@@ -574,7 +574,7 @@
    "form": "ἒστιν",
    "shapes": {
     "acute": {
-     "attested": 36080,
+     "attested": 36081,
      "form": "ἔστιν"
     },
     "circumflex": {
@@ -692,7 +692,7 @@
      "form": "ᾶπὸ"
     },
     "crasis": {
-     "attested": 178481,
+     "attested": 178485,
      "form": "ἀπὸ"
     },
     "dropped": {
@@ -1048,7 +1048,7 @@
      "form": "τὀῦ"
     },
     "dropped": {
-     "attested": 968292,
+     "attested": 968294,
      "form": "τοῦ"
     }
    },
@@ -1058,7 +1058,7 @@
    "form": "ἒστι",
    "shapes": {
     "acute": {
-     "attested": 45321,
+     "attested": 45323,
      "form": "ἔστι"
     },
     "circumflex": {
@@ -1070,7 +1070,7 @@
      "form": "ἐ̓στι"
     },
     "dropped": {
-     "attested": 97004,
+     "attested": 97006,
      "form": "ἐστι"
     }
    },
@@ -1132,7 +1132,7 @@
      "form": "τᾶμὰ"
     },
     "crasis": {
-     "attested": 256,
+     "attested": 255,
      "form": "τἀμὰ"
     },
     "dropped": {
@@ -1344,7 +1344,7 @@
    "form": "ἂνθρωπον",
    "shapes": {
     "acute": {
-     "attested": 14542,
+     "attested": 14543,
      "form": "ἄνθρωπον"
     },
     "circumflex": {
@@ -1652,7 +1652,7 @@
    "form": "ἲδιον",
    "shapes": {
     "acute": {
-     "attested": 10601,
+     "attested": 10602,
      "form": "ἴδιον"
     },
     "circumflex": {
@@ -1814,7 +1814,7 @@
      "form": "αῦτοῦ"
     },
     "crasis": {
-     "attested": 191113,
+     "attested": 191115,
      "form": "αὐτοῦ"
     },
     "dropped": {
@@ -1828,7 +1828,7 @@
    "form": "ἂπειρον",
    "shapes": {
     "acute": {
-     "attested": 7384,
+     "attested": 7385,
      "form": "ἄπειρον"
     },
     "circumflex": {
@@ -1850,7 +1850,7 @@
    "form": "ἃγιον",
    "shapes": {
     "acute": {
-     "attested": 6173,
+     "attested": 6174,
      "form": "ἅγιον"
     },
     "circumflex": {
@@ -2122,7 +2122,7 @@
      "form": "τᾶνδρὸς"
     },
     "crasis": {
-     "attested": 262,
+     "attested": 264,
      "form": "τἀνδρὸς"
     },
     "dropped": {
@@ -2290,7 +2290,7 @@
    "form": "Ἓλληνας",
    "shapes": {
     "acute": {
-     "attested": 2891,
+     "attested": 2892,
      "form": "Ἕλληνας"
     },
     "circumflex": {
@@ -2448,7 +2448,7 @@
      "form": "εἴναι"
     },
     "circumflex": {
-     "attested": 180541,
+     "attested": 180544,
      "form": "εἶναι"
     },
     "crasis": {
@@ -2620,7 +2620,7 @@
    "form": "αἲτιον",
    "shapes": {
     "acute": {
-     "attested": 10510,
+     "attested": 10511,
      "form": "αἴτιον"
     },
     "circumflex": {
@@ -2672,7 +2672,7 @@
      "form": "τᾶλλὰ"
     },
     "crasis": {
-     "attested": 4,
+     "attested": 3,
      "form": "τἀλλὰ"
     },
     "dropped": {
@@ -3082,7 +3082,7 @@
    "form": "ἓκαστος",
    "shapes": {
     "acute": {
-     "attested": 7665,
+     "attested": 7666,
      "form": "ἕκαστος"
     },
     "circumflex": {
@@ -4432,7 +4432,7 @@
      "form": "τᾶναγκαῖα"
     },
     "crasis": {
-     "attested": 62,
+     "attested": 63,
      "form": "τἀναγκαῖα"
     },
     "dropped": {
@@ -4598,19 +4598,19 @@
   }
  ],
  "repair_reach": {
-  "tokens_with_exactly_one": 8775,
-  "tokens_with_more_than_one_attested_shape": 14692,
-  "tokens_with_none": 17954
+  "tokens_with_exactly_one": 8780,
+  "tokens_with_more_than_one_attested_shape": 14680,
+  "tokens_with_none": 17892
  },
- "served_tokens": 65272173,
- "share": 0.000635,
+ "served_tokens": 65272413,
+ "share": 0.000634,
  "skeleton_class": {
-  "accent_only_forms": 2659,
-  "accent_only_tokens": 7989,
+  "accent_only_forms": 2658,
+  "accent_only_tokens": 7988,
   "base": {
    "excludes": "OCR sources, and every flagged form, so an illegal form cannot vote on the legal one",
-   "forms": 1160590,
-   "tokens": 36120652
+   "forms": 1160589,
+   "tokens": 36120654
   },
   "decided": [
    {
@@ -9958,13 +9958,13 @@
     "tokens": 4
    }
   ],
-  "decided_forms_total": 3560,
+  "decided_forms_total": 3558,
   "decided_is_a_sample": "the 400 largest by flagged tokens, of decided_forms_total. The tranche sheets are emitted from the full list; a sheet built from this sample truncates the pass, which is how the 2026-08-10 third-party apply missed 418 eligible forms.",
-  "marks_moved_tokens": 1897,
+  "marks_moved_tokens": 1896,
   "page_diffusion": {
-   "distinct_scan_pages": 15225,
+   "distinct_scan_pages": 15215,
    "reading": "a re-OCR reaches a few percent of this class; it is spread thin, not concentrated on bad pages",
-   "tokens_on_the_densest_500_pages": 3511
+   "tokens_on_the_densest_500_pages": 3468
   },
   "params": {
    "dominant_share": 0.9,
@@ -9979,29 +9979,29 @@
    {
     "bucket": "below 0.70",
     "forms": 687,
-    "tokens": 3136
+    "tokens": 3132
    },
    {
     "bucket": "class thinner than 20",
-    "forms": 3954,
-    "tokens": 6243
+    "forms": 3952,
+    "tokens": 6238
    },
    {
     "bucket": "dominant >= 0.9",
-    "forms": 3560,
-    "tokens": 9886
+    "forms": 3558,
+    "tokens": 9884
    },
    {
     "bucket": "no clean sibling",
-    "forms": 16673,
-    "tokens": 19431
+    "forms": 16620,
+    "tokens": 19373
    }
   ],
   "what": "for each flagged form, which clean Greek word has its letters. Grouped on the letter skeleton with every combining mark stripped, counted over the non-OCR corpus only, with a grave on the last nucleus read as an acute because that alternation is positional.",
   "why_this_and_not_the_four_shapes": "the block above is still true: no mechanical reshaping of the accent is right for a majority. That is a fact about those four shapes, not about the class. Asking which word it is decides half the mass and gets every counterexample above right, including that ἐπεὶδὴ is ἐπειδή, where the grave is dropped rather than moved."
  },
- "surface_served_tokens": 65554848,
- "tokens": 41421,
+ "surface_served_tokens": 65555088,
+ "tokens": 41352,
  "what": "served tokens carrying a grave on a syllable that is not the ultima, partitioned by source, edition and by what a repair could be pointed at",
- "works_touched": 1648
+ "works_touched": 1647
 }
