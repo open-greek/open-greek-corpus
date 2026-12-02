@@ -224,10 +224,10 @@
   "data/corpus_secondary/zeno-philosophy.testimonia.jsonl": 9
  },
  "candidates": 2239,
- "clean_second_copies": 712,
- "clean_second_copies_served": 206,
- "clean_second_copies_served_tokens": 60296,
- "clean_second_copies_tokens": 228964,
+ "clean_second_copies": 711,
+ "clean_second_copies_served": 205,
+ "clean_second_copies_served_tokens": 59876,
+ "clean_second_copies_tokens": 228544,
  "duplicate_runs": {
   "detail": [
    {
@@ -571,8 +571,8 @@
  "files_scanned": 4500,
  "issue": "open-greek/open-greek-corpus#33",
  "method": "bigram containment over min(|a|,|b|), which ignores reading order; the shed in carve_cgpg_volume.py uses difflib similarity, which a column-reordered second read defeats (PG118 loci 22 and 24 scored 0.482 there and 0.841 here)",
- "overlapping_not_copies": 1527,
- "overlapping_not_copies_tokens": 652317,
+ "overlapping_not_copies": 1528,
+ "overlapping_not_copies_tokens": 652722,
  "pairs": [
   {
    "bigram_coverage_a": 0.9808,
@@ -8109,59 +8109,6 @@
    "words_b": 227
   },
   {
-   "bigram_coverage_a": 0.4558,
-   "bigram_coverage_b": 0.8639,
-   "bigrams_a": 362,
-   "bigrams_b": 191,
-   "containment": 0.8639,
-   "file": "data/corpus/oenopides.testimonia.jsonl",
-   "locus_a": "nausiphanes_diels_fvs2_0257",
-   "locus_b": "anaxagoras_diels_vs1_0247",
-   "ordered_overlap": {
-    "matched_tokens": 180,
-    "span_a": [
-     191,
-     389
-    ],
-    "span_b": [
-     0,
-     197
-    ],
-    "tokens_a": 389,
-    "tokens_b": 197,
-    "unmatched_tokens_a": 209,
-    "unmatched_tokens_b": 17
-   },
-   "partial_overlap": true,
-   "same_item": false,
-   "served": true,
-   "tokens_b": 197,
-   "unique_runs_if_a_dropped": [
-    "χιος αστρολογος ανεθηκεν",
-    "χαλκουν γραμματειον εγγραφας",
-    "ενος δεοντων εξηκοντα ετων φησας",
-    "τουτον οτι μετων",
-    "λευκονοευς αστρολογος ανεστησε στηλας",
-    "ηλιου τροπας κατεγραψατο",
-    "εφατο αυτον ενος δεοντα εικοσιν ετων",
-    "εξηκοντα ενος δεοναι",
-    "ουν καλουμενων πυθαγορειων φασι τινες οδον",
-    "κυκλον φερεσθαι ποτε φασιν οιον ουν διακεκαυθαι",
-    "τοιουτον αλλο πεπονθεναι παθος υπο",
-    "χιος οτι προτερον",
-    "τουτου γαλακτος εφερετο",
-    "θυεστεια δειπνα απεστραφη",
-    "εναντιαν τουτω πεποιηται περιφοραν ην νυν περιγραφει",
-    "δοθειση ευθυγραμμω γωνια"
-   ],
-   "unique_runs_if_b_dropped": [
-    "τηι δοθεισηι ευθειαι",
-    "αυτηι σημειωι τηι δοθεισηι ευθυγραμμωι γωνιαι"
-   ],
-   "words_absent_from_a": 17,
-   "words_b": 197
-  },
-  {
    "bigram_coverage_a": 0.8639,
    "bigram_coverage_b": 0.8639,
    "bigrams_a": 191,
@@ -8226,6 +8173,59 @@
    "unique_runs_if_b_dropped": [],
    "words_absent_from_a": 22,
    "words_b": 322
+  },
+  {
+   "bigram_coverage_a": 0.4543,
+   "bigram_coverage_b": 0.8632,
+   "bigrams_a": 361,
+   "bigrams_b": 190,
+   "containment": 0.8632,
+   "file": "data/corpus/oenopides.testimonia.jsonl",
+   "locus_a": "nausiphanes_diels_fvs2_0257",
+   "locus_b": "anaxagoras_diels_vs1_0247",
+   "ordered_overlap": {
+    "matched_tokens": 179,
+    "span_a": [
+     191,
+     388
+    ],
+    "span_b": [
+     0,
+     196
+    ],
+    "tokens_a": 388,
+    "tokens_b": 196,
+    "unmatched_tokens_a": 209,
+    "unmatched_tokens_b": 17
+   },
+   "partial_overlap": true,
+   "same_item": false,
+   "served": true,
+   "tokens_b": 196,
+   "unique_runs_if_a_dropped": [
+    "χιος αστρολογος ανεθηκεν",
+    "χαλκουν γραμματειον εγγραφας",
+    "ενος δεοντων εξηκοντα ετων φησας",
+    "τουτον οτι μετων",
+    "λευκονοευς αστρολογος ανεστησε στηλας",
+    "ηλιου τροπας κατεγραψατο",
+    "εφατο αυτον ενος δεοντα εικοσιν ετων",
+    "εξηκοντα ενος δεοναι",
+    "ουν καλουμενων πυθαγορειων φασι τινες οδον",
+    "κυκλον φερεσθαι ποτε φασιν οιον ουν διακεκαυθαι",
+    "τοιουτον αλλο πεπονθεναι παθος υπο",
+    "χιος οτι προτερον",
+    "τουτου γαλακτος εφερετο",
+    "θυεστεια δειπνα απεστραφη",
+    "εναντιαν τουτω πεποιηται περιφοραν ην νυν περιγραφει",
+    "δοθειση ευθυγραμμω γωνια"
+   ],
+   "unique_runs_if_b_dropped": [
+    "τηι δοθεισηι ευθειαι",
+    "αυτηι σημειωι τηι δοθεισηι ευθυγραμμωι γωνιαι"
+   ],
+   "words_absent_from_a": 17,
+   "words_b": 196
   },
   {
    "bigram_coverage_a": 0.8631,
@@ -11224,9 +11224,9 @@
    "words_b": 258
   },
   {
-   "bigram_coverage_a": 0.5754,
+   "bigram_coverage_a": 0.5767,
    "bigram_coverage_b": 0.8396,
-   "bigrams_a": 464,
+   "bigrams_a": 463,
    "bigrams_b": 318,
    "containment": 0.8396,
    "file": "data/corpus/democritus-philosophy.testimonia.jsonl",
@@ -11236,15 +11236,15 @@
     "matched_tokens": 236,
     "span_a": [
      58,
-     475
+     474
     ],
     "span_b": [
      0,
      258
     ],
-    "tokens_a": 475,
+    "tokens_a": 474,
     "tokens_b": 325,
-    "unmatched_tokens_a": 239,
+    "unmatched_tokens_a": 238,
     "unmatched_tokens_b": 89
    },
    "partial_overlap": true,
@@ -13281,9 +13281,9 @@
   },
   {
    "bigram_coverage_a": 0.8244,
-   "bigram_coverage_b": 0.8157,
+   "bigram_coverage_b": 0.8182,
    "bigrams_a": 655,
-   "bigrams_b": 662,
+   "bigrams_b": 660,
    "containment": 0.8244,
    "file": "data/corpus/eustathius-philol.commentarii-ad-homeri-iliadem.jsonl",
    "locus_a": "commentariiadho01eust_0302",
@@ -13296,25 +13296,25 @@
     ],
     "span_b": [
      0,
-     713
+     711
     ],
     "tokens_a": 708,
-    "tokens_b": 713,
+    "tokens_b": 711,
     "unmatched_tokens_a": 64,
-    "unmatched_tokens_b": 69
+    "unmatched_tokens_b": 67
    },
    "page_offset": 2,
    "partial_overlap": false,
    "same_item": true,
    "served": true,
-   "tokens_b": 713,
+   "tokens_b": 711,
    "unique_runs_if_a_dropped": [],
    "unique_runs_if_b_dropped": [
     "μη εκφωνηθεν τος",
     "ομηρον μηι νες"
    ],
    "words_absent_from_a": 59,
-   "words_b": 713
+   "words_b": 711
   },
   {
    "bigram_coverage_a": 0.8054,
@@ -16124,6 +16124,48 @@
    "words_b": 223
   },
   {
+   "bigram_coverage_a": 0.8024,
+   "bigram_coverage_b": 0.6161,
+   "bigrams_a": 248,
+   "bigrams_b": 323,
+   "containment": 0.8024,
+   "file": "data/corpus/zeno-philosophy.testimonia.jsonl",
+   "locus_a": "nausiphanes_diels_fvs2_0147",
+   "locus_b": "anaxagoras_diels_vs1_0142",
+   "ordered_overlap": {
+    "matched_tokens": 229,
+    "span_a": [
+     0,
+     257
+    ],
+    "span_b": [
+     27,
+     285
+    ],
+    "tokens_a": 257,
+    "tokens_b": 332,
+    "unmatched_tokens_a": 28,
+    "unmatched_tokens_b": 103
+   },
+   "partial_overlap": true,
+   "same_item": false,
+   "served": true,
+   "tokens_b": 332,
+   "unique_runs_if_a_dropped": [],
+   "unique_runs_if_b_dropped": [
+    "θαλασσης παιδας φασι παρμενιδης",
+    "μεταμορφωθεντων υπο διος",
+    "ανθρωπους λιες φασιν αρμενιδας αλλ ωγε παντοθεν ισος κτλ",
+    "τωι τυραννοκτονωι παθων",
+    "μειζονων κατ ισον ηρακλειτωι",
+    "ελεαν φωκαεων ουσαν αποικιαν",
+    "πατριδα πολιν ευτελη",
+    "μονον ανδρας αγαθους τρεφειν επισταμενην ηγαπησε μαλλον"
+   ],
+   "words_absent_from_a": 79,
+   "words_b": 332
+  },
+  {
    "bigram_coverage_a": 0.797,
    "bigram_coverage_b": 0.8018,
    "bigrams_a": 330,
@@ -17773,48 +17815,6 @@
    "words_b": 237
   },
   {
-   "bigram_coverage_a": 0.7912,
-   "bigram_coverage_b": 0.6099,
-   "bigrams_a": 249,
-   "bigrams_b": 323,
-   "containment": 0.7912,
-   "file": "data/corpus/zeno-philosophy.testimonia.jsonl",
-   "locus_a": "nausiphanes_diels_fvs2_0147",
-   "locus_b": "anaxagoras_diels_vs1_0142",
-   "ordered_overlap": {
-    "matched_tokens": 228,
-    "span_a": [
-     0,
-     258
-    ],
-    "span_b": [
-     27,
-     285
-    ],
-    "tokens_a": 258,
-    "tokens_b": 332,
-    "unmatched_tokens_a": 30,
-    "unmatched_tokens_b": 104
-   },
-   "partial_overlap": false,
-   "same_item": false,
-   "served": true,
-   "tokens_b": 332,
-   "unique_runs_if_a_dropped": [],
-   "unique_runs_if_b_dropped": [
-    "θαλασσης παιδας φασι παρμενιδης",
-    "μεταμορφωθεντων υπο διος",
-    "ανθρωπους λιες φασιν αρμενιδας αλλ ωγε παντοθεν ισος κτλ",
-    "τωι τυραννοκτονωι παθων",
-    "μειζονων κατ ισον ηρακλειτωι",
-    "ελεαν φωκαεων ουσαν αποικιαν",
-    "πατριδα πολιν ευτελη",
-    "μονον ανδρας αγαθους τρεφειν επισταμενην ηγαπησε μαλλον"
-   ],
-   "words_absent_from_a": 80,
-   "words_b": 332
-  },
-  {
    "bigram_coverage_a": 0.791,
    "bigram_coverage_b": 0.791,
    "bigrams_a": 177,
@@ -18155,6 +18155,47 @@
    ],
    "words_absent_from_a": 33,
    "words_b": 368
+  },
+  {
+   "bigram_coverage_a": 0.7889,
+   "bigram_coverage_b": 0.7255,
+   "bigrams_a": 469,
+   "bigrams_b": 510,
+   "containment": 0.7889,
+   "file": "data/corpus/xenophanes.testimonia.jsonl",
+   "locus_a": "nausiphanes_diels_fvs2_0062",
+   "locus_b": "anaxagoras_diels_vs1_0056",
+   "ordered_overlap": {
+    "matched_tokens": 421,
+    "span_a": [
+     49,
+     501
+    ],
+    "span_b": [
+     1,
+     463
+    ],
+    "tokens_a": 501,
+    "tokens_b": 541,
+    "unmatched_tokens_a": 80,
+    "unmatched_tokens_b": 120
+   },
+   "partial_overlap": false,
+   "same_item": false,
+   "served": true,
+   "tokens_b": 541,
+   "unique_runs_if_a_dropped": [
+    "απτα φη τοιυ",
+    "καλ πηλα γυγνομενα"
+   ],
+   "unique_runs_if_b_dropped": [
+    "αττα πη τοτε",
+    "παντα εσθ οσα φυοντ ηδε γινονται",
+    "ετερον μεταβαλλειν ωστε",
+    "ταυτω μενειν λεγη"
+   ],
+   "words_absent_from_a": 58,
+   "words_b": 541
   },
   {
    "bigram_coverage_a": 0.7888,
@@ -18818,47 +18859,6 @@
    ],
    "words_absent_from_a": 22,
    "words_b": 186
-  },
-  {
-   "bigram_coverage_a": 0.783,
-   "bigram_coverage_b": 0.7216,
-   "bigrams_a": 470,
-   "bigrams_b": 510,
-   "containment": 0.783,
-   "file": "data/corpus/xenophanes.testimonia.jsonl",
-   "locus_a": "nausiphanes_diels_fvs2_0062",
-   "locus_b": "anaxagoras_diels_vs1_0056",
-   "ordered_overlap": {
-    "matched_tokens": 420,
-    "span_a": [
-     49,
-     502
-    ],
-    "span_b": [
-     1,
-     463
-    ],
-    "tokens_a": 502,
-    "tokens_b": 541,
-    "unmatched_tokens_a": 82,
-    "unmatched_tokens_b": 121
-   },
-   "partial_overlap": false,
-   "same_item": false,
-   "served": true,
-   "tokens_b": 541,
-   "unique_runs_if_a_dropped": [
-    "απτα φη τοιυ",
-    "καλ πηλα γυγνομενα"
-   ],
-   "unique_runs_if_b_dropped": [
-    "αττα πη τοτε",
-    "παντα εσθ οσα φυοντ ηδε γινονται",
-    "ετερον μεταβαλλειν ωστε",
-    "ταυτω μενειν λεγη"
-   ],
-   "words_absent_from_a": 59,
-   "words_b": 541
   },
   {
    "bigram_coverage_a": 0.783,
@@ -22176,9 +22176,9 @@
    "words_b": 244
   },
   {
-   "bigram_coverage_a": 0.6647,
+   "bigram_coverage_a": 0.6686,
    "bigram_coverage_b": 0.7667,
-   "bigrams_a": 173,
+   "bigrams_a": 172,
    "bigrams_b": 150,
    "containment": 0.7667,
    "file": "data/corpus/democritus-philosophy.testimonia.jsonl",
@@ -22187,16 +22187,16 @@
    "ordered_overlap": {
     "matched_tokens": 135,
     "span_a": [
-     41,
-     185
+     40,
+     184
     ],
     "span_b": [
      1,
      151
     ],
-    "tokens_a": 185,
+    "tokens_a": 184,
     "tokens_b": 163,
-    "unmatched_tokens_a": 50,
+    "unmatched_tokens_a": 49,
     "unmatched_tokens_b": 28
    },
    "partial_overlap": false,
@@ -22206,7 +22206,7 @@
    "unique_runs_if_a_dropped": [
     "παλιν φησιν ετεη",
     "νυν οτι οιον εκαστον εστιν",
-    "ουκ εστιν ου συνιεμεν πολλαχη δ ηλωται",
+    "ουκ εστιν ου συνιεμεν πολλαχη δεδηλωται",
     "φιλοσοφων τιθεασιν αυτην"
    ],
    "unique_runs_if_b_dropped": [],
@@ -23516,9 +23516,9 @@
    "words_b": 485
   },
   {
-   "bigram_coverage_a": 0.3806,
+   "bigram_coverage_a": 0.3816,
    "bigram_coverage_b": 0.7592,
-   "bigrams_a": 381,
+   "bigrams_a": 380,
    "bigrams_b": 191,
    "containment": 0.7592,
    "file": "data/corpus/hippocrates.testimonia.jsonl",
@@ -23534,9 +23534,9 @@
      0,
      203
     ],
-    "tokens_a": 400,
+    "tokens_a": 399,
     "tokens_b": 203,
-    "unmatched_tokens_a": 241,
+    "unmatched_tokens_a": 240,
     "unmatched_tokens_b": 44
    },
    "partial_overlap": false,
@@ -23552,7 +23552,7 @@
     "τροπον εδοξαν αποδοθηναι παντων",
     "επενοησεν οτι εαν ευρεθη δυο ευθειων γραμμων",
     "μειζων της ελασσονος",
-    "διπ ια δυο μεσας αναλογον λαβειν",
+    "διπλασια δυο μεσας αναλογον λαβειν",
     "συνεχη αναλογιαι διπλασιασθησεται",
     "ετερον ουχ ελασσον απορημα κατεστρεψεν",
     "καλουμενων πυθαγορειων ενα",
@@ -26601,9 +26601,9 @@
    "words_b": 294
   },
   {
-   "bigram_coverage_a": 0.7357,
+   "bigram_coverage_a": 0.7389,
    "bigram_coverage_b": 0.7455,
-   "bigrams_a": 227,
+   "bigrams_a": 226,
    "bigrams_b": 224,
    "containment": 0.7455,
    "file": "data/corpus/geoponica.geoponica.jsonl",
@@ -26613,15 +26613,15 @@
     "matched_tokens": 200,
     "span_a": [
      0,
-     233
+     232
     ],
     "span_b": [
      0,
      230
     ],
-    "tokens_a": 233,
+    "tokens_a": 232,
     "tokens_b": 230,
-    "unmatched_tokens_a": 33,
+    "unmatched_tokens_a": 32,
     "unmatched_tokens_b": 30
    },
    "page_offset": 2,
@@ -26629,9 +26629,7 @@
    "same_item": true,
    "served": true,
    "tokens_b": 230,
-   "unique_runs_if_a_dropped": [
-    "σκορπι ηκτους ιατρων"
-   ],
+   "unique_runs_if_a_dropped": [],
    "unique_runs_if_b_dropped": [],
    "words_absent_from_a": 27,
    "words_b": 230
@@ -28822,6 +28820,44 @@
   },
   {
    "bigram_coverage_a": 0.7372,
+   "bigram_coverage_b": 0.7225,
+   "bigrams_a": 392,
+   "bigrams_b": 400,
+   "containment": 0.7372,
+   "file": "data/corpus/himerius.declamationes-et-orationes.jsonl",
+   "locus_a": "himerius_dubner_didot_0257",
+   "locus_b": "himerius_dubner_didot_0273",
+   "ordered_overlap": {
+    "matched_tokens": 354,
+    "span_a": [
+     0,
+     410
+    ],
+    "span_b": [
+     0,
+     417
+    ],
+    "tokens_a": 410,
+    "tokens_b": 417,
+    "unmatched_tokens_a": 56,
+    "unmatched_tokens_b": 63
+   },
+   "page_offset": 16,
+   "partial_overlap": false,
+   "same_item": true,
+   "served": true,
+   "tokens_b": 417,
+   "unique_runs_if_a_dropped": [
+    "πεισας διταλαντω μισθω"
+   ],
+   "unique_runs_if_b_dropped": [
+    "λ λ ι α ν"
+   ],
+   "words_absent_from_a": 52,
+   "words_b": 417
+  },
+  {
+   "bigram_coverage_a": 0.7372,
    "bigram_coverage_b": 0.6886,
    "bigrams_a": 156,
    "bigrams_b": 167,
@@ -29325,42 +29361,6 @@
    ],
    "words_absent_from_a": 85,
    "words_b": 713
-  },
-  {
-   "bigram_coverage_a": 0.7354,
-   "bigram_coverage_b": 0.7225,
-   "bigrams_a": 393,
-   "bigrams_b": 400,
-   "containment": 0.7354,
-   "file": "data/corpus/himerius.declamationes-et-orationes.jsonl",
-   "locus_a": "himerius_dubner_didot_0257",
-   "locus_b": "himerius_dubner_didot_0273",
-   "ordered_overlap": {
-    "matched_tokens": 354,
-    "span_a": [
-     0,
-     411
-    ],
-    "span_b": [
-     0,
-     417
-    ],
-    "tokens_a": 411,
-    "tokens_b": 417,
-    "unmatched_tokens_a": 57,
-    "unmatched_tokens_b": 63
-   },
-   "page_offset": 16,
-   "partial_overlap": false,
-   "same_item": true,
-   "served": true,
-   "tokens_b": 417,
-   "unique_runs_if_a_dropped": [],
-   "unique_runs_if_b_dropped": [
-    "λ λ ι α ν"
-   ],
-   "words_absent_from_a": 52,
-   "words_b": 417
   },
   {
    "bigram_coverage_a": 0.7351,
@@ -43316,9 +43316,9 @@
   },
   {
    "bigram_coverage_a": 0.684,
-   "bigram_coverage_b": 0.6064,
+   "bigram_coverage_b": 0.6085,
    "bigrams_a": 250,
-   "bigrams_b": 282,
+   "bigrams_b": 281,
    "containment": 0.684,
    "file": "data/corpus/nausiphanes.testimonia.jsonl",
    "locus_a": "nausiphanes_diels_fvs2_0502",
@@ -43330,18 +43330,18 @@
      209
     ],
     "span_b": [
-     85,
-     292
+     83,
+     290
     ],
     "tokens_a": 257,
-    "tokens_b": 293,
+    "tokens_b": 291,
     "unmatched_tokens_a": 65,
-    "unmatched_tokens_b": 101
+    "unmatched_tokens_b": 99
    },
    "partial_overlap": false,
    "same_item": false,
    "served": true,
-   "tokens_b": 293,
+   "tokens_b": 291,
    "unique_runs_if_a_dropped": [
     "ρητορικην εξιν εχειν κατα το ειρη μενον φησει τις καν μηδεποτε ρητορευση",
     "το μη προσιεναι",
@@ -43357,8 +43357,8 @@
     "φιλοσοφειν ετων υπαρχοντα δυοκαιδεκα",
     "πυρρωνος ιακουστην εχθραν πολλους"
    ],
-   "words_absent_from_a": 57,
-   "words_b": 293
+   "words_absent_from_a": 55,
+   "words_b": 291
   },
   {
    "bigram_coverage_a": 0.6457,
@@ -53117,6 +53117,40 @@
    "words_b": 719
   },
   {
+   "bigram_coverage_a": 0.6389,
+   "bigram_coverage_b": 0.6504,
+   "bigrams_a": 396,
+   "bigrams_b": 389,
+   "containment": 0.6504,
+   "file": "data/corpus/himerius.declamationes-et-orationes.jsonl",
+   "locus_a": "himerius_dubner_didot_0580",
+   "locus_b": "himerius_dubner_didot_0598",
+   "ordered_overlap": {
+    "matched_tokens": 306,
+    "span_a": [
+     1,
+     419
+    ],
+    "span_b": [
+     1,
+     403
+    ],
+    "tokens_a": 419,
+    "tokens_b": 411,
+    "unmatched_tokens_a": 113,
+    "unmatched_tokens_b": 105
+   },
+   "page_offset": 18,
+   "partial_overlap": false,
+   "same_item": true,
+   "served": true,
+   "tokens_b": 411,
+   "unique_runs_if_a_dropped": [],
+   "unique_runs_if_b_dropped": [],
+   "words_absent_from_a": 63,
+   "words_b": 411
+  },
+  {
    "bigram_coverage_a": 0.6503,
    "bigram_coverage_b": 0.633,
    "bigrams_a": 183,
@@ -53835,40 +53869,6 @@
    ],
    "words_absent_from_a": 116,
    "words_b": 625
-  },
-  {
-   "bigram_coverage_a": 0.6389,
-   "bigram_coverage_b": 0.6487,
-   "bigrams_a": 396,
-   "bigrams_b": 390,
-   "containment": 0.6487,
-   "file": "data/corpus/himerius.declamationes-et-orationes.jsonl",
-   "locus_a": "himerius_dubner_didot_0580",
-   "locus_b": "himerius_dubner_didot_0598",
-   "ordered_overlap": {
-    "matched_tokens": 306,
-    "span_a": [
-     1,
-     419
-    ],
-    "span_b": [
-     1,
-     404
-    ],
-    "tokens_a": 419,
-    "tokens_b": 412,
-    "unmatched_tokens_a": 113,
-    "unmatched_tokens_b": 106
-   },
-   "page_offset": 18,
-   "partial_overlap": false,
-   "same_item": true,
-   "served": true,
-   "tokens_b": 412,
-   "unique_runs_if_a_dropped": [],
-   "unique_runs_if_b_dropped": [],
-   "words_absent_from_a": 63,
-   "words_b": 412
   },
   {
    "bigram_coverage_a": 0.6277,
@@ -55203,7 +55203,7 @@
    "tokens_b": 329,
    "unique_runs_if_a_dropped": [
     "αινεω οττι μιν εγγυς απηγαγες",
-    "πρεσβυς ουκεθ οραν απο γης αστερας ηδυν τουτου εστιν",
+    "πρεσβυς ουκεθ οραν απο γης αστερας ηδυνατο τουτου εστιν",
     "γνωθι σαυτον οπερ αντισθενης",
     "ταις διαδοχαις φημονονης",
     "αυτο χιλωνα θαλης εξαμυου",
@@ -64127,9 +64127,9 @@
   },
   {
    "bigram_coverage_a": 0.5971,
-   "bigram_coverage_b": 0.5546,
+   "bigram_coverage_b": 0.5562,
    "bigrams_a": 340,
-   "bigrams_b": 366,
+   "bigrams_b": 365,
    "containment": 0.5971,
    "file": "data/corpus/xenophanes.testimonia.jsonl",
    "locus_a": "nausiphanes_diels_fvs2_0064",
@@ -64142,17 +64142,17 @@
     ],
     "span_b": [
      0,
-     379
+     378
     ],
     "tokens_a": 352,
-    "tokens_b": 379,
+    "tokens_b": 378,
     "unmatched_tokens_a": 127,
-    "unmatched_tokens_b": 154
+    "unmatched_tokens_b": 153
    },
    "partial_overlap": false,
    "same_item": false,
    "served": true,
-   "tokens_b": 379,
+   "tokens_b": 378,
    "unique_runs_if_a_dropped": [
     "τωι πηλωι εγραφηναι αναιρεισθαι",
     "ανθρωπους παντας οταν",
@@ -64165,7 +64165,7 @@
    ],
    "unique_runs_if_b_dropped": [
     "σιλλους αυτω αναθειναι",
-    "εποιησεν αυτον οδ ομενον",
+    "εποιησεν αυτον οδυρομενον",
     "εγων ωφελον πυκινου νοου αντιβολησαι αμφοτεροβλεπτος δολιη",
     "οδυι εξαπατηθην πρεσβυγενης ετ εων",
     "αμενηριστος απασης σκεπτοσυνης οππη",
@@ -64180,8 +64180,8 @@
     "παρ ομηρω απατην διεσυρεν εδογματιζε",
     "αλλων ανθρωπων προληψεις"
    ],
-   "words_absent_from_a": 97,
-   "words_b": 379
+   "words_absent_from_a": 96,
+   "words_b": 378
   },
   {
    "bigram_coverage_a": 0.5769,
@@ -64732,6 +64732,48 @@
    ],
    "words_absent_from_a": 178,
    "words_b": 411
+  },
+  {
+   "bigram_coverage_a": 0.5784,
+   "bigram_coverage_b": 0.5944,
+   "bigrams_a": 185,
+   "bigrams_b": 180,
+   "containment": 0.5944,
+   "file": "data/corpus/arcadius.de-accentibus-sp.jsonl",
+   "locus_a": "arcadius_detonis_barker_0122",
+   "locus_b": "arcadius_detonis_barker_0132",
+   "ordered_overlap": {
+    "matched_tokens": 152,
+    "span_a": [
+     0,
+     203
+    ],
+    "span_b": [
+     0,
+     200
+    ],
+    "tokens_a": 203,
+    "tokens_b": 200,
+    "unmatched_tokens_a": 51,
+    "unmatched_tokens_b": 48
+   },
+   "page_offset": 10,
+   "partial_overlap": false,
+   "same_item": true,
+   "served": true,
+   "tokens_b": 200,
+   "unique_runs_if_a_dropped": [
+    "μαλθ ο πηρος τι οη",
+    "μακρα παραλη γομενα",
+    "περισπαται εν συναιρεσει"
+   ],
+   "unique_runs_if_b_dropped": [
+    "αλολευκη κυμιν γου ζωον",
+    "περισταπται επ συναιρεσεως",
+    "παραληγομενα ειτε κυρια ειτε"
+   ],
+   "words_absent_from_a": 46,
+   "words_b": 200
   },
   {
    "bigram_coverage_a": 0.5939,
@@ -65382,48 +65424,6 @@
    ],
    "words_absent_from_a": 74,
    "words_b": 403
-  },
-  {
-   "bigram_coverage_a": 0.5784,
-   "bigram_coverage_b": 0.5912,
-   "bigrams_a": 185,
-   "bigrams_b": 181,
-   "containment": 0.5912,
-   "file": "data/corpus/arcadius.de-accentibus-sp.jsonl",
-   "locus_a": "arcadius_detonis_barker_0122",
-   "locus_b": "arcadius_detonis_barker_0132",
-   "ordered_overlap": {
-    "matched_tokens": 152,
-    "span_a": [
-     0,
-     203
-    ],
-    "span_b": [
-     0,
-     201
-    ],
-    "tokens_a": 203,
-    "tokens_b": 201,
-    "unmatched_tokens_a": 51,
-    "unmatched_tokens_b": 49
-   },
-   "page_offset": 10,
-   "partial_overlap": false,
-   "same_item": true,
-   "served": true,
-   "tokens_b": 201,
-   "unique_runs_if_a_dropped": [
-    "μαλθ ο πηρος τι οη",
-    "μακρα παραλη γομενα",
-    "περισπαται εν συναιρεσει"
-   ],
-   "unique_runs_if_b_dropped": [
-    "αλολευκη κυμιν γου ζωον",
-    "περισταπται επ συνα εσεως",
-    "παραληγομενα ειτε κυρια ειτε"
-   ],
-   "words_absent_from_a": 47,
-   "words_b": 201
   },
   {
    "bigram_coverage_a": 0.5904,
@@ -68480,7 +68480,7 @@
     "αλληλα μετα βαλλειν",
     "αλλη λοις περιπλεκομενων",
     "μει ζονι κυκλω",
-    "ατο μους αρχας υπεστησ"
+    "ατο μους αρχας υπεστησατο"
    ],
    "unique_runs_if_b_dropped": [
     "πυρος ολιγον μεταλαμβανειν εκλειπειν",
@@ -72827,6 +72827,71 @@
    "words_b": 161
   },
   {
+   "bigram_coverage_a": 0.4075,
+   "bigram_coverage_b": 0.5506,
+   "bigrams_a": 427,
+   "bigrams_b": 316,
+   "containment": 0.5506,
+   "file": "data/corpus/thales.testimonia.jsonl",
+   "locus_a": "anaxagoras_diels_vs1_0020",
+   "locus_b": "nausiphanes_diels_fvs2_0019",
+   "ordered_overlap": {
+    "matched_tokens": 122,
+    "span_a": [
+     0,
+     148
+    ],
+    "span_b": [
+     105,
+     329
+    ],
+    "tokens_a": 443,
+    "tokens_b": 329,
+    "unmatched_tokens_a": 321,
+    "unmatched_tokens_b": 207
+   },
+   "partial_overlap": false,
+   "same_item": false,
+   "served": true,
+   "tokens_b": 329,
+   "unique_runs_if_a_dropped": [
+    "τινα αρκαδα φιλην καταλιπειν",
+    "επισκημα δουναι τωι σοφων ονηστωι εδοθη δη",
+    "κατα περιοδον παλιν",
+    "τωι διδυμει απολλωνι",
+    "ειπην ουτω κατα",
+    "καλλιμαχον θαλης με τωι μεδευντι νειλωι",
+    "διδωσι τουτο δις λαβων αριστειον",
+    "εχει θαλης εξαμυου μιλησιος απολλωνι δελφινιω",
+    "ελληνων αριστειον δις λαβων",
+    "βαθυκλεους παις θυριων εκαλειτο",
+    "ενατωι μυθικων ευδοξος δ",
+    "τινα φιλων λαβειν",
+    "βασιλεως ποτηριον χρυσον οπως δω τωι σοφω τατωι",
+    "χιλωνα ον πυνθανεσθαι",
+    "ευδοξον αντι κλεοβουλου τιθεασιν πλατων δ αντι περιανδρου",
+    "δη ταδε ανεπεν",
+    "πυθιος οιταιον τινα φημι μυσων ενι χηνι γενεσθαι",
+    "σου μαλλον πραπιδεσσιν αρηροτα πευκαλιμησιν",
+    "αναχαρσις δαιμαχος δ",
+    "κλεαρχος φιλην αποσταληναι",
+    "ουτω περιενεχθηναι ανδρων δ",
+    "τωι τριποδι αργειους αθλον αρετης τωι σοφωτατωι",
+    "αριστοδημον σπαρτιατην ον παραχωρησαι χιλωνι μεμνηται"
+   ],
+   "unique_runs_if_b_dropped": [
+    "αψυχοις μεταδιδοναι ψυχης τεχαιρομενον",
+    "αιγυπτιων γεωμετρειν μαθοντα",
+    "λογιστικος ουτος προηγαγεν επι πλειστον α",
+    "φρυγα οιον σκαληνα",
+    "οσα γραμμικης εχεται θεωριας δοκει",
+    "πολιτικοις αριστα βεβουλευσθαι",
+    "γουν πεμψαντος προς μιλησιους επι συμμαχιαι εκωλυσεν οπερ κυρου κρατησαντος εσωσε"
+   ],
+   "words_absent_from_a": 79,
+   "words_b": 329
+  },
+  {
    "bigram_coverage_a": 0.5254,
    "bigram_coverage_b": 0.5503,
    "bigrams_a": 177,
@@ -73121,6 +73186,50 @@
    "unique_runs_if_b_dropped": [],
    "words_absent_from_a": 32,
    "words_b": 156
+  },
+  {
+   "bigram_coverage_a": 0.5489,
+   "bigram_coverage_b": 0.4405,
+   "bigrams_a": 317,
+   "bigrams_b": 395,
+   "containment": 0.5489,
+   "file": "data/corpus/parmenides.testimonia.jsonl",
+   "locus_a": "empedocles_diels_ppf_0070",
+   "locus_b": "nausiphanes_diels_fvs2_0132",
+   "ordered_overlap": {
+    "matched_tokens": 114,
+    "span_a": [
+     27,
+     339
+    ],
+    "span_b": [
+     1,
+     428
+    ],
+    "tokens_a": 340,
+    "tokens_b": 428,
+    "unmatched_tokens_a": 226,
+    "unmatched_tokens_b": 314
+   },
+   "partial_overlap": false,
+   "same_item": false,
+   "served": true,
+   "tokens_b": 428,
+   "unique_runs_if_a_dropped": [
+    "αιθερος υπ εθ",
+    "εξεφ αιδεα δσον",
+    "κραδαινεσθαι μη κινεισθαι"
+   ],
+   "unique_runs_if_b_dropped": [
+    "ενερθ αιδεω οσον",
+    "οτι δυοιν οντων",
+    "ταυτην δεισθαι τινος συμμετριας",
+    "εκαστοτε φασιν εχει νοημα",
+    "ταυτο λεγει διο",
+    "ετι διωριχεν οτι"
+   ],
+   "words_absent_from_a": 94,
+   "words_b": 428
   },
   {
    "bigram_coverage_a": 0.5488,
@@ -73629,50 +73738,6 @@
    ],
    "words_absent_from_a": 141,
    "words_b": 411
-  },
-  {
-   "bigram_coverage_a": 0.5472,
-   "bigram_coverage_b": 0.4405,
-   "bigrams_a": 318,
-   "bigrams_b": 395,
-   "containment": 0.5472,
-   "file": "data/corpus/parmenides.testimonia.jsonl",
-   "locus_a": "empedocles_diels_ppf_0070",
-   "locus_b": "nausiphanes_diels_fvs2_0132",
-   "ordered_overlap": {
-    "matched_tokens": 114,
-    "span_a": [
-     27,
-     340
-    ],
-    "span_b": [
-     1,
-     428
-    ],
-    "tokens_a": 341,
-    "tokens_b": 428,
-    "unmatched_tokens_a": 227,
-    "unmatched_tokens_b": 314
-   },
-   "partial_overlap": false,
-   "same_item": false,
-   "served": true,
-   "tokens_b": 428,
-   "unique_runs_if_a_dropped": [
-    "αιθερος υπ εθ",
-    "εξεφ αιδεα δσον",
-    "κραδαινεσθαι μη κινεισθαι"
-   ],
-   "unique_runs_if_b_dropped": [
-    "ενερθ αιδεω οσον",
-    "οτι δυοιν οντων",
-    "ταυτην δεισθαι τινος συμμετριας",
-    "εκαστοτε φασιν εχει νοημα",
-    "ταυτο λεγει διο",
-    "ετι διωριχεν οτι"
-   ],
-   "words_absent_from_a": 94,
-   "words_b": 428
   },
   {
    "bigram_coverage_a": 0.5239,
@@ -74257,71 +74322,6 @@
    ],
    "words_absent_from_a": 92,
    "words_b": 429
-  },
-  {
-   "bigram_coverage_a": 0.4028,
-   "bigram_coverage_b": 0.5443,
-   "bigrams_a": 427,
-   "bigrams_b": 316,
-   "containment": 0.5443,
-   "file": "data/corpus/thales.testimonia.jsonl",
-   "locus_a": "anaxagoras_diels_vs1_0020",
-   "locus_b": "nausiphanes_diels_fvs2_0019",
-   "ordered_overlap": {
-    "matched_tokens": 122,
-    "span_a": [
-     0,
-     148
-    ],
-    "span_b": [
-     105,
-     329
-    ],
-    "tokens_a": 443,
-    "tokens_b": 329,
-    "unmatched_tokens_a": 321,
-    "unmatched_tokens_b": 207
-   },
-   "partial_overlap": false,
-   "same_item": false,
-   "served": true,
-   "tokens_b": 329,
-   "unique_runs_if_a_dropped": [
-    "τινα αρκαδα φιλην καταλιπειν",
-    "επισκημα δουναι τωι σοφων ονηστωι εδοθη δη",
-    "κατα περιοδον παλιν",
-    "τωι διδυμει απολλωνι",
-    "ειπην ουτω κατα",
-    "καλλιμαχον θαλης με τωι μεδευντι νειλωι",
-    "διδωσι τουτο δις λαβων αριστειον",
-    "εχει θαλης εξαμυου μιλησιος απολλωνι δελφινιω",
-    "ελληνων αριστειον δις λαβων",
-    "βαθυκλεους παις θυριων εκαλειτο",
-    "ενατωι μυθικων ευδοξος δ",
-    "τινα φιλων λαβειν",
-    "βασιλεως ποτηριον χρυσον οπως δω τωι σοφω τατωι",
-    "χιλωνα ον πυνθανεσθαι",
-    "ευδοξον αντι κλεοβουλου τιθεασιν πλατων δ αντι περιανδρου",
-    "δη ταδε ανεπεν",
-    "πυθιος οιταιον τινα φημι μυσων ενι χηνι γενεσθαι",
-    "σου μαλλον πραπιδεσσιν αρηροτα πευκαλιμησιν",
-    "αναχαρσις δαιμαχος δ",
-    "κλεαρχος φιλην αποσταληναι",
-    "ουτω περιενεχθηναι ανδρων δ",
-    "τωι τριποδι αργειους αθλον αρετης τωι σοφωτατωι",
-    "αριστοδημον σπαρτιατην ον παραχωρησαι χιλωνι μεμνηται"
-   ],
-   "unique_runs_if_b_dropped": [
-    "αψυχοις μεταδιδοναι ψυχης τεχαιρομενον",
-    "αιγυπτιων γεωμετρειν μαθοντα",
-    "λογιστικος ουτος προηγαγεν επι πλειστον α",
-    "φρυγα οιον σκαληνα",
-    "οσα γραμμικης εχεται θεωριας δοκει",
-    "πολιτικοις αριστα βεβουλευσθαι",
-    "γουν πεμψαντος προς μιλησιους επι συμμαχιαι εκωλυσεν οπερ κυρου κρατησαντος εσωσε"
-   ],
-   "words_absent_from_a": 80,
-   "words_b": 329
   },
   {
    "bigram_coverage_a": 0.544,
@@ -76823,9 +76823,9 @@
   },
   {
    "bigram_coverage_a": 0.5267,
-   "bigram_coverage_b": 0.5069,
+   "bigram_coverage_b": 0.5079,
    "bigrams_a": 486,
-   "bigrams_b": 505,
+   "bigrams_b": 504,
    "containment": 0.5267,
    "file": "data/corpus/pythagoristae-d-k.testimonia-et-fragmenta.jsonl",
    "locus_a": "nausiphanes_diels_fvs2_0315",
@@ -76841,14 +76841,14 @@
      292
     ],
     "tokens_a": 549,
-    "tokens_b": 562,
+    "tokens_b": 561,
     "unmatched_tokens_a": 273,
-    "unmatched_tokens_b": 286
+    "unmatched_tokens_b": 285
    },
    "partial_overlap": false,
    "same_item": false,
    "served": true,
-   "tokens_b": 562,
+   "tokens_b": 561,
    "unique_runs_if_a_dropped": [
     "παιδος αγωγης καλης",
     "οιεισθαι δειν ευτακτειν",
@@ -76872,8 +76872,8 @@
     "χυμων παντοιας μιξεις οθεν εικοτως μανικον",
     "ανθρωπινον φυλον εκαστον"
    ],
-   "words_absent_from_a": 132,
-   "words_b": 562
+   "words_absent_from_a": 131,
+   "words_b": 561
   },
   {
    "bigram_coverage_a": 0.5197,
@@ -77867,9 +77867,9 @@
   },
   {
    "bigram_coverage_a": 0.5204,
-   "bigram_coverage_b": 0.4773,
+   "bigram_coverage_b": 0.4783,
    "bigrams_a": 465,
-   "bigrams_b": 507,
+   "bigrams_b": 506,
    "containment": 0.5204,
    "file": "data/corpus/hecataeus-abderita.testimonia-2.jsonl",
    "locus_a": "nausiphanes_diels_fvs2_0499",
@@ -77881,18 +77881,18 @@
      303
     ],
     "span_b": [
-     235,
-     540
+     234,
+     539
     ],
     "tokens_a": 481,
-    "tokens_b": 540,
+    "tokens_b": 539,
     "unmatched_tokens_a": 209,
-    "unmatched_tokens_b": 268
+    "unmatched_tokens_b": 267
    },
    "partial_overlap": false,
    "same_item": false,
    "served": true,
-   "tokens_b": 540,
+   "tokens_b": 539,
    "unique_runs_if_a_dropped": [
     "διαλεξται χρησαμενους διηρθρωμενη",
     "ουδε δι αρετην",
@@ -77924,8 +77924,8 @@
     "διαλεκτωι χρησα μενους διηρθρωμενην",
     "πα λαιους ωκεανην"
    ],
-   "words_absent_from_a": 142,
-   "words_b": 540
+   "words_absent_from_a": 141,
+   "words_b": 539
   },
   {
    "bigram_coverage_a": 0.5202,
@@ -80759,9 +80759,9 @@
    "words_b": 264
   },
   {
-   "bigram_coverage_a": 0.4432,
+   "bigram_coverage_a": 0.444,
    "bigram_coverage_b": 0.5064,
-   "bigrams_a": 537,
+   "bigrams_a": 536,
    "bigrams_b": 470,
    "containment": 0.5064,
    "file": "data/corpus/democritus-philosophy.testimonia.jsonl",
@@ -80770,16 +80770,16 @@
    "ordered_overlap": {
     "matched_tokens": 268,
     "span_a": [
-     315,
-     610
+     314,
+     609
     ],
     "span_b": [
      0,
      295
     ],
-    "tokens_a": 610,
+    "tokens_a": 609,
     "tokens_b": 501,
-    "unmatched_tokens_a": 342,
+    "unmatched_tokens_a": 341,
     "unmatched_tokens_b": 233
    },
    "partial_overlap": false,
@@ -85348,6 +85348,63 @@
    "words_b": 362
   },
   {
+   "bigram_coverage_a": 0.4627,
+   "bigram_coverage_b": 0.4844,
+   "bigrams_a": 536,
+   "bigrams_b": 512,
+   "containment": 0.4844,
+   "file": "data/corpus/democritus-philosophy.testimonia.jsonl",
+   "locus_a": "anaxagoras_diels_vs1_0394",
+   "locus_b": "nausiphanes_diels_fvs2_0412",
+   "ordered_overlap": {
+    "matched_tokens": 290,
+    "span_a": [
+     0,
+     312
+    ],
+    "span_b": [
+     267,
+     577
+    ],
+    "tokens_a": 609,
+    "tokens_b": 579,
+    "unmatched_tokens_a": 319,
+    "unmatched_tokens_b": 289
+   },
+   "partial_overlap": false,
+   "same_item": false,
+   "served": true,
+   "tokens_b": 579,
+   "unique_runs_if_a_dropped": [
+    "αρχας εχει τινα αποριαν οι",
+    "λευκοις μιαν ποιησαι",
+    "μορφην αλλ ετεραν",
+    "εικος αλλην αιτιαν",
+    "σχημα αιτιον ειη",
+    "απλως παντα επισκιαζειν εαυτοις",
+    "αυτος ταυτην φερει",
+    "λειων μελανα φαινεται",
+    "παλιν οσα λευκα",
+    "μορφας μιγνυμενας αργυμενας ωσπερ",
+    "τειχων εχει χωματα",
+    "τουτους πως λεγει",
+    "ει τεθεισαν ουτως ωστ επισκιαζειν ολως",
+    "διαφανους εστι ποσα",
+    "μελανων επαλλαττειν ως εισιουσης",
+    "φυσεως υπολαβειν εστιν οραν",
+    "κεισθαι κατ αλληλους",
+    "ραδιον υπολαβειν ωστε λεκτεον τουτου"
+   ],
+   "unique_runs_if_b_dropped": [
+    "μαλιστα ομοιαν τοιουτων",
+    "ομοιως κεινται ασκια",
+    "αι συγχρισεις ωςι μειζους ομοιων",
+    "λεπτοτατον πυρ ερυθροτερα"
+   ],
+   "words_absent_from_a": 118,
+   "words_b": 579
+  },
+  {
    "bigram_coverage_a": 0.4837,
    "bigram_coverage_b": 0.3246,
    "bigrams_a": 153,
@@ -86179,63 +86236,6 @@
    "words_b": 239
   },
   {
-   "bigram_coverage_a": 0.4581,
-   "bigram_coverage_b": 0.4805,
-   "bigrams_a": 537,
-   "bigrams_b": 512,
-   "containment": 0.4805,
-   "file": "data/corpus/democritus-philosophy.testimonia.jsonl",
-   "locus_a": "anaxagoras_diels_vs1_0394",
-   "locus_b": "nausiphanes_diels_fvs2_0412",
-   "ordered_overlap": {
-    "matched_tokens": 289,
-    "span_a": [
-     0,
-     313
-    ],
-    "span_b": [
-     267,
-     577
-    ],
-    "tokens_a": 610,
-    "tokens_b": 579,
-    "unmatched_tokens_a": 321,
-    "unmatched_tokens_b": 290
-   },
-   "partial_overlap": false,
-   "same_item": false,
-   "served": true,
-   "tokens_b": 579,
-   "unique_runs_if_a_dropped": [
-    "αρχας εχει τινα αποριαν οι",
-    "λευκοις μιαν ποιησαι",
-    "μορφην αλλ ετεραν",
-    "εικος αλλην αιτιαν",
-    "σχημα αιτιον ειη",
-    "απλως παντα επισκιαζειν εαυτοις",
-    "αυτος ταυτην φερει",
-    "λειων μελανα φαινεται",
-    "παλιν οσα λευκα",
-    "μορφας μιγνυμενας αργυμενας ωσπερ",
-    "τειχων εχει χωματα",
-    "τουτους πως λεγει",
-    "ει τεθεισαν ουτως ωστ επισκιαζειν ολως",
-    "διαφανους εστι ποσα",
-    "μελανων επαλλαττειν ως εισιουσης",
-    "φυσεως υπολαβειν εστιν οραν",
-    "κεισθαι κατ αλληλους",
-    "ραδιον υπολαβειν ωστε λεκτεον τουτου"
-   ],
-   "unique_runs_if_b_dropped": [
-    "μαλιστα ομοιαν τοιουτων",
-    "ομοιως κεινται ασκια",
-    "αι συγχρισεις ωςι μειζους ομοιων",
-    "λεπτοτατον πυρ ερυθροτερα"
-   ],
-   "words_absent_from_a": 119,
-   "words_b": 579
-  },
-  {
    "bigram_coverage_a": 0.4802,
    "bigram_coverage_b": 0.4802,
    "bigrams_a": 177,
@@ -86863,6 +86863,70 @@
    ],
    "words_absent_from_a": 134,
    "words_b": 552
+  },
+  {
+   "bigram_coverage_a": 0.4765,
+   "bigram_coverage_b": 0.4012,
+   "bigrams_a": 426,
+   "bigrams_b": 506,
+   "containment": 0.4765,
+   "file": "data/corpus/hecataeus-abderita.testimonia-2.jsonl",
+   "locus_a": "nausiphanes_diels_fvs2_0498",
+   "locus_b": "anaxagoras_diels_vs1_0476",
+   "ordered_overlap": {
+    "matched_tokens": 222,
+    "span_a": [
+     232,
+     465
+    ],
+    "span_b": [
+     0,
+     233
+    ],
+    "tokens_a": 466,
+    "tokens_b": 539,
+    "unmatched_tokens_a": 244,
+    "unmatched_tokens_b": 317
+   },
+   "partial_overlap": false,
+   "same_item": false,
+   "served": true,
+   "tokens_b": 539,
+   "unique_runs_if_a_dropped": [
+    "νησου φαινεσθαι παντελως ολιγον απεχουσαν",
+    "τινας εξοχας γεωδεις εχουσαν",
+    "αυτη φανερας λεγεται",
+    "δι ετων εδ κατανταν",
+    "χορευειν συνεχως τας νυκτας απο ισημεριας εαρινης εως πλειαδος ανατολης",
+    "ιδιοις ενημερημασι τερομενον βασιλευειν",
+    "ονομαζομενους βορεαδας απογονους οντας βορεου",
+    "γενος αει διαδεχεσθαι τας αρχας",
+    "αβ αιγυπτιακων ος",
+    "καταγινωσκουσιν ηροδοτου οι",
+    "βελη σερσην ακοντισαι μηδ",
+    "θαλασσαν πεδας καθειναι"
+   ],
+   "unique_runs_if_b_dropped": [
+    "αεριωδες ωςπερ επ ανθρωπου κεφαλην",
+    "ταλλα μερη καταριθμουμεν",
+    "κοσμου συγκεισθαι παν",
+    "προσηγοριαν ιδιαν εκαστωι θειναι",
+    "διαλεκτωι χρησα μενους διηρθρωμενην",
+    "γην ωςπερ αρχειον τι",
+    "φυομενων υπολαμβανοντας μητερα προσαγορευσαι",
+    "πα λαιους ωκεανην",
+    "αερα προσαγορευσαι φασιν αθηναι μεθερμηνευομενης",
+    "οικουμενην επιπορευεσθαι φανταζομενους",
+    "ανθρωπων ιδεας η τινων",
+    "επιγειους γενεσθαι φασιν υπαρξαντας",
+    "κοινην ανθρωπων ευεργεσιαν τετευχοτας",
+    "ιδιαν εσχηκεναι προσηγοριαν",
+    "τινων αμμωνα προσαγορευομενον",
+    "πρωτων ηραιστον βασιλευσαι πυρος ευρετην γεγονεσθαι μετα",
+    "αδελφην ρεαν γεννησαι"
+   ],
+   "words_absent_from_a": 163,
+   "words_b": 539
   },
   {
    "bigram_coverage_a": 0.4765,
@@ -87885,70 +87949,6 @@
    "words_b": 265
   },
   {
-   "bigram_coverage_a": 0.4718,
-   "bigram_coverage_b": 0.3964,
-   "bigrams_a": 426,
-   "bigrams_b": 507,
-   "containment": 0.4718,
-   "file": "data/corpus/hecataeus-abderita.testimonia-2.jsonl",
-   "locus_a": "nausiphanes_diels_fvs2_0498",
-   "locus_b": "anaxagoras_diels_vs1_0476",
-   "ordered_overlap": {
-    "matched_tokens": 221,
-    "span_a": [
-     232,
-     465
-    ],
-    "span_b": [
-     0,
-     234
-    ],
-    "tokens_a": 466,
-    "tokens_b": 540,
-    "unmatched_tokens_a": 245,
-    "unmatched_tokens_b": 319
-   },
-   "partial_overlap": false,
-   "same_item": false,
-   "served": true,
-   "tokens_b": 540,
-   "unique_runs_if_a_dropped": [
-    "νησου φαινεσθαι παντελως ολιγον απεχουσαν",
-    "τινας εξοχας γεωδεις εχουσαν",
-    "αυτη φανερας λεγεται",
-    "δι ετων εδ κατανταν",
-    "χορευειν συνεχως τας νυκτας απο ισημεριας εαρινης εως πλειαδος ανατολης",
-    "ιδιοις ενημερημασι τερομενον βασιλευειν",
-    "ονομαζομενους βορεαδας απογονους οντας βορεου",
-    "γενος αει διαδεχεσθαι τας αρχας",
-    "αβ αιγυπτιακων ος",
-    "καταγινωσκουσιν ηροδοτου οι",
-    "βελη σερσην ακοντισαι μηδ",
-    "θαλασσαν πεδας καθειναι"
-   ],
-   "unique_runs_if_b_dropped": [
-    "αεριωδες ωςπερ επ ανθρωπου κεφαλην",
-    "ταλλα μερη καταριθμουμεν",
-    "κοσμου συγκεισθαι παν",
-    "προσηγοριαν ιδιαν εκαστωι θειναι",
-    "διαλεκτωι χρησα μενους διηρθρωμενην",
-    "γην ωςπερ αρχειον τι",
-    "φυομενων υπολαμβανοντας μητερα προσαγορευσαι",
-    "πα λαιους ωκεανην",
-    "αερα προσαγορευσαι φασιν αθηναι μεθερμηνευομενης",
-    "οικουμενην επιπορευεσθαι φανταζομενους",
-    "ανθρωπων ιδεας η τινων",
-    "επιγειους γενεσθαι φασιν υπαρξαντας",
-    "κοινην ανθρωπων ευεργεσιαν τετευχοτας",
-    "ιδιαν εσχηκεναι προσηγοριαν",
-    "τινων αμμωνα προσαγορευομενον",
-    "πρωτων ηραιστον βασιλευσαι πυρος ευρετην γεγονεσθαι μετα",
-    "αδελφην ρεαν γεννησαι"
-   ],
-   "words_absent_from_a": 165,
-   "words_b": 540
-  },
-  {
    "bigram_coverage_a": 0.4464,
    "bigram_coverage_b": 0.4711,
    "bigrams_a": 401,
@@ -88608,6 +88608,66 @@
    ],
    "words_absent_from_a": 74,
    "words_b": 270
+  },
+  {
+   "bigram_coverage_a": 0.4684,
+   "bigram_coverage_b": 0.3787,
+   "bigrams_a": 380,
+   "bigrams_b": 470,
+   "containment": 0.4684,
+   "file": "data/corpus/hippocrates.testimonia.jsonl",
+   "locus_a": "nausiphanes_diels_fvs2_0258",
+   "locus_b": "anaxagoras_diels_vs1_0248",
+   "ordered_overlap": {
+    "matched_tokens": 199,
+    "span_a": [
+     180,
+     399
+    ],
+    "span_b": [
+     0,
+     221
+    ],
+    "tokens_a": 399,
+    "tokens_b": 521,
+    "unmatched_tokens_a": 200,
+    "unmatched_tokens_b": 322
+   },
+   "partial_overlap": false,
+   "same_item": false,
+   "served": true,
+   "tokens_b": 521,
+   "unique_runs_if_a_dropped": [
+    "εφ οις ιπποκρατης",
+    "μηνισχου τετραγωνισμον ευρων",
+    "στοιχεια συνεγραψεν οιον ι γεωμετρικος",
+    "πολυ χρυσιον πλεων απωλεσεν",
+    "βυζαντιω πεντηκοστολογων δι ευηθειαν",
+    "ληιστρικη νηι περιπεσων",
+    "παντα απολεσας ηλθεν αθηναζε γραψομενος",
+    "γ ει τι",
+    "τη γεωμετρικη ιστοριαι",
+    "τετραγωνικης πλευρας δειξαι"
+   ],
+   "unique_runs_if_b_dropped": [
+    "φερηται δαψιλειαν μεν",
+    "κατω πολλαπλασιον ου δυνασθαι",
+    "ανθρωπων φερεσθαι κλυμενην",
+    "νοτιω πλησιαζοντος ουτ",
+    "θεριναις τροπαις οντος",
+    "μεν τοις τοποις",
+    "βορεαν υπολειφθεις τυχη",
+    "ανθρωπων αφικνεισθαι τοτε",
+    "κυκλου εξευρηκως εκτον πλανητην ελεγεν",
+    "σπανιως φαινεται ουτω",
+    "πεμπτης ελεγε γιγνεσθαι ουσιας",
+    "κομητην τεταρτη δοξα",
+    "γαλαξιαν γιγνεσθαι ανακλασεως γενομενης",
+    "ατμιδος καθαπερ εφαμεν",
+    "φερεται ουν φησιν"
+   ],
+   "words_absent_from_a": 141,
+   "words_b": 521
   },
   {
    "bigram_coverage_a": 0.4679,
@@ -89542,66 +89602,6 @@
    "words_b": 170
   },
   {
-   "bigram_coverage_a": 0.4619,
-   "bigram_coverage_b": 0.3745,
-   "bigrams_a": 381,
-   "bigrams_b": 470,
-   "containment": 0.4619,
-   "file": "data/corpus/hippocrates.testimonia.jsonl",
-   "locus_a": "nausiphanes_diels_fvs2_0258",
-   "locus_b": "anaxagoras_diels_vs1_0248",
-   "ordered_overlap": {
-    "matched_tokens": 198,
-    "span_a": [
-     180,
-     400
-    ],
-    "span_b": [
-     0,
-     221
-    ],
-    "tokens_a": 400,
-    "tokens_b": 521,
-    "unmatched_tokens_a": 202,
-    "unmatched_tokens_b": 323
-   },
-   "partial_overlap": false,
-   "same_item": false,
-   "served": true,
-   "tokens_b": 521,
-   "unique_runs_if_a_dropped": [
-    "εφ οις ιπποκρατης",
-    "μηνισχου τετραγωνισμον ευρων",
-    "στοιχεια συνεγραψεν οιον ι γεωμετρικος",
-    "πολυ χρυσιον πλεων απωλεσεν",
-    "βυζαντιω πεντηκοστολογων δι ευηθειαν",
-    "ληιστρικη νηι περιπεσων",
-    "παντα απολεσας ηλθεν αθηναζε γραψομενος",
-    "γ ει τι",
-    "τη γεωμετρικη ιστοριαι",
-    "τετραγωνικης πλευρας δειξαι"
-   ],
-   "unique_runs_if_b_dropped": [
-    "φερηται δαψιλειαν μεν",
-    "κατω πολλαπλασιον ου δυνασθαι",
-    "ανθρωπων φερεσθαι κλυμενην",
-    "νοτιω πλησιαζοντος ουτ",
-    "θεριναις τροπαις οντος",
-    "μεν τοις τοποις",
-    "βορεαν υπολειφθεις τυχη",
-    "ανθρωπων αφικνεισθαι τοτε",
-    "κυκλου εξευρηκως εκτον πλανητην ελεγεν",
-    "σπανιως φαινεται ουτω",
-    "πεμπτης ελεγε γιγνεσθαι ουσιας",
-    "κομητην τεταρτη δοξα",
-    "γαλαξιαν γιγνεσθαι ανακλασεως γενομενης",
-    "ατμιδος καθαπερ εφαμεν",
-    "φερεται ουν φησιν"
-   ],
-   "words_absent_from_a": 142,
-   "words_b": 521
-  },
-  {
    "bigram_coverage_a": 0.4618,
    "bigram_coverage_b": 0.3159,
    "bigrams_a": 249,
@@ -89963,6 +89963,72 @@
    ],
    "words_absent_from_a": 187,
    "words_b": 388
+  },
+  {
+   "bigram_coverage_a": 0.4595,
+   "bigram_coverage_b": 0.4504,
+   "bigrams_a": 494,
+   "bigrams_b": 504,
+   "containment": 0.4595,
+   "file": "data/corpus/pythagoristae-d-k.testimonia-et-fragmenta.jsonl",
+   "locus_a": "nausiphanes_diels_fvs2_0316",
+   "locus_b": "anaxagoras_diels_vs1_0304",
+   "ordered_overlap": {
+    "matched_tokens": 254,
+    "span_a": [
+     2,
+     272
+    ],
+    "span_b": [
+     292,
+     561
+    ],
+    "tokens_a": 541,
+    "tokens_b": 561,
+    "unmatched_tokens_a": 287,
+    "unmatched_tokens_b": 307
+   },
+   "partial_overlap": false,
+   "same_item": false,
+   "served": true,
+   "tokens_b": 561,
+   "unique_runs_if_a_dropped": [
+    "παραχρημα μεγαλης αλλοιωσεως αιτια γινομενα συνοραν",
+    "οινον οτι πλειων προσενεχθες μεχρι",
+    "ιλαρωτερους ποιει επειτα μανικωτερους",
+    "τοιαυτην ενδεικνυμενα δυναμιν αγνοειν",
+    "ωσιοτο δειν φυλαττεσθαι",
+    "καλουμενον προφερες ουτε",
+    "οι καρποι γινωνται δειν",
+    "χαροτριχωι βιωι πολλα",
+    "αφροδισιων χρειαν δειν",
+    "τοιαυτην συνουσιαν οταν",
+    "μητε μητρασι συγγινεσθαι μητε θυγατρι μητ αδελφη μητ"
+   ],
+   "unique_runs_if_b_dropped": [
+    "συνε θιζομεν προσφερεσθαι",
+    "συμμετριαν αποφαινομεν αυτοις καλα",
+    "μεγαλω ονειδει κειμενος ει",
+    "μηδεν τουτων εστι χρησιμον",
+    "ανδρος ηλικιαν αρικνουμενων ημων ματαιον",
+    "οντας τη τοιαυτη ταξει",
+    "αλλων εθων ουκ",
+    "ορασαι συμβαινον οσα υπ",
+    "μανθανειν α δεησει πραττειν",
+    "ευλαβειας δεομενων ουθεν",
+    "ουτω σφαλλειν ημας ουδ εμβαλλειν",
+    "ως εοικε διετεινοντο μηδεποτε μηδεν πραττειν ηδονης στοχαζομενους",
+    "βλαβερον ως επι",
+    "ευσχημον βλεποντας πραττειν",
+    "σωματικης ονοαζομενης επιθυμιας",
+    "ανδρας εκεινους αυτην",
+    "ορεξιν ητοι πληρωσεως",
+    "παρουσιας τινων αισθησεως",
+    "αισθανεσθαι ενιων ποικιλον",
+    "πλειστης επιμελειας δεισθαι"
+   ],
+   "words_absent_from_a": 148,
+   "words_b": 561
   },
   {
    "bigram_coverage_a": 0.2902,
@@ -90403,72 +90469,6 @@
    ],
    "words_absent_from_a": 65,
    "words_b": 161
-  },
-  {
-   "bigram_coverage_a": 0.4555,
-   "bigram_coverage_b": 0.4455,
-   "bigrams_a": 494,
-   "bigrams_b": 505,
-   "containment": 0.4555,
-   "file": "data/corpus/pythagoristae-d-k.testimonia-et-fragmenta.jsonl",
-   "locus_a": "nausiphanes_diels_fvs2_0316",
-   "locus_b": "anaxagoras_diels_vs1_0304",
-   "ordered_overlap": {
-    "matched_tokens": 253,
-    "span_a": [
-     2,
-     272
-    ],
-    "span_b": [
-     292,
-     562
-    ],
-    "tokens_a": 541,
-    "tokens_b": 562,
-    "unmatched_tokens_a": 288,
-    "unmatched_tokens_b": 309
-   },
-   "partial_overlap": false,
-   "same_item": false,
-   "served": true,
-   "tokens_b": 562,
-   "unique_runs_if_a_dropped": [
-    "παραχρημα μεγαλης αλλοιωσεως αιτια γινομενα συνοραν",
-    "οινον οτι πλειων προσενεχθες μεχρι",
-    "ιλαρωτερους ποιει επειτα μανικωτερους",
-    "τοιαυτην ενδεικνυμενα δυναμιν αγνοειν",
-    "ωσιοτο δειν φυλαττεσθαι",
-    "καλουμενον προφερες ουτε",
-    "οι καρποι γινωνται δειν",
-    "χαροτριχωι βιωι πολλα",
-    "αφροδισιων χρειαν δειν",
-    "τοιαυτην συνουσιαν οταν",
-    "μητε μητρασι συγγινεσθαι μητε θυγατρι μητ αδελφη μητ"
-   ],
-   "unique_runs_if_b_dropped": [
-    "συνε θιζομεν προσφερεσθαι",
-    "συμμετριαν αποφαινομεν αυτοις καλα",
-    "μεγαλω ονειδει κειμενος ει",
-    "μηδεν τουτων εστι χρησιμον",
-    "ανδρος ηλικιαν αρικνουμενων ημων ματαιον",
-    "οντας τη τοιαυτη ταξει",
-    "αλλων εθων ουκ",
-    "ορασαι συμβαινον οσα υπ",
-    "μανθανειν α δεησει πραττειν",
-    "ευλαβειας δεομενων ουθεν",
-    "ουτω σφαλλειν ημας ουδ εμβαλλειν",
-    "ως εοικε διετεινοντο μηδεποτε μηδεν πραττειν ηδονης στοχαζομενους",
-    "βλαβερον ως επι",
-    "ευσχημον βλεποντας πραττειν",
-    "σωματικης ονοαζομενης επιθυμιας",
-    "ανδρας εκεινους αυτην",
-    "ορεξιν ητοι πληρωσεως",
-    "παρουσιας τινων αισθησεως",
-    "αισθανεσθαι ενιων ποικιλον",
-    "πλειστης επιμελειας δεισθαι"
-   ],
-   "words_absent_from_a": 150,
-   "words_b": 562
   },
   {
    "bigram_coverage_a": 0.455,
@@ -90931,6 +90931,63 @@
    "words_b": 209
   },
   {
+   "bigram_coverage_a": 0.4524,
+   "bigram_coverage_b": 0.314,
+   "bigrams_a": 168,
+   "bigrams_b": 242,
+   "containment": 0.4524,
+   "file": "data/corpus/joannes-stobaeus-anthologus.anthologium.jsonl",
+   "locus_a": "stobaeus_anthologium_v5_0359",
+   "locus_b": "stobaeus_anthologium_v5_0499",
+   "ordered_overlap": {
+    "matched_tokens": 84,
+    "span_a": [
+     0,
+     117
+    ],
+    "span_b": [
+     14,
+     248
+    ],
+    "tokens_a": 174,
+    "tokens_b": 250,
+    "unmatched_tokens_a": 90,
+    "unmatched_tokens_b": 166
+   },
+   "page_offset": 140,
+   "partial_overlap": false,
+   "same_item": true,
+   "served": true,
+   "tokens_b": 250,
+   "unique_runs_if_a_dropped": [
+    "ευτυχιας κτε δικην",
+    "της τυχης εγκαλειν αυτη αγνοουντα εφ οις δικαιοις",
+    "ζην συγκαταβεβηκαμεν πλατωνος πολιτειας ι",
+    "προσπταισαντας καθαπερ παιδας εχοντες",
+    "βοαν διατριβειν αλλ αει εθιζειν την ψυχην",
+    "νοσησαν ιατρικη θηρωδιαν αφανιζοντα ορθοτατα γ"
+   ],
+   "unique_runs_if_b_dropped": [
+    "παρηγορικα υιον απολεσας",
+    "πλειστου ποιειται ελεγομεν που",
+    "αλλων πανυ γε νυν δε τουτο επισχεψωμεθα ποτερον",
+    "αδυνατον μετριωσει δε πως",
+    "δε νυν μοι",
+    "ειπε ποτερον αυτον μαλλον οιει τη λυπη μαχεσθαι",
+    "αντιτεινειν οταν οραται",
+    "ερημια μονος αυτος καθ αυτον γιγνηται πολυ που",
+    "διοισει οταν οραται μονωθεις δε γε οιμαι πολλα",
+    "τολμησει φθεγξασθαι α ει",
+    "πολλα δε ποιησει α ουκ",
+    "δεξαιτο τινα ιδειν δρωντα ουτως εχει",
+    "παθος αληθη εναντιας δε δη αγωγης γιγνομενης",
+    "αυτο αμα δυο εφαμεν δη αναγκαιον ειναι πως",
+    "νομω ετοιμον πειθεσθαι"
+   ],
+   "words_absent_from_a": 115,
+   "words_b": 250
+  },
+  {
    "bigram_coverage_a": 0.3771,
    "bigram_coverage_b": 0.4521,
    "bigrams_a": 350,
@@ -91181,6 +91238,56 @@
    "words_b": 477
   },
   {
+   "bigram_coverage_a": 0.4307,
+   "bigram_coverage_b": 0.4511,
+   "bigrams_a": 332,
+   "bigrams_b": 317,
+   "containment": 0.4511,
+   "file": "data/corpus/parmenides.testimonia.jsonl",
+   "locus_a": "anaxagoras_diels_vs1_0127",
+   "locus_b": "empedocles_diels_ppf_0070",
+   "ordered_overlap": {
+    "matched_tokens": 23,
+    "span_a": [
+     1,
+     118
+    ],
+    "span_b": [
+     1,
+     340
+    ],
+    "tokens_a": 361,
+    "tokens_b": 340,
+    "unmatched_tokens_a": 338,
+    "unmatched_tokens_b": 317
+   },
+   "partial_overlap": false,
+   "same_item": false,
+   "served": true,
+   "tokens_b": 340,
+   "unique_runs_if_a_dropped": [
+    "σκοτους μεταξυ τουτων",
+    "πασας τειχος δικην στερεον υπαρχει",
+    "μεσαιτατον πασων στερεον",
+    "παλιν πυρωδης στεφανη",
+    "κληρουχον επωνομαζει δικην",
+    "βιαιοτεραν αυτης εξασμισθεντα πηλιν",
+    "πυρωδες υποταγηναι τουθ",
+    "ενερθ αιδος οσον"
+   ],
+   "unique_runs_if_b_dropped": [
+    "εξεφ αιδεα δσον",
+    "ν εν μεσω ιδρυθαι",
+    "ειη ζωων αλογον χωρις αετ",
+    "ταυτα κατηκολουθηκ πεδοκλης",
+    "μοναδικην φωσιν εστιας τροπον εν φιλασσειν",
+    "αυτην εδραν αετ",
+    "ηγεμ κριτος ταυτον νουν"
+   ],
+   "words_absent_from_a": 89,
+   "words_b": 340
+  },
+  {
    "bigram_coverage_a": 0.4124,
    "bigram_coverage_b": 0.4509,
    "bigrams_a": 468,
@@ -91371,113 +91478,6 @@
    "words_b": 545
   },
   {
-   "bigram_coverage_a": 0.4497,
-   "bigram_coverage_b": 0.314,
-   "bigrams_a": 169,
-   "bigrams_b": 242,
-   "containment": 0.4497,
-   "file": "data/corpus/joannes-stobaeus-anthologus.anthologium.jsonl",
-   "locus_a": "stobaeus_anthologium_v5_0359",
-   "locus_b": "stobaeus_anthologium_v5_0499",
-   "ordered_overlap": {
-    "matched_tokens": 84,
-    "span_a": [
-     0,
-     117
-    ],
-    "span_b": [
-     14,
-     248
-    ],
-    "tokens_a": 175,
-    "tokens_b": 250,
-    "unmatched_tokens_a": 91,
-    "unmatched_tokens_b": 166
-   },
-   "page_offset": 140,
-   "partial_overlap": false,
-   "same_item": true,
-   "served": true,
-   "tokens_b": 250,
-   "unique_runs_if_a_dropped": [
-    "ευτυχιας κτε δικην",
-    "της τυχης εγκαλειν αυτη αγνοουντα εφ οις δικαιοις",
-    "ζην συγκαταβεβηκαμεν πλατωνος πολιτειας ι",
-    "προσπταισαντας καθαπερ παιδας εχοντες",
-    "βοαν διατριβειν αλλ αει εθιζειν την ψυχην",
-    "νοσησαν ιατρικη θηρωδιαν αφανιζοντα ορθοτατα γ"
-   ],
-   "unique_runs_if_b_dropped": [
-    "παρηγορικα υιον απολεσας",
-    "πλειστου ποιειται ελεγομεν που",
-    "αλλων πανυ γε νυν δε τουτο επισχεψωμεθα ποτερον",
-    "αδυνατον μετριωσει δε πως",
-    "δε νυν μοι",
-    "ειπε ποτερον αυτον μαλλον οιει τη λυπη μαχεσθαι",
-    "αντιτεινειν οταν οραται",
-    "ερημια μονος αυτος καθ αυτον γιγνηται πολυ που",
-    "διοισει οταν οραται μονωθεις δε γε οιμαι πολλα",
-    "τολμησει φθεγξασθαι α ει",
-    "πολλα δε ποιησει α ουκ",
-    "δεξαιτο τινα ιδειν δρωντα ουτως εχει",
-    "παθος αληθη εναντιας δε δη αγωγης γιγνομενης",
-    "αυτο αμα δυο εφαμεν δη αναγκαιον ειναι πως",
-    "νομω ετοιμον πειθεσθαι"
-   ],
-   "words_absent_from_a": 115,
-   "words_b": 250
-  },
-  {
-   "bigram_coverage_a": 0.4307,
-   "bigram_coverage_b": 0.4497,
-   "bigrams_a": 332,
-   "bigrams_b": 318,
-   "containment": 0.4497,
-   "file": "data/corpus/parmenides.testimonia.jsonl",
-   "locus_a": "anaxagoras_diels_vs1_0127",
-   "locus_b": "empedocles_diels_ppf_0070",
-   "ordered_overlap": {
-    "matched_tokens": 23,
-    "span_a": [
-     1,
-     118
-    ],
-    "span_b": [
-     1,
-     341
-    ],
-    "tokens_a": 361,
-    "tokens_b": 341,
-    "unmatched_tokens_a": 338,
-    "unmatched_tokens_b": 318
-   },
-   "partial_overlap": false,
-   "same_item": false,
-   "served": true,
-   "tokens_b": 341,
-   "unique_runs_if_a_dropped": [
-    "σκοτους μεταξυ τουτων",
-    "πασας τειχος δικην στερεον υπαρχει",
-    "μεσαιτατον πασων στερεον",
-    "παλιν πυρωδης στεφανη",
-    "κληρουχον επωνομαζει δικην",
-    "βιαιοτεραν αυτης εξασμισθεντα πηλιν",
-    "πυρωδες υποταγηναι τουθ",
-    "ενερθ αιδος οσον"
-   ],
-   "unique_runs_if_b_dropped": [
-    "εξεφ αιδεα δσον",
-    "ν εν μεσω ιδρυθαι",
-    "ειη ζωων αλογον χωρις αετ",
-    "ταυτα κατηκολουθηκ πεδοκλης",
-    "μοναδικην φωσιν εστιας τροπον εν φιλασσειν",
-    "αυτην εδραν αετ",
-    "ηγεμ κριτος ταυτον νουν"
-   ],
-   "words_absent_from_a": 89,
-   "words_b": 341
-  },
-  {
    "bigram_coverage_a": 0.4493,
    "bigram_coverage_b": 0.3634,
    "bigrams_a": 296,
@@ -91592,6 +91592,66 @@
    "words_b": 348
   },
   {
+   "bigram_coverage_a": 0.4488,
+   "bigram_coverage_b": 0.4378,
+   "bigrams_a": 361,
+   "bigrams_b": 370,
+   "containment": 0.4488,
+   "file": "data/corpus/oenopides.testimonia.jsonl",
+   "locus_a": "nausiphanes_diels_fvs2_0257",
+   "locus_b": "anaxagoras_diels_vs1_0246",
+   "ordered_overlap": {
+    "matched_tokens": 183,
+    "span_a": [
+     0,
+     190
+    ],
+    "span_b": [
+     187,
+     399
+    ],
+    "tokens_a": 388,
+    "tokens_b": 400,
+    "unmatched_tokens_a": 205,
+    "unmatched_tokens_b": 217
+   },
+   "partial_overlap": false,
+   "same_item": false,
+   "served": true,
+   "tokens_b": 400,
+   "unique_runs_if_a_dropped": [
+    "βαθεων φρεατων γινεσθαι",
+    "μεγιστα καυματα ψυχροτατον",
+    "αυτων υγρον αναφερεσθαι διο",
+    "υγρας ουσιας αναλισκειν ομβρους",
+    "βαθος τοποις πληρουσθαι",
+    "δοθεισαν ευθειαν απειρον",
+    "αυτης καθετον ευθειαν γραμμην αγαγειν",
+    "προβλημα οινοπιδης εζητησεν χρησιμον αυτο προς",
+    "γνωμων προς ορθας",
+    "δοθειση ευθυγραμμω γωνια ισην γωνιαν ευθυ γραμμον συστησασθαι προβλημα"
+   ],
+   "unique_runs_if_b_dropped": [
+    "εριζειν κυκλους γουν γραφειν εφαινεσθην",
+    "εγκλισεις τινας εμιμουντο τοιν χεροιν επικλινοντε",
+    "μαλ εσπουδακοτε ειη αν",
+    "μεμνηται ορων μειρακιων απαιδευτον πολλα βιβλια κτωμενον εφη",
+    "κοσμου ψυχην θεον",
+    "ζωδιακου διαζωσιν λοζωσιν",
+    "μεγαλου ενιαυτου περιστασιν",
+    "πρωτος επινενοηκα λεγεται",
+    "ζωδιακου κυκλου ηντινα",
+    "ιδιαν επινοιαν αφετεριζεται πυθαγοραν τε",
+    "τους αριθμους μαθειν παρα αιγυπτιων υπολαμβανουσι",
+    "ετη διατριψαι πεντε",
+    "τε οινοπιδην ομοιως συνδιατριψανα",
+    "αστρολογοις μαθειν αλλα τε",
+    "αρχης φορας επανοδος"
+   ],
+   "words_absent_from_a": 127,
+   "words_b": 400
+  },
+  {
    "bigram_coverage_a": 0.4481,
    "bigram_coverage_b": 0.2594,
    "bigrams_a": 154,
@@ -91651,66 +91711,6 @@
    ],
    "words_absent_from_a": 150,
    "words_b": 332
-  },
-  {
-   "bigram_coverage_a": 0.4475,
-   "bigram_coverage_b": 0.4378,
-   "bigrams_a": 362,
-   "bigrams_b": 370,
-   "containment": 0.4475,
-   "file": "data/corpus/oenopides.testimonia.jsonl",
-   "locus_a": "nausiphanes_diels_fvs2_0257",
-   "locus_b": "anaxagoras_diels_vs1_0246",
-   "ordered_overlap": {
-    "matched_tokens": 183,
-    "span_a": [
-     0,
-     190
-    ],
-    "span_b": [
-     187,
-     399
-    ],
-    "tokens_a": 389,
-    "tokens_b": 400,
-    "unmatched_tokens_a": 206,
-    "unmatched_tokens_b": 217
-   },
-   "partial_overlap": false,
-   "same_item": false,
-   "served": true,
-   "tokens_b": 400,
-   "unique_runs_if_a_dropped": [
-    "βαθεων φρεατων γινεσθαι",
-    "μεγιστα καυματα ψυχροτατον",
-    "αυτων υ ον αναφερεσθαι διο",
-    "υγρας ουσιας αναλισκειν ομβρους",
-    "βαθος τοποις πληρουσθαι",
-    "δοθεισαν ευθειαν απειρον",
-    "αυτης καθετον ευθειαν γραμμην αγαγειν",
-    "προβλημα οινοπιδης εζητησεν χρησιμον αυτο προς",
-    "γνωμων προς ορθας",
-    "δοθειση ευθυγραμμω γωνια ισην γωνιαν ευθυ γραμμον συστησασθαι προβλημα"
-   ],
-   "unique_runs_if_b_dropped": [
-    "εριζειν κυκλους γουν γραφειν εφαινεσθην",
-    "εγκλισεις τινας εμιμουντο τοιν χεροιν επικλινοντε",
-    "μαλ εσπουδακοτε ειη αν",
-    "μεμνηται ορων μειρακιων απαιδευτον πολλα βιβλια κτωμενον εφη",
-    "κοσμου ψυχην θεον",
-    "ζωδιακου διαζωσιν λοζωσιν",
-    "μεγαλου ενιαυτου περιστασιν",
-    "πρωτος επινενοηκα λεγεται",
-    "ζωδιακου κυκλου ηντινα",
-    "ιδιαν επινοιαν αφετεριζεται πυθαγοραν τε",
-    "τους αριθμους μαθειν παρα αιγυπτιων υπολαμβανουσι",
-    "ετη διατριψαι πεντε",
-    "τε οινοπιδην ομοιως συνδιατριψανα",
-    "αστρολογοις μαθειν αλλα τε",
-    "αρχης φορας επανοδος"
-   ],
-   "words_absent_from_a": 127,
-   "words_b": 400
   },
   {
    "bigram_coverage_a": 0.3761,
@@ -94227,9 +94227,9 @@
    "words_b": 228
   },
   {
-   "bigram_coverage_a": 0.3656,
+   "bigram_coverage_a": 0.3673,
    "bigram_coverage_b": 0.4301,
-   "bigrams_a": 227,
+   "bigrams_a": 226,
    "bigrams_b": 193,
    "containment": 0.4301,
    "file": "data/corpus/geoponica.geoponica.jsonl",
@@ -94239,15 +94239,15 @@
     "matched_tokens": 75,
     "span_a": [
      0,
-     205
+     204
     ],
     "span_b": [
      0,
      189
     ],
-    "tokens_a": 233,
+    "tokens_a": 232,
     "tokens_b": 198,
-    "unmatched_tokens_a": 158,
+    "unmatched_tokens_a": 157,
     "unmatched_tokens_b": 123
    },
    "page_offset": 12,
@@ -94256,7 +94256,6 @@
    "served": true,
    "tokens_b": 198,
    "unique_runs_if_a_dropped": [
-    "σκορπι ηκτους ιατρων",
     "φιλωτατας και πολυφρονεουσις",
     "βοειας νεαρας και προσχοας",
     "δηρον και επιθες",
@@ -98387,65 +98386,6 @@
   },
   {
    "bigram_coverage_a": 0.4079,
-   "bigram_coverage_b": 0.2199,
-   "bigrams_a": 152,
-   "bigrams_b": 282,
-   "containment": 0.4079,
-   "file": "data/corpus/nausiphanes.testimonia.jsonl",
-   "locus_a": "nausiphanes_diels_fvs2_0501",
-   "locus_b": "anaxagoras_diels_vs1_0479",
-   "ordered_overlap": {
-    "matched_tokens": 75,
-    "span_a": [
-     72,
-     156
-    ],
-    "span_b": [
-     0,
-     85
-    ],
-    "tokens_a": 156,
-    "tokens_b": 293,
-    "unmatched_tokens_a": 81,
-    "unmatched_tokens_b": 218
-   },
-   "partial_overlap": false,
-   "same_item": false,
-   "served": true,
-   "tokens_b": 293,
-   "unique_runs_if_a_dropped": [
-    "μεν επ ονοματος",
-    "ποθ αυτω λαλων",
-    "αιτιαν ηρη μελεταν χρηστος",
-    "ζητησεσιν υπ ουδενος κα τεφρονειτο",
-    "ναυ σιφανην ηδη νεανισχον οντα θραδηναι εφασκε",
-    "γινεσθαι δειν της μεν διαθεσεως της πυρρωνειου"
-   ],
-   "unique_runs_if_b_dropped": [
-    "ρητορικης γενομενος ουν τουτου μαθητης ο",
-    "αυτοφυης φιλοσοφος ηρνειτο",
-    "φημην εξαλειφειν εσπευδε πολυς",
-    "οις εκεινος εσεμυνετο φησι",
-    "μυτιληνη φιλους επιστολη οιμαι",
-    "εφυγε τους βαρυστονους",
-    "μαθητην με δοξαι",
-    "μετα μειρακιων τινων κραιπαλωντων ακουσαντα νυν πλευμονα καλων",
-    "παλιν προβας πολλα",
-    "κατειπων τανδρος υπεμφαινει",
-    "πονηρος ανθρωπος ην",
-    "επιτετηδευκως τοιαυτα εξ",
-    "δυνατον εις σοφιαν ελθειν αινισσομενος τα μαθηματα τουτον απολλοδωρος",
-    "φυσεως τα πλειστα ταυτα",
-    "ναυσιφανει τα πλειστα",
-    "αυτη λεξει φασκειν ουτως αλλ ιτυσαν ειχε",
-    "εις εκτασιν τοιαυτην ωστε μοι λοιδορεισθαι",
-    "αποκαλειν διδασκαλον εαυτον"
-   ],
-   "words_absent_from_a": 136,
-   "words_b": 293
-  },
-  {
-   "bigram_coverage_a": 0.4079,
    "bigram_coverage_b": 0.3924,
    "bigrams_a": 559,
    "bigrams_b": 581,
@@ -99119,6 +99059,65 @@
    ],
    "words_absent_from_a": 209,
    "words_b": 733
+  },
+  {
+   "bigram_coverage_a": 0.404,
+   "bigram_coverage_b": 0.2171,
+   "bigrams_a": 151,
+   "bigrams_b": 281,
+   "containment": 0.404,
+   "file": "data/corpus/nausiphanes.testimonia.jsonl",
+   "locus_a": "nausiphanes_diels_fvs2_0501",
+   "locus_b": "anaxagoras_diels_vs1_0479",
+   "ordered_overlap": {
+    "matched_tokens": 73,
+    "span_a": [
+     72,
+     154
+    ],
+    "span_b": [
+     0,
+     83
+    ],
+    "tokens_a": 154,
+    "tokens_b": 291,
+    "unmatched_tokens_a": 81,
+    "unmatched_tokens_b": 218
+   },
+   "partial_overlap": false,
+   "same_item": false,
+   "served": true,
+   "tokens_b": 291,
+   "unique_runs_if_a_dropped": [
+    "μεν επ ονοματος",
+    "ποθ αυτω λαλων",
+    "αιτιαν ηρη μελεταν χρηστος",
+    "ζητησεσιν υπ ουδενος κα τεφρονειτο",
+    "ναυ σιφανην ηδη νεανισχον οντα θραδηναι εφασκε",
+    "γινεσθαι δειν της μεν διαθεσεως της πυρρωνειου"
+   ],
+   "unique_runs_if_b_dropped": [
+    "ρητορικης γενομενος ουν τουτου μαθητης ο",
+    "αυτοφυης φιλοσοφος ηρνειτο",
+    "φημην εξαλειφειν εσπευδε πολυς",
+    "οις εκεινος εσεμυνετο φησι",
+    "μυτιληνη φιλους επιστολη οιμαι",
+    "εφυγε τους βαρυστονους",
+    "μαθητην με δοξαι",
+    "μετα μειρακιων τινων κραιπαλωντων ακουσαντα νυν πλευμονα καλων",
+    "παλιν προβας πολλα",
+    "κατειπων τανδρος υπεμφαινει",
+    "πονηρος ανθρωπος ην",
+    "επιτετηδευκως τοιαυτα εξ",
+    "δυνατον εις σοφιαν ελθειν αινισσομενος τα μαθηματα τουτον απολλοδωρος",
+    "φυσεως τα πλειστα ταυτα",
+    "ναυσιφανει τα πλειστα",
+    "αυτη λεξει φασκειν ουτως αλλ ιτυσαν ειχε",
+    "εις εκτασιν τοιαυτην ωστε μοι λοιδορεισθαι",
+    "αποκαλειν διδασκαλον εαυτον"
+   ],
+   "words_absent_from_a": 136,
+   "words_b": 291
   },
   {
    "bigram_coverage_a": 0.404,
@@ -100382,8 +100381,8 @@
    "ocr"
   ]
  },
- "partial_overlap_candidates": 108,
- "partial_overlap_candidates_served": 45,
+ "partial_overlap_candidates": 109,
+ "partial_overlap_candidates_served": 46,
  "served_droppable_by_containment": [
   {
    "band": "0.99+",
@@ -100401,17 +100400,17 @@
   },
   {
    "band": "0.80-0.90",
-   "pairs": 48,
+   "pairs": 49,
    "same_item_pairs": 25,
-   "same_item_tokens": 8451,
-   "tokens": 17527
+   "same_item_tokens": 8449,
+   "tokens": 17857
   },
   {
    "band": "0.60-0.80",
-   "pairs": 131,
-   "same_item_pairs": 116,
-   "same_item_tokens": 31386,
-   "tokens": 35460
+   "pairs": 129,
+   "same_item_pairs": 115,
+   "same_item_tokens": 30968,
+   "tokens": 34710
   },
   {
    "band": "0.40-0.60",

@@ -1,6 +1,6 @@
 {
  "expected_wrong_tokens": 0,
- "forms": 17,
+ "forms": 18,
  "how_to_read_the_error": "the expected-wrong figure treats the class share as the chance the token is that word, which overstates it. Most runner-up readings are not different words: ἔγωγέ is ἔγωγε carrying an enclitic's acute, Επειδή is Ἐπειδή with the breathing lost. A hand pass over the largest forms is what would settle it.",
  "issue": "open-greek/open-greek-corpus#31",
  "rows": [
@@ -132,6 +132,16 @@
   },
   {
    "accent_only": true,
+   "clean_class": 173,
+   "clean_hits": 173,
+   "form": "κατὰπλασσε",
+   "ocr_tokens": 2,
+   "share": 1.0,
+   "target": "κατάπλασσε",
+   "tokens": 2
+  },
+  {
+   "accent_only": true,
    "clean_class": 2366,
    "clean_hits": 2363,
    "form": "μηδὲνα",
@@ -242,12 +252,12 @@
  "rule": "the form's skeleton class has a reading holding >= 0.95 of >= 100 clean non-OCR tokens, and the repair changes accents only: breathings, iota subscript and diaeresis are byte-identical between the form and its target.",
  "scope": "our own OCR only (source `ocr`). cgpg is calfa-co's OCR and first1k, perseus, dfhg, pta and saws are other people's editions that this repo republishes; whether we may correct those is a policy question nothing in docs/ answers, and holding them costs 3.5% of the tranche.",
  "status": "waiting on cisco. Every token here is wrong as it stands, since a non-final grave is not Greek, so the question is not whether to leave them right but whether this rule is right often enough to be worth the wrong ones it will introduce.",
- "token_weighted_share": 0.9961,
- "tokens": 57,
+ "token_weighted_share": 0.9962,
+ "tokens": 59,
  "what": "the repair tranche proposed for issue #31, NOT APPLIED",
  "what_it_would_NOT_touch": {
-  "marks_moved": 1896,
-  "undecided": 31468,
+  "marks_moved": 1897,
+  "undecided": 31467,
   "why": "moving a breathing or an iota subscript is a lexical claim, not a stress one, and belongs in its own tranche"
  }
 }
