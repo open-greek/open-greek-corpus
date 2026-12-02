@@ -137,9 +137,9 @@
  ],
  "by_source": [
   {
-   "rate": 0.000947,
+   "rate": 0.000948,
    "source": "ocr",
-   "tokens": 23489
+   "tokens": 23491
   },
   {
    "rate": 0.000395,
@@ -193,7 +193,7 @@
   }
  ],
  "counting_basis": "Greek regex runs in the checked frequency projection: shared collated attestations count once; unresolved, damaged, restored, and incomplete readings are excluded where explicit lexical eligibility is supplied",
- "forms": 25611,
+ "forms": 25612,
  "issue": "open-greek/open-greek-corpus#31",
  "largest_forms": [
   {
@@ -1048,7 +1048,7 @@
      "form": "τὀῦ"
     },
     "dropped": {
-     "attested": 968294,
+     "attested": 968293,
      "form": "τοῦ"
     }
    },
@@ -2038,7 +2038,7 @@
      "form": "τὀυ"
     },
     "dropped": {
-     "attested": 10881,
+     "attested": 10879,
      "form": "του"
     }
    },
@@ -4598,19 +4598,19 @@
   }
  ],
  "repair_reach": {
-  "tokens_with_exactly_one": 8780,
-  "tokens_with_more_than_one_attested_shape": 14680,
-  "tokens_with_none": 17892
+  "tokens_with_exactly_one": 8787,
+  "tokens_with_more_than_one_attested_shape": 14676,
+  "tokens_with_none": 17891
  },
- "served_tokens": 65272413,
+ "served_tokens": 65271513,
  "share": 0.000634,
  "skeleton_class": {
-  "accent_only_forms": 2658,
-  "accent_only_tokens": 7988,
+  "accent_only_forms": 2659,
+  "accent_only_tokens": 7990,
   "base": {
    "excludes": "OCR sources, and every flagged form, so an illegal form cannot vote on the legal one",
-   "forms": 1160589,
-   "tokens": 36120654
+   "forms": 1160592,
+   "tokens": 36120619
   },
   "decided": [
    {
@@ -4897,12 +4897,12 @@
    },
    {
     "accent_only": true,
-    "clean_class": 527924,
+    "clean_class": 527922,
     "clean_hits": 516100,
     "form": "τὸῦ",
     "ocr_tokens": 0,
     "runner_up": {
-     "clean_tokens": 7351,
+     "clean_tokens": 7349,
      "form": "του"
     },
     "share": 0.9776,
@@ -5161,12 +5161,12 @@
    },
    {
     "accent_only": true,
-    "clean_class": 527924,
+    "clean_class": 527922,
     "clean_hits": 516100,
     "form": "τὸυ",
     "ocr_tokens": 0,
     "runner_up": {
-     "clean_tokens": 7351,
+     "clean_tokens": 7349,
      "form": "του"
     },
     "share": 0.9776,
@@ -9958,9 +9958,9 @@
     "tokens": 4
    }
   ],
-  "decided_forms_total": 3558,
+  "decided_forms_total": 3560,
   "decided_is_a_sample": "the 400 largest by flagged tokens, of decided_forms_total. The tranche sheets are emitted from the full list; a sheet built from this sample truncates the pass, which is how the 2026-08-10 third-party apply missed 418 eligible forms.",
-  "marks_moved_tokens": 1896,
+  "marks_moved_tokens": 1897,
   "page_diffusion": {
    "distinct_scan_pages": 15215,
    "reading": "a re-OCR reaches a few percent of this class; it is spread thin, not concentrated on bad pages",
@@ -9988,20 +9988,20 @@
    },
    {
     "bucket": "dominant >= 0.9",
-    "forms": 3558,
-    "tokens": 9884
+    "forms": 3560,
+    "tokens": 9887
    },
    {
     "bucket": "no clean sibling",
-    "forms": 16620,
-    "tokens": 19373
+    "forms": 16619,
+    "tokens": 19372
    }
   ],
   "what": "for each flagged form, which clean Greek word has its letters. Grouped on the letter skeleton with every combining mark stripped, counted over the non-OCR corpus only, with a grave on the last nucleus read as an acute because that alternation is positional.",
   "why_this_and_not_the_four_shapes": "the block above is still true: no mechanical reshaping of the accent is right for a majority. That is a fact about those four shapes, not about the class. Asking which word it is decides half the mass and gets every counterexample above right, including that ἐπεὶδὴ is ἐπειδή, where the grave is dropped rather than moved."
  },
- "surface_served_tokens": 65555088,
- "tokens": 41352,
+ "surface_served_tokens": 65554188,
+ "tokens": 41354,
  "what": "served tokens carrying a grave on a syllable that is not the ultima, partitioned by source, edition and by what a repair could be pointed at",
  "works_touched": 1647
 }

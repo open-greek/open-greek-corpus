@@ -4,20 +4,20 @@
  "generated_from": {
   "completeness": {
    "path": "data/inventory/completeness-batch-report.json",
-   "sha256": "22db7f44889ca34ecd5f4276440058796c1c916b49ba2f227c2eda4e002e011e"
+   "sha256": "f0a91f15b53cd95b225980791b1958d7f8c24caf0d86705b971dbda72f9709ea"
   },
   "corpus_catalog": {
    "path": "data/corpus_catalog.tsv",
-   "sha256": "7a520d90fbc7bbf3035f7374924ce41a8b18eebdeeb9eaa4bc129a0e27127bc1"
+   "sha256": "cabae542e926ac79caa8a54248bcad57e2604f2ed2e278cd93da2d946d965c7a"
   },
-  "corpus_sha256": "381f1e34eb101b67c2f7b42f3b29865695f76cc69cd6a95c0d9f9e69415bde7d",
+  "corpus_sha256": "198896e776965c8c81c86dd0a9ff24cfff4f50881339ef1f4822f71f448d7be3",
   "correction_stamp_gap": {
    "path": "data/correction_stamp_gap.json",
-   "sha256": "d2d57f8011850285e08ec15f2878b70278b2c16b4e01734f6924a19889ea95eb"
+   "sha256": "d0199d6371b8dcd587ce02020c8a04ffa03f408430a6add95e3e9e22434bc3ac"
   },
   "nonfinal_graves": {
    "path": "data/nonfinal_graves.json",
-   "sha256": "ac657562c136949b0d2d17b3850407b74662b314348e5c5318a2a00955952749"
+   "sha256": "532547530f8c93547eeaddcd83f70ac54c521009c8757bc9954795a5fdb22663"
   },
   "source_components": {
    "artifact": "data/source_component_tokens.json",
@@ -53,7 +53,7 @@
      "works": 528
     },
     "first1k": {
-     "analysis_tokens": 21865729,
+     "analysis_tokens": 21865694,
      "passages": 269504,
      "works": 1041
     },
@@ -78,7 +78,7 @@
      "works": 3
     },
     "ocr": {
-     "analysis_tokens": 24790858,
+     "analysis_tokens": 24789993,
      "passages": 1284483,
      "works": 1246
     },
@@ -108,7 +108,7 @@
      "works": 3
     }
    },
-   "corpus_sha256": "381f1e34eb101b67c2f7b42f3b29865695f76cc69cd6a95c0d9f9e69415bde7d",
+   "corpus_sha256": "198896e776965c8c81c86dd0a9ff24cfff4f50881339ef1f4822f71f448d7be3",
    "counting_basis": "Greek regex runs in the checked frequency projection: shared collated attestations count once; unresolved, damaged, restored, and incomplete readings are excluded where explicit lexical eligibility is supplied",
    "mixed_works": {
     "apollonius-geom.conica": {
@@ -292,12 +292,12 @@
     }
    },
    "scope": "Source, edition and license describe components. Correction stamps do not establish correction coverage of another component; mixed OCR/digital works have no assessed whole-work correction status.",
-   "sha256": "8ecfa9446ffd3005009de44b844dedce7e58a64b883cdc381565e7b8fbcf5aa1",
+   "sha256": "9880bbe8f27bc340b0d6ab6b359346548049614d4db3613582f989fd60dfe508",
    "totals": {
-    "analysis_tokens": 65272413,
+    "analysis_tokens": 65271513,
     "mixed_ocr_analysis_tokens": 552999,
     "mixed_works": 4,
-    "ocr_analysis_tokens": 29142218,
+    "ocr_analysis_tokens": 29141353,
     "ocr_passages": 1295897,
     "ocr_works": 1445,
     "passages": 1913683,
@@ -325,18 +325,18 @@
     "global_raw_bounds_status": "withheld-component-provenance-unassessed",
     "legacy_homogeneous_work_bucket": {
      "lower_bound_share": 0.032,
-     "lower_bound_tokens": 2089868,
+     "lower_bound_tokens": 2089791,
      "lower_bound_works": 389,
      "scope": "Stamp-gap bounds within homogeneous works classified raw by the catalog; not global raw-OCR bounds.",
      "tokens_in_stamp_gap": 472361,
      "upper_bound_share": 0.0393,
-     "upper_bound_tokens": 2562229,
+     "upper_bound_tokens": 2562152,
      "upper_bound_works": 411,
      "works_in_stamp_gap": 22
     },
     "mixed_ocr_tokens": 552999,
     "mixed_works": 4,
-    "ocr_component_tokens": 29142218
+    "ocr_component_tokens": 29141353
    },
    "issue": "https://github.com/open-greek/open-greek-corpus/issues/2",
    "key": "raw-ocr-coverage",
@@ -346,9 +346,9 @@
   },
   {
    "current_measurement": {
-    "forms": 25611,
+    "forms": 25612,
     "share": 0.000634,
-    "tokens": 41352,
+    "tokens": 41354,
     "works": 1647
    },
    "issue": "https://github.com/open-greek/open-greek-corpus/issues/31",
@@ -15085,7 +15085,7 @@
     },
     "preserved_index_passages": 501,
     "publication": {
-     "declared_release": "corpus-2026-11-30",
+     "declared_release": "corpus-2026-12-03",
      "reopen_when": "A newly identified surviving Greek source, missing edition page, incorrect work boundary, or invalidated source/reading audit changes this coverage evidence.",
      "tracker_close_criterion": "Close only after these audited corpus bytes are in a tagged release; name that tag in the closing comment."
     },
@@ -16228,7 +16228,7 @@
      }
     },
     "publication": {
-     "declared_release": "corpus-2026-11-30",
+     "declared_release": "corpus-2026-12-03",
      "reopen_when": "A newly identified surviving Greek source, missing edition page, incorrect work boundary, or invalidated source/reading audit changes this coverage evidence.",
      "tracker_close_criterion": "Close only after these audited corpus bytes are in a tagged release; name that tag in the closing comment."
     },
@@ -16261,7 +16261,7 @@
     },
     "complete": true,
     "publication": {
-     "declared_release": "corpus-2026-11-30",
+     "declared_release": "corpus-2026-12-03",
      "reopen_when": "A newly identified surviving Greek source, missing edition page, incorrect work boundary, or invalidated source/reading audit changes this coverage evidence.",
      "tracker_close_criterion": "Close only after these audited corpus bytes are in a tagged release; name that tag in the closing comment."
     },
@@ -16366,7 +16366,7 @@
     },
     "complete": true,
     "publication": {
-     "declared_release": "corpus-2026-11-30",
+     "declared_release": "corpus-2026-12-03",
      "reopen_when": "A newly identified surviving Greek source, missing edition page, incorrect work boundary, or invalidated source/reading audit changes this coverage evidence.",
      "tracker_close_criterion": "Close only after these audited corpus bytes are in a tagged release; name that tag in the closing comment."
     },
@@ -16461,7 +16461,7 @@
     ],
     "complete": true,
     "publication": {
-     "declared_release": "corpus-2026-11-30",
+     "declared_release": "corpus-2026-12-03",
      "reopen_when": "A newly identified surviving Greek source, missing edition page, incorrect work boundary, or invalidated source/reading audit changes this coverage evidence.",
      "tracker_close_criterion": "Close only after these audited corpus bytes are in a tagged release; name that tag in the closing comment."
     },
