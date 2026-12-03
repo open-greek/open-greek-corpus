@@ -8,8 +8,8 @@
     "ocr",
     "ocr-masked"
    ],
-   "n_token_occurrences": 36130160,
-   "n_unique_forms": 1165946,
+   "n_token_occurrences": 36130157,
+   "n_unique_forms": 1165944,
    "n_works": 2498,
    "sources": [
     "byzantine_vernacular",
@@ -29,11 +29,11 @@
    ]
   },
   "counts": {
-   "ocr_works": 1444,
-   "ocr_works_ranked": 832,
+   "ocr_works": 1445,
+   "ocr_works_ranked": 833,
    "ocr_works_with_witness": 210,
-   "secondary_files": 561,
-   "skipped": 139,
+   "secondary_files": 562,
+   "skipped": 140,
    "tei_primary_ocr_secondary_pairs": 212
   },
   "generated_by": "scripts/build_ocr_quality_report.py",
@@ -232,6 +232,10 @@
    {
     "reason": "secondary file has no primary in corpus_editions.json (fully displaced or renamed slug); not paired",
     "slug": "eratosthenes-et-eratosthenica.catasterismi.duplicate-read"
+   },
+   {
+    "reason": "secondary file has no primary in corpus_editions.json (fully displaced or renamed slug); not paired",
+    "slug": "eunapius.vitae-sophistarum-didot-1849.duplicate-read-merged"
    },
    {
     "reason": "secondary file has no primary in corpus_editions.json (fully displaced or renamed slug); not paired",
@@ -628,9 +632,9 @@
    "max": 0.4788,
    "median": 0.1305,
    "min": 0.0105,
-   "n": 832,
+   "n": 833,
    "q1": 0.0905,
-   "q3": 0.1643
+   "q3": 0.1644
   },
   "witness_counting_basis": "Primary bigrams use contiguous eligible runs, never crossing an unresolved or excluded token. Opaque analysis-only projections supply no adjacency evidence. Secondary bigrams measure the archived source surface as a separate witness-quality diagnostic; they are not ordinary corpus attestations."
  },
@@ -1477,9 +1481,9 @@
    "n_surface_tokens": 144804,
    "n_tokens": 144804,
    "n_tokens_checked": 83401,
-   "n_unattested": 6930,
+   "n_unattested": 6928,
    "source": "ocr",
-   "unattested_rate": 0.083093
+   "unattested_rate": 0.083069
   },
   "anonymi-in-oppiani-opera.in-oppiani-halieutica-exegesis-e-cod-paris-gr-2735": {
    "edition": "qwen36-scholia_oppianum_bussemaker_didot",
@@ -1605,12 +1609,12 @@
   },
   "antonius-diogenes.hercher": {
    "edition": "qwen36-antonius_diogenes_hercher",
-   "n_surface_tokens": 100171,
-   "n_tokens": 100171,
+   "n_surface_tokens": 100168,
+   "n_tokens": 100168,
    "n_tokens_checked": 60254,
-   "n_unattested": 8398,
+   "n_unattested": 8401,
    "source": "ocr",
-   "unattested_rate": 0.139377
+   "unattested_rate": 0.139426
   },
   "aphthonius.progymnasmata": {
    "edition": "qwen36-aphthonius_progymnasmata",
@@ -4598,9 +4602,9 @@
    "n_surface_tokens": 131294,
    "n_tokens": 131294,
    "n_tokens_checked": 75954,
-   "n_unattested": 6788,
+   "n_unattested": 6785,
    "source": "ocr",
-   "unattested_rate": 0.08937
+   "unattested_rate": 0.08933
   },
   "cyrus-rhetor.peri-diaphoras-staseos": {
    "edition": "migne-ocr-qwen36",
@@ -4613,21 +4617,21 @@
   },
   "damascius.de-principiis": {
    "edition": "ruelle-qwen36-hathitrust-rover",
-   "n_surface_tokens": 118079,
-   "n_tokens": 118079,
-   "n_tokens_checked": 64243,
-   "n_unattested": 2758,
+   "n_surface_tokens": 118062,
+   "n_tokens": 118062,
+   "n_tokens_checked": 64248,
+   "n_unattested": 2747,
    "source": "ocr",
-   "unattested_rate": 0.042931
+   "unattested_rate": 0.042756
   },
   "damascius.in-parmenidem": {
    "edition": "ruelle-qwen36-hathitrust-rover",
    "n_surface_tokens": 131034,
    "n_tokens": 131034,
-   "n_tokens_checked": 68378,
-   "n_unattested": 3570,
+   "n_tokens_checked": 68380,
+   "n_unattested": 3566,
    "source": "ocr",
-   "unattested_rate": 0.05221
+   "unattested_rate": 0.05215
   },
   "damascius.vita-isidori-ap-sudam-hesychium-photium-et-e-cod-vat": {
    "edition": "qwen36-damascius-boissonade",
@@ -5311,12 +5315,12 @@
   },
   "epicurus.deperditorum-librorum-reliquiae": {
    "edition": "qwen36-usener-epicurea-1887",
-   "n_surface_tokens": 64435,
-   "n_tokens": 64435,
+   "n_surface_tokens": 64434,
+   "n_tokens": 64434,
    "n_tokens_checked": 36569,
-   "n_unattested": 3661,
+   "n_unattested": 3662,
    "source": "ocr",
-   "unattested_rate": 0.100112
+   "unattested_rate": 0.100139
   },
   "epigenes.fragmenta": {
    "edition": "kock-caf2-ocr-frag",
@@ -5329,12 +5333,12 @@
   },
   "epigonus-ap-cougny-v1": {
    "edition": "qwen36-epigonus_ap_cougny_v1",
-   "n_surface_tokens": 79318,
-   "n_tokens": 79318,
-   "n_tokens_checked": 53778,
-   "n_unattested": 15179,
+   "n_surface_tokens": 79317,
+   "n_tokens": 79317,
+   "n_tokens_checked": 53779,
+   "n_unattested": 15180,
    "source": "ocr",
-   "unattested_rate": 0.282253,
+   "unattested_rate": 0.282266,
    "witness": {
     "agreement_primary_in_secondary": 0.009838,
     "agreement_secondary_in_primary": 0.174603,
@@ -5442,12 +5446,12 @@
   },
   "etymologicum-gudianum.etymologicum-gudianum-lion-zeiai": {
    "edition": "qwen36-etym-gudianum-sturz-bsb",
-   "n_surface_tokens": 323263,
-   "n_tokens": 323263,
-   "n_tokens_checked": 182082,
-   "n_unattested": 34506,
+   "n_surface_tokens": 323264,
+   "n_tokens": 323264,
+   "n_tokens_checked": 182083,
+   "n_unattested": 34505,
    "source": "ocr",
-   "unattested_rate": 0.189508
+   "unattested_rate": 0.189501
   },
   "euagon.fragmenta": {
    "edition": "qwen36-clearchus_soli_fhg2",
@@ -5570,6 +5574,15 @@
    "n_unattested": 138,
    "source": "ocr",
    "unattested_rate": 0.195191
+  },
+  "eunapius.vitae-sophistarum-didot-1849": {
+   "edition": "qwen36-himerius_dubner_didot",
+   "n_surface_tokens": 16131,
+   "n_tokens": 16131,
+   "n_tokens_checked": 9773,
+   "n_unattested": 1855,
+   "source": "ocr",
+   "unattested_rate": 0.189809
   },
   "eunicus.fragmentum": {
    "edition": "kock-caf1-ocr-frag",
@@ -5718,9 +5731,9 @@
    "n_surface_tokens": 539885,
    "n_tokens": 539885,
    "n_tokens_checked": 310127,
-   "n_unattested": 83274,
+   "n_unattested": 83273,
    "source": "ocr",
-   "unattested_rate": 0.268516
+   "unattested_rate": 0.268513
   },
   "eustathius-thessalonicensis.pindar-eustathius-westermann": {
    "edition": "westermann-1845-source-scoped",
@@ -7779,12 +7792,12 @@
   },
   "himerius.declamationes-et-orationes": {
    "edition": "qwen36-himerius_dubner_didot",
-   "n_surface_tokens": 232103,
-   "n_tokens": 232103,
-   "n_tokens_checked": 135600,
-   "n_unattested": 28911,
+   "n_surface_tokens": 37032,
+   "n_tokens": 37032,
+   "n_tokens_checked": 22811,
+   "n_unattested": 4169,
    "source": "ocr",
-   "unattested_rate": 0.213208
+   "unattested_rate": 0.182763
   },
   "hipparchus-comedy.fragmenta": {
    "edition": "bergk-plg2-ocr-frag",
@@ -27352,12 +27365,12 @@
   },
   "theodoretus.quaestiones-in-libros-regnorum-et-paralipomenon": {
    "edition": "migne-ocr-qwen36",
-   "n_surface_tokens": 58247,
-   "n_tokens": 58247,
-   "n_tokens_checked": 34687,
-   "n_unattested": 5409,
+   "n_surface_tokens": 58246,
+   "n_tokens": 58246,
+   "n_tokens_checked": 34688,
+   "n_unattested": 5410,
    "source": "ocr",
-   "unattested_rate": 0.155937
+   "unattested_rate": 0.155962
   },
   "theodoretus.quaestiones-in-octateuchum": {
    "edition": "migne-ocr-qwen36",
@@ -28068,9 +28081,9 @@
    "n_surface_tokens": 104827,
    "n_tokens": 104827,
    "n_tokens_checked": 64699,
-   "n_unattested": 9978,
+   "n_unattested": 9977,
    "source": "ocr",
-   "unattested_rate": 0.154222,
+   "unattested_rate": 0.154206,
    "witness": {
     "agreement_primary_in_secondary": 0.018485,
     "agreement_secondary_in_primary": 0.484076,
@@ -28676,7 +28689,6 @@
   "euphorion.fragmenta",
   "cougny-appendix-nova.didot-anthologia-v3",
   "paulus-silentiarius.descriptio-sanctae-sophiae",
-  "himerius.declamationes-et-orationes",
   "porphyrius.ei-s-ta-rmonika-ptolemai-ou-u-po-mnhma",
   "joannes-tzetzes.tzetzes-historiae-kiessling",
   "pherecrates.fragmenta",
@@ -28721,6 +28733,7 @@
   "eratosthenes-et-eratosthenica.catasterismi",
   "joannes-chrysostomus.in-epistulam-ad-galatas-commentarius",
   "gregorius-nazianzenus.in-seipsum-cum-rure-rediisset-post-ea-quae-maximo-perpetrata",
+  "eunapius.vitae-sophistarum-didot-1849",
   "etymologicum-gudianum.etymologicum-gudianum-lion-zeiai",
   "damascius.vita-isidori-ap-sudam-hesychium-photium-et-e-cod-vat",
   "scholia-in-lycophronem.scholia-in-lycophronem-scholia-vetera-et-recentiora-partim-isaac-et",
@@ -28733,6 +28746,7 @@
   "joannes-chrysostomus.ascetam-facetiis-uti-non-debere-sp",
   "photius.lexicon",
   "gregorius-nyssenus.de-beneficentia-vulgo-de-pauperibus-amandis-i",
+  "himerius.declamationes-et-orationes",
   "aristaenetus.epistulae",
   "priscianus.metaphrasis-in-theophrastum",
   "basilius-theology.consolatoria-ad-aegrotum-sp-sub-auctore-proclo",
@@ -28932,8 +28946,8 @@
   "joannes-chrysostomus.in-epistulam-ad-romanos-homiliae-1-32",
   "joannes-chrysostomus.in-epistulam-i-ad-corinthios-homiliae-1-44",
   "joannes-chrysostomus.ad-stagirium-daemone-vexatum-lib-1-3",
-  "theodoretus.de-providentia-orationes-decem",
   "antonius-diogenes.hercher",
+  "theodoretus.de-providentia-orationes-decem",
   "basilius-theology.homilia-de-invidia",
   "gregorius-nyssenus.contra-fatum",
   "joannes-chrysostomus.in-sanctum-lucianum-martyrem",
@@ -29231,8 +29245,8 @@
   "georgius-diaeretes.scholia-eis-to-peri-eureseos-hermogenous",
   "theophylactus-achridensis.de-iis-quorum-latini-incusantur",
   "anaximander.testimonia",
-  "anonymi-in-hermogenis-de-statibus.scholia-eis-tas-hermogenous-staseis",
   "pythagoristae-d-k.testimonia-et-fragmenta",
+  "anonymi-in-hermogenis-de-statibus.scholia-eis-tas-hermogenous-staseis",
   "troilus-sophista.prolegomena-tes-rhetorikes-hermogenous",
   "joannes-damascenus.adversus-iconoclastas-sp",
   "joannes-damascenus.commentarii-in-epistulas-pauli-dub",

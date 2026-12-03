@@ -61,7 +61,6 @@
   "data/corpus/heron.geometrica.jsonl": 4,
   "data/corpus/hesychius-lexicography.lexicon-p-w.jsonl": 4,
   "data/corpus/hierocles-philosophy.hqikh-stoixei-wsis.jsonl": 1,
-  "data/corpus/himerius.declamationes-et-orationes.jsonl": 26,
   "data/corpus/hippasus.testimonia.jsonl": 2,
   "data/corpus/hippocrates.testimonia.jsonl": 3,
   "data/corpus/hippon.testimonia.jsonl": 3,
@@ -161,6 +160,7 @@
   "data/corpus_secondary/empedocles.testimonia.jsonl": 65,
   "data/corpus_secondary/epicharmus-et-pseudepicharmea.testimonia.jsonl": 5,
   "data/corpus_secondary/euclides-geom.sectio-canonis-sp.jsonl": 2,
+  "data/corpus_secondary/eunapius.vitae-sophistarum-didot-1849.duplicate-read-merged.jsonl": 5,
   "data/corpus_secondary/eurytus.testimonia.jsonl": 1,
   "data/corpus_secondary/eusebius-scr-eccl.commentaria-in-psalmos.jsonl": 6,
   "data/corpus_secondary/flavius-justinianus-imperator.novellae.jsonl": 28,
@@ -170,7 +170,6 @@
   "data/corpus_secondary/hecataeus-abderita.testimonia-2.jsonl": 5,
   "data/corpus_secondary/heraclitus-philosophy.testimonia.jsonl": 14,
   "data/corpus_secondary/hesychius-lexicography.lexicon-o.reviewed-duplicate-witnesses.jsonl": 1,
-  "data/corpus_secondary/himerius.declamationes-et-orationes.duplicate-read-merged.jsonl": 12,
   "data/corpus_secondary/hippasus.testimonia.jsonl": 4,
   "data/corpus_secondary/hippocrates.testimonia.jsonl": 3,
   "data/corpus_secondary/hippon.testimonia.jsonl": 4,
@@ -223,11 +222,11 @@
   "data/corpus_secondary/xenophanes.testimonia.jsonl": 9,
   "data/corpus_secondary/zeno-philosophy.testimonia.jsonl": 9
  },
- "candidates": 2239,
- "clean_second_copies": 711,
- "clean_second_copies_served": 205,
- "clean_second_copies_served_tokens": 59876,
- "clean_second_copies_tokens": 228544,
+ "candidates": 2206,
+ "clean_second_copies": 705,
+ "clean_second_copies_served": 200,
+ "clean_second_copies_served_tokens": 58151,
+ "clean_second_copies_tokens": 226459,
  "duplicate_runs": {
   "detail": [
    {
@@ -304,21 +303,6 @@
     "second_copy_pages": 5,
     "served": false,
     "tokens_b": 1514
-   },
-   {
-    "containment_max": 0.624,
-    "containment_min": 0.5696,
-    "file": "data/corpus_secondary/himerius.declamationes-et-orationes.duplicate-read-merged.jsonl",
-    "first_page": 586,
-    "item": "himerius_dubner_didot",
-    "last_page": 589,
-    "links": 4,
-    "page_offset": 18,
-    "pairs": 4,
-    "run": "himerius_dubner_didot+18@586",
-    "second_copy_pages": 4,
-    "served": false,
-    "tokens_b": 1495
    },
    {
     "containment_max": 0.7893,
@@ -562,17 +546,17 @@
    }
   ],
   "min_links": 3,
-  "runs": 22,
+  "runs": 21,
   "served_runs": 0,
   "served_tokens_in_second_reads": 0,
   "what": "consecutive pages repeating at a fixed offset inside one scan item: a leaf-run the OCR delivered twice",
   "why": "containment asks whether two pages say the same thing, and a second read garbled differently enough fails that test however safe the gate is. Position asks something the garbling cannot touch, so a run admits a pair the score alone would refuse. It admits it for CONSIDERATION only; every post-condition in collapse_duplicate_reads.py still has to pass before any page is displaced."
  },
- "files_scanned": 4500,
+ "files_scanned": 4502,
  "issue": "open-greek/open-greek-corpus#33",
  "method": "bigram containment over min(|a|,|b|), which ignores reading order; the shed in carve_cgpg_volume.py uses difflib similarity, which a column-reordered second read defeats (PG118 loci 22 and 24 scored 0.482 there and 0.841 here)",
- "overlapping_not_copies": 1528,
- "overlapping_not_copies_tokens": 652722,
+ "overlapping_not_copies": 1501,
+ "overlapping_not_copies_tokens": 641273,
  "pairs": [
   {
    "bigram_coverage_a": 0.9808,
@@ -27273,40 +27257,6 @@
    "words_b": 726
   },
   {
-   "bigram_coverage_a": 0.7429,
-   "bigram_coverage_b": 0.7386,
-   "bigrams_a": 175,
-   "bigrams_b": 176,
-   "containment": 0.7429,
-   "file": "data/corpus/himerius.declamationes-et-orationes.jsonl",
-   "locus_a": "himerius_dubner_didot_0459",
-   "locus_b": "himerius_dubner_didot_0461",
-   "ordered_overlap": {
-    "matched_tokens": 158,
-    "span_a": [
-     0,
-     182
-    ],
-    "span_b": [
-     0,
-     183
-    ],
-    "tokens_a": 182,
-    "tokens_b": 183,
-    "unmatched_tokens_a": 24,
-    "unmatched_tokens_b": 25
-   },
-   "page_offset": 2,
-   "partial_overlap": false,
-   "same_item": true,
-   "served": true,
-   "tokens_b": 183,
-   "unique_runs_if_a_dropped": [],
-   "unique_runs_if_b_dropped": [],
-   "words_absent_from_a": 24,
-   "words_b": 183
-  },
-  {
    "bigram_coverage_a": 0.7426,
    "bigram_coverage_b": 0.7426,
    "bigrams_a": 676,
@@ -28820,44 +28770,6 @@
   },
   {
    "bigram_coverage_a": 0.7372,
-   "bigram_coverage_b": 0.7225,
-   "bigrams_a": 392,
-   "bigrams_b": 400,
-   "containment": 0.7372,
-   "file": "data/corpus/himerius.declamationes-et-orationes.jsonl",
-   "locus_a": "himerius_dubner_didot_0257",
-   "locus_b": "himerius_dubner_didot_0273",
-   "ordered_overlap": {
-    "matched_tokens": 354,
-    "span_a": [
-     0,
-     410
-    ],
-    "span_b": [
-     0,
-     417
-    ],
-    "tokens_a": 410,
-    "tokens_b": 417,
-    "unmatched_tokens_a": 56,
-    "unmatched_tokens_b": 63
-   },
-   "page_offset": 16,
-   "partial_overlap": false,
-   "same_item": true,
-   "served": true,
-   "tokens_b": 417,
-   "unique_runs_if_a_dropped": [
-    "πεισας διταλαντω μισθω"
-   ],
-   "unique_runs_if_b_dropped": [
-    "λ λ ι α ν"
-   ],
-   "words_absent_from_a": 52,
-   "words_b": 417
-  },
-  {
-   "bigram_coverage_a": 0.7372,
    "bigram_coverage_b": 0.6886,
    "bigrams_a": 156,
    "bigrams_b": 167,
@@ -29850,40 +29762,6 @@
    ],
    "words_absent_from_a": 76,
    "words_b": 617
-  },
-  {
-   "bigram_coverage_a": 0.7336,
-   "bigram_coverage_b": 0.7309,
-   "bigrams_a": 274,
-   "bigrams_b": 275,
-   "containment": 0.7336,
-   "file": "data/corpus/himerius.declamationes-et-orationes.jsonl",
-   "locus_a": "himerius_dubner_didot_0622",
-   "locus_b": "himerius_dubner_didot_0624",
-   "ordered_overlap": {
-    "matched_tokens": 236,
-    "span_a": [
-     1,
-     277
-    ],
-    "span_b": [
-     1,
-     280
-    ],
-    "tokens_a": 278,
-    "tokens_b": 281,
-    "unmatched_tokens_a": 42,
-    "unmatched_tokens_b": 45
-   },
-   "page_offset": 2,
-   "partial_overlap": false,
-   "same_item": true,
-   "served": true,
-   "tokens_b": 281,
-   "unique_runs_if_a_dropped": [],
-   "unique_runs_if_b_dropped": [],
-   "words_absent_from_a": 35,
-   "words_b": 281
   },
   {
    "bigram_coverage_a": 0.7333,
@@ -31881,46 +31759,6 @@
    "words_b": 187
   },
   {
-   "bigram_coverage_a": 0.7252,
-   "bigram_coverage_b": 0.7235,
-   "bigrams_a": 404,
-   "bigrams_b": 405,
-   "containment": 0.7252,
-   "file": "data/corpus/himerius.declamationes-et-orationes.jsonl",
-   "locus_a": "himerius_dubner_didot_0261",
-   "locus_b": "himerius_dubner_didot_0277",
-   "ordered_overlap": {
-    "matched_tokens": 359,
-    "span_a": [
-     0,
-     422
-    ],
-    "span_b": [
-     0,
-     423
-    ],
-    "tokens_a": 422,
-    "tokens_b": 423,
-    "unmatched_tokens_a": 63,
-    "unmatched_tokens_b": 64
-   },
-   "page_offset": 16,
-   "partial_overlap": false,
-   "same_item": true,
-   "served": true,
-   "tokens_b": 423,
-   "unique_runs_if_a_dropped": [
-    "μεσημβρια τυγχανει ωρα",
-    "κουχ εφηκισα εχετω"
-   ],
-   "unique_runs_if_b_dropped": [
-    "μεσημερια εγγυωμην ωσα",
-    "κουκ εφηκτα εγεντο"
-   ],
-   "words_absent_from_a": 52,
-   "words_b": 423
-  },
-  {
    "bigram_coverage_a": 0.725,
    "bigram_coverage_b": 0.7143,
    "bigrams_a": 200,
@@ -33026,44 +32864,6 @@
    ],
    "words_absent_from_a": 84,
    "words_b": 686
-  },
-  {
-   "bigram_coverage_a": 0.7224,
-   "bigram_coverage_b": 0.7205,
-   "bigrams_a": 389,
-   "bigrams_b": 390,
-   "containment": 0.7224,
-   "file": "data/corpus_secondary/himerius.declamationes-et-orationes.duplicate-read-merged.jsonl",
-   "locus_a": "himerius_dubner_didot_0606",
-   "locus_b": "himerius_dubner_didot_0614",
-   "ordered_overlap": {
-    "matched_tokens": 342,
-    "span_a": [
-     0,
-     403
-    ],
-    "span_b": [
-     0,
-     403
-    ],
-    "tokens_a": 403,
-    "tokens_b": 403,
-    "unmatched_tokens_a": 61,
-    "unmatched_tokens_b": 61
-   },
-   "page_offset": 8,
-   "partial_overlap": false,
-   "same_item": true,
-   "served": false,
-   "tokens_b": 403,
-   "unique_runs_if_a_dropped": [
-    "κομικης ρωμολογιας καταπεπληκται"
-   ],
-   "unique_runs_if_b_dropped": [
-    "κομψης ρομολογιας καταπεπλησθαι"
-   ],
-   "words_absent_from_a": 57,
-   "words_b": 403
   },
   {
    "bigram_coverage_a": 0.716,
@@ -34213,44 +34013,6 @@
    ],
    "words_absent_from_a": 94,
    "words_b": 696
-  },
-  {
-   "bigram_coverage_a": 0.7163,
-   "bigram_coverage_b": 0.7022,
-   "bigrams_a": 349,
-   "bigrams_b": 356,
-   "containment": 0.7163,
-   "file": "data/corpus_secondary/himerius.declamationes-et-orationes.duplicate-read-merged.jsonl",
-   "locus_a": "himerius_dubner_didot_0589",
-   "locus_b": "himerius_dubner_didot_0591",
-   "ordered_overlap": {
-    "matched_tokens": 306,
-    "span_a": [
-     0,
-     361
-    ],
-    "span_b": [
-     0,
-     366
-    ],
-    "tokens_a": 361,
-    "tokens_b": 366,
-    "unmatched_tokens_a": 55,
-    "unmatched_tokens_b": 60
-   },
-   "page_offset": 2,
-   "partial_overlap": false,
-   "same_item": true,
-   "served": false,
-   "tokens_b": 366,
-   "unique_runs_if_a_dropped": [
-    "ουδεις ουδεν εληπτεκα"
-   ],
-   "unique_runs_if_b_dropped": [
-    "οιδεν οθεν ειληπται"
-   ],
-   "words_absent_from_a": 51,
-   "words_b": 366
   },
   {
    "bigram_coverage_a": 0.6803,
@@ -42131,51 +41893,6 @@
   },
   {
    "bigram_coverage_a": 0.6876,
-   "bigram_coverage_b": 0.6832,
-   "bigrams_a": 461,
-   "bigrams_b": 464,
-   "containment": 0.6876,
-   "file": "data/corpus/himerius.declamationes-et-orationes.jsonl",
-   "locus_a": "himerius_dubner_didot_0475",
-   "locus_b": "himerius_dubner_didot_0485",
-   "ordered_overlap": {
-    "matched_tokens": 399,
-    "span_a": [
-     0,
-     484
-    ],
-    "span_b": [
-     0,
-     486
-    ],
-    "tokens_a": 484,
-    "tokens_b": 486,
-    "unmatched_tokens_a": 85,
-    "unmatched_tokens_b": 87
-   },
-   "page_offset": 10,
-   "partial_overlap": false,
-   "same_item": true,
-   "served": true,
-   "tokens_b": 486,
-   "unique_runs_if_a_dropped": [
-    "ηραλωτος παρειν εκστας",
-    "ομαι δεισαι τινος",
-    "αμυτω εμβολας δουναι",
-    "σεινου σημαιας προκαθημενου",
-    "επιδοθουντας εκατερω δχη"
-   ],
-   "unique_runs_if_b_dropped": [
-    "ηφαιστου παρεισιν εκστασι",
-    "αμπελων ζυμβολα δυσμενει αι",
-    "σμενοι σεμνως προκαθημενοι",
-    "επιουθουντας εκατερον διχη"
-   ],
-   "words_absent_from_a": 73,
-   "words_b": 486
-  },
-  {
-   "bigram_coverage_a": 0.6876,
    "bigram_coverage_b": 0.6678,
    "bigrams_a": 573,
    "bigrams_b": 590,
@@ -43523,56 +43240,6 @@
    ],
    "words_absent_from_a": 64,
    "words_b": 406
-  },
-  {
-   "bigram_coverage_a": 0.6837,
-   "bigram_coverage_b": 0.6806,
-   "bigrams_a": 430,
-   "bigrams_b": 432,
-   "containment": 0.6837,
-   "file": "data/corpus/himerius.declamationes-et-orationes.jsonl",
-   "locus_a": "himerius_dubner_didot_0271",
-   "locus_b": "himerius_dubner_didot_0279",
-   "ordered_overlap": {
-    "matched_tokens": 371,
-    "span_a": [
-     0,
-     450
-    ],
-    "span_b": [
-     3,
-     454
-    ],
-    "tokens_a": 450,
-    "tokens_b": 454,
-    "unmatched_tokens_a": 79,
-    "unmatched_tokens_b": 83
-   },
-   "page_offset": 8,
-   "partial_overlap": false,
-   "same_item": true,
-   "served": true,
-   "tokens_b": 454,
-   "unique_runs_if_a_dropped": [
-    "προσμεμ νως ουδες",
-    "υπερβηναι οιεσθαι εμπαινοντα",
-    "ωκυποδων αμφι πτυους",
-    "αμαξ ασις κακεινα",
-    "κασιον ξυνοικον πλοπην",
-    "κασιον αποδημιας ετελευτησεν",
-    "ξυνδοκους ημιν απεδειξατο"
-   ],
-   "unique_runs_if_b_dropped": [
-    "φιλοστρατου βιοι σοφιστων",
-    "υπερωδησε ουδεια εμπαπτοντα",
-    "ακωποδων αμαρι πτυκους",
-    "αμα ξας χακεινα",
-    "καιων ξυνδικον ποιησαμενη",
-    "καιων απομιλιας ετελειτησεν",
-    "ξυνδικος υμιν απεδειχθαι"
-   ],
-   "words_absent_from_a": 74,
-   "words_b": 454
   },
   {
    "bigram_coverage_a": 0.45,
@@ -47467,7 +47134,7 @@
    "bigrams_a": 398,
    "bigrams_b": 397,
    "containment": 0.67,
-   "file": "data/corpus_secondary/himerius.declamationes-et-orationes.duplicate-read-merged.jsonl",
+   "file": "data/corpus_secondary/eunapius.vitae-sophistarum-didot-1849.duplicate-read-merged.jsonl",
    "locus_a": "himerius_dubner_didot_0592",
    "locus_b": "himerius_dubner_didot_0616",
    "ordered_overlap": {
@@ -48951,46 +48618,6 @@
    "words_b": 388
   },
   {
-   "bigram_coverage_a": 0.6643,
-   "bigram_coverage_b": 0.6643,
-   "bigrams_a": 420,
-   "bigrams_b": 420,
-   "containment": 0.6643,
-   "file": "data/corpus/himerius.declamationes-et-orationes.jsonl",
-   "locus_a": "himerius_dubner_didot_0582",
-   "locus_b": "himerius_dubner_didot_0600",
-   "ordered_overlap": {
-    "matched_tokens": 352,
-    "span_a": [
-     0,
-     433
-    ],
-    "span_b": [
-     2,
-     433
-    ],
-    "tokens_a": 434,
-    "tokens_b": 434,
-    "unmatched_tokens_a": 82,
-    "unmatched_tokens_b": 82
-   },
-   "page_offset": 18,
-   "partial_overlap": false,
-   "same_item": true,
-   "served": true,
-   "tokens_b": 434,
-   "unique_runs_if_a_dropped": [
-    "ορθην μαχην νενικημενοι",
-    "αρχαιων συμμαχικων επτοημεναι"
-   ],
-   "unique_runs_if_b_dropped": [
-    "αφθων μαγην νεκυλμενοι",
-    "αναγκαιων συμμαχιχων επιστημιων"
-   ],
-   "words_absent_from_a": 69,
-   "words_b": 434
-  },
-  {
    "bigram_coverage_a": 0.654,
    "bigram_coverage_b": 0.6643,
    "bigrams_a": 711,
@@ -49035,42 +48662,6 @@
    ],
    "words_absent_from_a": 105,
    "words_b": 756
-  },
-  {
-   "bigram_coverage_a": 0.6642,
-   "bigram_coverage_b": 0.6642,
-   "bigrams_a": 399,
-   "bigrams_b": 399,
-   "containment": 0.6642,
-   "file": "data/corpus/himerius.declamationes-et-orationes.jsonl",
-   "locus_a": "himerius_dubner_didot_0264",
-   "locus_b": "himerius_dubner_didot_0272",
-   "ordered_overlap": {
-    "matched_tokens": 333,
-    "span_a": [
-     0,
-     408
-    ],
-    "span_b": [
-     1,
-     409
-    ],
-    "tokens_a": 408,
-    "tokens_b": 409,
-    "unmatched_tokens_a": 75,
-    "unmatched_tokens_b": 76
-   },
-   "page_offset": 8,
-   "partial_overlap": false,
-   "same_item": true,
-   "served": true,
-   "tokens_b": 409,
-   "unique_runs_if_a_dropped": [],
-   "unique_runs_if_b_dropped": [
-    "αυτοις αναθειδωκεναι φασκοντες"
-   ],
-   "words_absent_from_a": 66,
-   "words_b": 409
   },
   {
    "bigram_coverage_a": 0.662,
@@ -49848,7 +49439,7 @@
    "bigrams_a": 390,
    "bigrams_b": 399,
    "containment": 0.6615,
-   "file": "data/corpus_secondary/himerius.declamationes-et-orationes.duplicate-read-merged.jsonl",
+   "file": "data/corpus_secondary/eunapius.vitae-sophistarum-didot-1849.duplicate-read-merged.jsonl",
    "locus_a": "himerius_dubner_didot_0584",
    "locus_b": "himerius_dubner_didot_0594",
    "ordered_overlap": {
@@ -51586,7 +51177,7 @@
    "bigrams_a": 361,
    "bigrams_b": 366,
    "containment": 0.6565,
-   "file": "data/corpus_secondary/himerius.declamationes-et-orationes.duplicate-read-merged.jsonl",
+   "file": "data/corpus_secondary/eunapius.vitae-sophistarum-didot-1849.duplicate-read-merged.jsonl",
    "locus_a": "himerius_dubner_didot_0593",
    "locus_b": "himerius_dubner_didot_0609",
    "ordered_overlap": {
@@ -53115,40 +52706,6 @@
    ],
    "words_absent_from_a": 118,
    "words_b": 719
-  },
-  {
-   "bigram_coverage_a": 0.6389,
-   "bigram_coverage_b": 0.6504,
-   "bigrams_a": 396,
-   "bigrams_b": 389,
-   "containment": 0.6504,
-   "file": "data/corpus/himerius.declamationes-et-orationes.jsonl",
-   "locus_a": "himerius_dubner_didot_0580",
-   "locus_b": "himerius_dubner_didot_0598",
-   "ordered_overlap": {
-    "matched_tokens": 306,
-    "span_a": [
-     1,
-     419
-    ],
-    "span_b": [
-     1,
-     403
-    ],
-    "tokens_a": 419,
-    "tokens_b": 411,
-    "unmatched_tokens_a": 113,
-    "unmatched_tokens_b": 105
-   },
-   "page_offset": 18,
-   "partial_overlap": false,
-   "same_item": true,
-   "served": true,
-   "tokens_b": 411,
-   "unique_runs_if_a_dropped": [],
-   "unique_runs_if_b_dropped": [],
-   "words_absent_from_a": 63,
-   "words_b": 411
   },
   {
    "bigram_coverage_a": 0.6503,
@@ -54687,50 +54244,6 @@
    "words_b": 400
   },
   {
-   "bigram_coverage_a": 0.6441,
-   "bigram_coverage_b": 0.6457,
-   "bigrams_a": 399,
-   "bigrams_b": 398,
-   "containment": 0.6457,
-   "file": "data/corpus/himerius.declamationes-et-orationes.jsonl",
-   "locus_a": "himerius_dubner_didot_0264",
-   "locus_b": "himerius_dubner_didot_0280",
-   "ordered_overlap": {
-    "matched_tokens": 325,
-    "span_a": [
-     0,
-     408
-    ],
-    "span_b": [
-     1,
-     408
-    ],
-    "tokens_a": 408,
-    "tokens_b": 408,
-    "unmatched_tokens_a": 83,
-    "unmatched_tokens_b": 83
-   },
-   "page_offset": 16,
-   "partial_overlap": false,
-   "same_item": true,
-   "served": true,
-   "tokens_b": 408,
-   "unique_runs_if_a_dropped": [
-    "μειρακιην ουαρος διεφθορας",
-    "μελετωντος ακροασεσθαι προσηγραγον",
-    "επινουνταιον ηγειτο τουν",
-    "μονομαχον ιδριοτι ρομεοντα"
-   ],
-   "unique_runs_if_b_dropped": [
-    "αυτος αναβειδωκεναι φασκοντες",
-    "μετριοτητι ουσαρος διεφθορως",
-    "μελετητον ακροασασθαι προσηγραψον",
-    "μανωχων ιδρωτι μεθοντα"
-   ],
-   "words_absent_from_a": 73,
-   "words_b": 408
-  },
-  {
    "bigram_coverage_a": 0.6157,
    "bigram_coverage_b": 0.6456,
    "bigrams_a": 216,
@@ -55899,46 +55412,6 @@
    ],
    "words_absent_from_a": 50,
    "words_b": 271
-  },
-  {
-   "bigram_coverage_a": 0.6411,
-   "bigram_coverage_b": 0.6411,
-   "bigrams_a": 418,
-   "bigrams_b": 418,
-   "containment": 0.6411,
-   "file": "data/corpus/himerius.declamationes-et-orationes.jsonl",
-   "locus_a": "himerius_dubner_didot_0421",
-   "locus_b": "himerius_dubner_didot_0423",
-   "ordered_overlap": {
-    "matched_tokens": 354,
-    "span_a": [
-     0,
-     440
-    ],
-    "span_b": [
-     0,
-     440
-    ],
-    "tokens_a": 441,
-    "tokens_b": 441,
-    "unmatched_tokens_a": 87,
-    "unmatched_tokens_b": 87
-   },
-   "page_offset": 2,
-   "partial_overlap": false,
-   "same_item": true,
-   "served": true,
-   "tokens_b": 441,
-   "unique_runs_if_a_dropped": [
-    "ανθη παροντως αναπνευει"
-   ],
-   "unique_runs_if_b_dropped": [
-    "αυτη περιδεβληται διασημαινουσα",
-    "αυτη παρθενους αναψαυειν",
-    "κακεινο αυτων επισκληροι γραφονται"
-   ],
-   "words_absent_from_a": 81,
-   "words_b": 441
   },
   {
    "bigram_coverage_a": 0.3088,
@@ -57358,46 +56831,6 @@
    "words_b": 682
   },
   {
-   "bigram_coverage_a": 0.6316,
-   "bigram_coverage_b": 0.6332,
-   "bigrams_a": 399,
-   "bigrams_b": 398,
-   "containment": 0.6332,
-   "file": "data/corpus/himerius.declamationes-et-orationes.jsonl",
-   "locus_a": "himerius_dubner_didot_0272",
-   "locus_b": "himerius_dubner_didot_0280",
-   "ordered_overlap": {
-    "matched_tokens": 325,
-    "span_a": [
-     1,
-     409
-    ],
-    "span_b": [
-     1,
-     408
-    ],
-    "tokens_a": 409,
-    "tokens_b": 408,
-    "unmatched_tokens_a": 84,
-    "unmatched_tokens_b": 83
-   },
-   "page_offset": 8,
-   "partial_overlap": false,
-   "same_item": true,
-   "served": true,
-   "tokens_b": 408,
-   "unique_runs_if_a_dropped": [
-    "μειρακιω ουαρος διεφθορος",
-    "μελετωντος ακροασεσθαι προσεγραψον"
-   ],
-   "unique_runs_if_b_dropped": [
-    "μετριοτητι ουσαρος διεφθορως",
-    "μελετητον ακροασασθαι προσηγραψον"
-   ],
-   "words_absent_from_a": 74,
-   "words_b": 408
-  },
-  {
    "bigram_coverage_a": 0.5549,
    "bigram_coverage_b": 0.6332,
    "bigrams_a": 364,
@@ -57620,51 +57053,6 @@
    ],
    "words_absent_from_a": 42,
    "words_b": 211
-  },
-  {
-   "bigram_coverage_a": 0.632,
-   "bigram_coverage_b": 0.6288,
-   "bigrams_a": 394,
-   "bigrams_b": 396,
-   "containment": 0.632,
-   "file": "data/corpus/himerius.declamationes-et-orationes.jsonl",
-   "locus_a": "himerius_dubner_didot_0468",
-   "locus_b": "himerius_dubner_didot_0478",
-   "ordered_overlap": {
-    "matched_tokens": 321,
-    "span_a": [
-     0,
-     410
-    ],
-    "span_b": [
-     0,
-     412
-    ],
-    "tokens_a": 410,
-    "tokens_b": 412,
-    "unmatched_tokens_a": 89,
-    "unmatched_tokens_b": 91
-   },
-   "page_offset": 10,
-   "partial_overlap": false,
-   "same_item": true,
-   "served": true,
-   "tokens_b": 412,
-   "unique_runs_if_a_dropped": [
-    "ανυμω σπριγων οια",
-    "μεσω ερραμμενη χορην",
-    "καινενδε εγνωριας ος ειη επιστως γιγνεται",
-    "κομην νινα διανιστας",
-    "ερεμικως κλι οδον διαψαλλουσης"
-   ],
-   "unique_runs_if_b_dropped": [
-    "μεσους ερριμμενη χαρυβων",
-    "βουσιην εαυτων εφροντισαν",
-    "καμων τινα διανοιας",
-    "ορμος πει υπερκειμενος"
-   ],
-   "words_absent_from_a": 76,
-   "words_b": 412
   },
   {
    "bigram_coverage_a": 0.6319,
@@ -59343,47 +58731,6 @@
    "words_b": 776
   },
   {
-   "bigram_coverage_a": 0.624,
-   "bigram_coverage_b": 0.6015,
-   "bigrams_a": 375,
-   "bigrams_b": 389,
-   "containment": 0.624,
-   "file": "data/corpus_secondary/himerius.declamationes-et-orationes.duplicate-read-merged.jsonl",
-   "locus_a": "himerius_dubner_didot_0588",
-   "locus_b": "himerius_dubner_didot_0606",
-   "ordered_overlap": {
-    "matched_tokens": 310,
-    "span_a": [
-     0,
-     388
-    ],
-    "span_b": [
-     0,
-     401
-    ],
-    "tokens_a": 389,
-    "tokens_b": 403,
-    "unmatched_tokens_a": 79,
-    "unmatched_tokens_b": 93
-   },
-   "page_offset": 18,
-   "partial_overlap": false,
-   "run": "himerius_dubner_didot+18@586",
-   "same_item": true,
-   "served": false,
-   "tokens_b": 403,
-   "unique_runs_if_a_dropped": [
-    "λεξει επει κατεγλωττισμενας εντυγχανοντα"
-   ],
-   "unique_runs_if_b_dropped": [
-    "αυτα κα λουσιν",
-    "ουκ ολι γος",
-    "απολι πων απαντι"
-   ],
-   "words_absent_from_a": 89,
-   "words_b": 403
-  },
-  {
    "bigram_coverage_a": 0.5792,
    "bigram_coverage_b": 0.6235,
    "bigrams_a": 183,
@@ -60960,43 +60307,6 @@
    "words_b": 289
   },
   {
-   "bigram_coverage_a": 0.6161,
-   "bigram_coverage_b": 0.6132,
-   "bigrams_a": 422,
-   "bigrams_b": 424,
-   "containment": 0.6161,
-   "file": "data/corpus/himerius.declamationes-et-orationes.jsonl",
-   "locus_a": "himerius_dubner_didot_0368",
-   "locus_b": "himerius_dubner_didot_0376",
-   "ordered_overlap": {
-    "matched_tokens": 346,
-    "span_a": [
-     0,
-     438
-    ],
-    "span_b": [
-     0,
-     441
-    ],
-    "tokens_a": 438,
-    "tokens_b": 441,
-    "unmatched_tokens_a": 92,
-    "unmatched_tokens_b": 95
-   },
-   "page_offset": 8,
-   "partial_overlap": false,
-   "same_item": true,
-   "served": true,
-   "tokens_b": 441,
-   "unique_runs_if_a_dropped": [],
-   "unique_runs_if_b_dropped": [
-    "τελεισθαι τι ιγχαται γνωντες",
-    "αγαλματα ηδιοι ε"
-   ],
-   "words_absent_from_a": 82,
-   "words_b": 441
-  },
-  {
    "bigram_coverage_a": 0.5797,
    "bigram_coverage_b": 0.6161,
    "bigrams_a": 728,
@@ -61949,48 +61259,6 @@
    "words_b": 238
   },
   {
-   "bigram_coverage_a": 0.6107,
-   "bigram_coverage_b": 0.5872,
-   "bigrams_a": 375,
-   "bigrams_b": 390,
-   "containment": 0.6107,
-   "file": "data/corpus_secondary/himerius.declamationes-et-orationes.duplicate-read-merged.jsonl",
-   "locus_a": "himerius_dubner_didot_0588",
-   "locus_b": "himerius_dubner_didot_0614",
-   "ordered_overlap": {
-    "matched_tokens": 305,
-    "span_a": [
-     0,
-     388
-    ],
-    "span_b": [
-     0,
-     401
-    ],
-    "tokens_a": 389,
-    "tokens_b": 403,
-    "unmatched_tokens_a": 84,
-    "unmatched_tokens_b": 98
-   },
-   "page_offset": 26,
-   "partial_overlap": false,
-   "same_item": true,
-   "served": false,
-   "tokens_b": 403,
-   "unique_runs_if_a_dropped": [
-    "χωμικης βωμολογιας καταπεπληκται",
-    "λεξει επει κατεγλωττισμενας"
-   ],
-   "unique_runs_if_b_dropped": [
-    "κομψης ρομολογιας καταπεπλησθαι",
-    "αυτα κα λουσιν",
-    "ουκ ολι γος",
-    "απολι πων απαντι γουτω"
-   ],
-   "words_absent_from_a": 91,
-   "words_b": 403
-  },
-  {
    "bigram_coverage_a": 0.5927,
    "bigram_coverage_b": 0.6107,
    "bigrams_a": 577,
@@ -62453,48 +61721,6 @@
    "words_b": 987
   },
   {
-   "bigram_coverage_a": 0.6074,
-   "bigram_coverage_b": 0.6074,
-   "bigrams_a": 405,
-   "bigrams_b": 405,
-   "containment": 0.6074,
-   "file": "data/corpus/himerius.declamationes-et-orationes.jsonl",
-   "locus_a": "himerius_dubner_didot_0467",
-   "locus_b": "himerius_dubner_didot_0477",
-   "ordered_overlap": {
-    "matched_tokens": 325,
-    "span_a": [
-     0,
-     418
-    ],
-    "span_b": [
-     0,
-     417
-    ],
-    "tokens_a": 418,
-    "tokens_b": 417,
-    "unmatched_tokens_a": 93,
-    "unmatched_tokens_b": 92
-   },
-   "page_offset": 10,
-   "partial_overlap": false,
-   "same_item": true,
-   "served": true,
-   "tokens_b": 417,
-   "unique_runs_if_a_dropped": [
-    "κομιωσθ σμικρα γραμματα",
-    "οθλον ελεγγουσι ηοι",
-    "υρημων ελεγον μηχαναται"
-   ],
-   "unique_runs_if_b_dropped": [
-    "κομιδη σηκρα γραμμασι",
-    "οψιλον ελεγχουσαι ηδι",
-    "υποψιμων ελεγχον μεμηνεναι"
-   ],
-   "words_absent_from_a": 82,
-   "words_b": 417
-  },
-  {
    "bigram_coverage_a": 0.6071,
    "bigram_coverage_b": 0.5863,
    "bigrams_a": 733,
@@ -62681,50 +61907,6 @@
    "words_b": 290
   },
   {
-   "bigram_coverage_a": 0.6061,
-   "bigram_coverage_b": 0.5991,
-   "bigrams_a": 429,
-   "bigrams_b": 434,
-   "containment": 0.6061,
-   "file": "data/corpus/himerius.declamationes-et-orationes.jsonl",
-   "locus_a": "himerius_dubner_didot_0367",
-   "locus_b": "himerius_dubner_didot_0375",
-   "ordered_overlap": {
-    "matched_tokens": 349,
-    "span_a": [
-     0,
-     451
-    ],
-    "span_b": [
-     0,
-     454
-    ],
-    "tokens_a": 452,
-    "tokens_b": 455,
-    "unmatched_tokens_a": 103,
-    "unmatched_tokens_b": 106
-   },
-   "page_offset": 8,
-   "partial_overlap": false,
-   "same_item": true,
-   "served": true,
-   "tokens_b": 455,
-   "unique_runs_if_a_dropped": [
-    "αυδος ηνεγκαν αυτομολια χρησασθαι",
-    "γιγνοσκομενοις σιγησθαι δευμαστα",
-    "ορθον ηρχετο συν",
-    "κηδη αναρθεγγονται τουτου"
-   ],
-   "unique_runs_if_b_dropped": [
-    "αδεως ηγχαναν αυτομαλα χρησαθαι",
-    "επικυλισαι πολλα ειπουσαν",
-    "ορθην ηγχανεν ουν",
-    "κηθη αναφθεγγονται τουτο"
-   ],
-   "words_absent_from_a": 86,
-   "words_b": 455
-  },
-  {
    "bigram_coverage_a": 0.5989,
    "bigram_coverage_b": 0.6056,
    "bigrams_a": 182,
@@ -62852,47 +62034,6 @@
    ],
    "words_absent_from_a": 48,
    "words_b": 253
-  },
-  {
-   "bigram_coverage_a": 0.6048,
-   "bigram_coverage_b": 0.5935,
-   "bigrams_a": 420,
-   "bigrams_b": 428,
-   "containment": 0.6048,
-   "file": "data/corpus/himerius.declamationes-et-orationes.jsonl",
-   "locus_a": "himerius_dubner_didot_0079",
-   "locus_b": "himerius_dubner_didot_0081",
-   "ordered_overlap": {
-    "matched_tokens": 333,
-    "span_a": [
-     0,
-     437
-    ],
-    "span_b": [
-     5,
-     441
-    ],
-    "tokens_a": 437,
-    "tokens_b": 441,
-    "unmatched_tokens_a": 104,
-    "unmatched_tokens_b": 108
-   },
-   "page_offset": 2,
-   "partial_overlap": false,
-   "same_item": true,
-   "served": true,
-   "tokens_b": 441,
-   "unique_runs_if_a_dropped": [
-    "εκκαθαλως ετι γεγονοτι πεμπουσιν",
-    "πλειον εσπασαντο προοδοναι",
-    "μητρος απειλευδρων ακολουθων ειγων"
-   ],
-   "unique_runs_if_b_dropped": [
-    "πλεον ησπασαντο προσδοναι",
-    "ματρος απελευθρων ακολουθους ειχον"
-   ],
-   "words_absent_from_a": 90,
-   "words_b": 441
   },
   {
    "bigram_coverage_a": 0.6048,
@@ -65387,45 +64528,6 @@
    "words_b": 518
   },
   {
-   "bigram_coverage_a": 0.5679,
-   "bigram_coverage_b": 0.5913,
-   "bigrams_a": 405,
-   "bigrams_b": 389,
-   "containment": 0.5913,
-   "file": "data/corpus/himerius.declamationes-et-orationes.jsonl",
-   "locus_a": "himerius_dubner_didot_0258",
-   "locus_b": "himerius_dubner_didot_0274",
-   "ordered_overlap": {
-    "matched_tokens": 311,
-    "span_a": [
-     0,
-     416
-    ],
-    "span_b": [
-     0,
-     403
-    ],
-    "tokens_a": 416,
-    "tokens_b": 403,
-    "unmatched_tokens_a": 105,
-    "unmatched_tokens_b": 92
-   },
-   "page_offset": 16,
-   "partial_overlap": false,
-   "same_item": true,
-   "served": true,
-   "tokens_b": 403,
-   "unique_runs_if_a_dropped": [
-    "δδ ηχματεν κελεισται",
-    "δδ επευ σεν"
-   ],
-   "unique_runs_if_b_dropped": [
-    "οδ ηκμασεν κεχλεισται"
-   ],
-   "words_absent_from_a": 74,
-   "words_b": 403
-  },
-  {
    "bigram_coverage_a": 0.5904,
    "bigram_coverage_b": 0.5781,
    "bigrams_a": 376,
@@ -65546,47 +64648,6 @@
    ],
    "words_absent_from_a": 83,
    "words_b": 386
-  },
-  {
-   "bigram_coverage_a": 0.5903,
-   "bigram_coverage_b": 0.5869,
-   "bigrams_a": 349,
-   "bigrams_b": 351,
-   "containment": 0.5903,
-   "file": "data/corpus_secondary/himerius.declamationes-et-orationes.duplicate-read-merged.jsonl",
-   "locus_a": "himerius_dubner_didot_0589",
-   "locus_b": "himerius_dubner_didot_0607",
-   "ordered_overlap": {
-    "matched_tokens": 278,
-    "span_a": [
-     1,
-     361
-    ],
-    "span_b": [
-     0,
-     360
-    ],
-    "tokens_a": 361,
-    "tokens_b": 360,
-    "unmatched_tokens_a": 83,
-    "unmatched_tokens_b": 82
-   },
-   "page_offset": 18,
-   "partial_overlap": false,
-   "run": "himerius_dubner_didot+18@586",
-   "same_item": true,
-   "served": false,
-   "tokens_b": 360,
-   "unique_runs_if_a_dropped": [
-    "ουδεις ουδεν εληπτεκα",
-    "ονομαστων διμητων αυτου",
-    "καθως τας εκληρωνωψεν"
-   ],
-   "unique_runs_if_b_dropped": [
-    "οιδεν οθεν εληπτται"
-   ],
-   "words_absent_from_a": 69,
-   "words_b": 360
   },
   {
    "bigram_coverage_a": 0.3807,
@@ -66112,51 +65173,6 @@
    "words_b": 317
   },
   {
-   "bigram_coverage_a": 0.5869,
-   "bigram_coverage_b": 0.584,
-   "bigrams_a": 397,
-   "bigrams_b": 399,
-   "containment": 0.5869,
-   "file": "data/corpus/himerius.declamationes-et-orationes.jsonl",
-   "locus_a": "himerius_dubner_didot_0106",
-   "locus_b": "himerius_dubner_didot_0108",
-   "ordered_overlap": {
-    "matched_tokens": 311,
-    "span_a": [
-     0,
-     409
-    ],
-    "span_b": [
-     0,
-     411
-    ],
-    "tokens_a": 412,
-    "tokens_b": 414,
-    "unmatched_tokens_a": 101,
-    "unmatched_tokens_b": 103
-   },
-   "page_offset": 2,
-   "partial_overlap": false,
-   "same_item": true,
-   "served": true,
-   "tokens_b": 414,
-   "unique_runs_if_a_dropped": [
-    "μηπω ιασαι πανουδιον",
-    "σωτερν τροπονς ξυνειδεν γεγονεναι",
-    "επιστημη ξυνεληφας τοσουτον",
-    "γραος ιστω αγροτειας",
-    "δει προσαγειν πως"
-   ],
-   "unique_runs_if_b_dropped": [
-    "μελησι ιοαα πανουδω",
-    "στερνω τριποδος ξυνιεναι γεγονοτων",
-    "γραδος εστω αγυρτειας",
-    "προσφορα ταις νοσοις"
-   ],
-   "words_absent_from_a": 80,
-   "words_b": 414
-  },
-  {
    "bigram_coverage_a": 0.5861,
    "bigram_coverage_b": 0.5,
    "bigrams_a": 302,
@@ -66349,54 +65365,6 @@
    ],
    "words_absent_from_a": 125,
    "words_b": 683
-  },
-  {
-   "bigram_coverage_a": 0.5848,
-   "bigram_coverage_b": 0.5848,
-   "bigrams_a": 395,
-   "bigrams_b": 395,
-   "containment": 0.5848,
-   "file": "data/corpus_secondary/himerius.declamationes-et-orationes.duplicate-read-merged.jsonl",
-   "locus_a": "himerius_dubner_didot_0587",
-   "locus_b": "himerius_dubner_didot_0605",
-   "ordered_overlap": {
-    "matched_tokens": 305,
-    "span_a": [
-     1,
-     403
-    ],
-    "span_b": [
-     0,
-     403
-    ],
-    "tokens_a": 403,
-    "tokens_b": 403,
-    "unmatched_tokens_a": 98,
-    "unmatched_tokens_b": 98
-   },
-   "page_offset": 18,
-   "partial_overlap": false,
-   "run": "himerius_dubner_didot+18@586",
-   "same_item": true,
-   "served": false,
-   "tokens_b": 403,
-   "unique_runs_if_a_dropped": [
-    "πατερων απολειπομενων αφιζομενος αθηνας",
-    "διοφαντειων διοφαντη προσεμεινεν",
-    "αρχαιων εξειδιαζο τυπον",
-    "επεξελευ σεται ουδεις",
-    "πολυς αλλος ηλεγετο",
-    "ορων υπελαμδανεν εφασκον"
-   ],
-   "unique_runs_if_b_dropped": [
-    "παταρων απολλυπτοτων αφιχομενος αθηναζε",
-    "διοφαντιων διοφαντω προσειναιμεν",
-    "απελαυσεν τως ιδου",
-    "πολυτιμος λιθος ηλεγγετο",
-    "οραν επελαμβανεν επασχον"
-   ],
-   "words_absent_from_a": 86,
-   "words_b": 403
   },
   {
    "bigram_coverage_a": 0.4851,
@@ -66779,45 +65747,6 @@
    "words_b": 164
   },
   {
-   "bigram_coverage_a": 0.5826,
-   "bigram_coverage_b": 0.5812,
-   "bigrams_a": 436,
-   "bigrams_b": 437,
-   "containment": 0.5826,
-   "file": "data/corpus/himerius.declamationes-et-orationes.jsonl",
-   "locus_a": "himerius_dubner_didot_0422",
-   "locus_b": "himerius_dubner_didot_0424",
-   "ordered_overlap": {
-    "matched_tokens": 349,
-    "span_a": [
-     2,
-     456
-    ],
-    "span_b": [
-     2,
-     456
-    ],
-    "tokens_a": 457,
-    "tokens_b": 457,
-    "unmatched_tokens_a": 108,
-    "unmatched_tokens_b": 108
-   },
-   "page_offset": 2,
-   "partial_overlap": false,
-   "same_item": true,
-   "served": true,
-   "tokens_b": 457,
-   "unique_runs_if_a_dropped": [
-    "σον αναφυ ναντος"
-   ],
-   "unique_runs_if_b_dropped": [
-    "εκμεμενησθαι ταυτη ιδη",
-    "εικοτα φαυλον τε"
-   ],
-   "words_absent_from_a": 88,
-   "words_b": 457
-  },
-  {
    "bigram_coverage_a": 0.4874,
    "bigram_coverage_b": 0.5819,
    "bigrams_a": 277,
@@ -67170,48 +66099,6 @@
    ],
    "words_absent_from_a": 141,
    "words_b": 640
-  },
-  {
-   "bigram_coverage_a": 0.5792,
-   "bigram_coverage_b": 0.5571,
-   "bigrams_a": 404,
-   "bigrams_b": 420,
-   "containment": 0.5792,
-   "file": "data/corpus/himerius.declamationes-et-orationes.jsonl",
-   "locus_a": "himerius_dubner_didot_0260",
-   "locus_b": "himerius_dubner_didot_0276",
-   "ordered_overlap": {
-    "matched_tokens": 323,
-    "span_a": [
-     0,
-     423
-    ],
-    "span_b": [
-     0,
-     438
-    ],
-    "tokens_a": 423,
-    "tokens_b": 438,
-    "unmatched_tokens_a": 100,
-    "unmatched_tokens_b": 115
-   },
-   "page_offset": 16,
-   "partial_overlap": false,
-   "same_item": true,
-   "served": true,
-   "tokens_b": 438,
-   "unique_runs_if_a_dropped": [
-    "αλλοοι ποι εκροτων εια"
-   ],
-   "unique_runs_if_b_dropped": [
-    "ποτ εκροινων εις",
-    "εξα γειν παρεκλειευτο",
-    "τι πλου νατο",
-    "οφ που ευγνωμων",
-    "αποτελεσθεν καθιερωσατο αυτοκρατορ"
-   ],
-   "words_absent_from_a": 101,
-   "words_b": 438
   },
   {
    "bigram_coverage_a": 0.573,
@@ -67933,49 +66820,6 @@
    "words_b": 642
   },
   {
-   "bigram_coverage_a": 0.5731,
-   "bigram_coverage_b": 0.5744,
-   "bigrams_a": 438,
-   "bigrams_b": 437,
-   "containment": 0.5744,
-   "file": "data/corpus/himerius.declamationes-et-orationes.jsonl",
-   "locus_a": "himerius_dubner_didot_0211",
-   "locus_b": "himerius_dubner_didot_0213",
-   "ordered_overlap": {
-    "matched_tokens": 337,
-    "span_a": [
-     0,
-     447
-    ],
-    "span_b": [
-     0,
-     446
-    ],
-    "tokens_a": 447,
-    "tokens_b": 446,
-    "unmatched_tokens_a": 110,
-    "unmatched_tokens_b": 109
-   },
-   "page_offset": 2,
-   "partial_overlap": false,
-   "same_item": true,
-   "served": true,
-   "tokens_b": 446,
-   "unique_runs_if_a_dropped": [
-    "καν απαλλοι κρατουντα",
-    "ουδεμι διχη διαβεδηλησθαι δοξεις",
-    "ακουειν εην γελοι"
-   ],
-   "unique_runs_if_b_dropped": [
-    "κλην απελθοι κρατουσα",
-    "δια τ απιστου",
-    "ουδεμια δικη διεξεδηλησθαι δοξαις",
-    "αιγυπτιους συχοφαντας λεγοντας"
-   ],
-   "words_absent_from_a": 85,
-   "words_b": 446
-  },
-  {
    "bigram_coverage_a": 0.5743,
    "bigram_coverage_b": 0.5252,
    "bigrams_a": 707,
@@ -68326,42 +67170,6 @@
    ],
    "words_absent_from_a": 42,
    "words_b": 195
-  },
-  {
-   "bigram_coverage_a": 0.5646,
-   "bigram_coverage_b": 0.5726,
-   "bigrams_a": 356,
-   "bigrams_b": 351,
-   "containment": 0.5726,
-   "file": "data/corpus_secondary/himerius.declamationes-et-orationes.duplicate-read-merged.jsonl",
-   "locus_a": "himerius_dubner_didot_0591",
-   "locus_b": "himerius_dubner_didot_0607",
-   "ordered_overlap": {
-    "matched_tokens": 276,
-    "span_a": [
-     1,
-     366
-    ],
-    "span_b": [
-     0,
-     360
-    ],
-    "tokens_a": 366,
-    "tokens_b": 360,
-    "unmatched_tokens_a": 90,
-    "unmatched_tokens_b": 84
-   },
-   "page_offset": 16,
-   "partial_overlap": false,
-   "same_item": true,
-   "served": false,
-   "tokens_b": 360,
-   "unique_runs_if_a_dropped": [
-    "ονομαστων αμυλητων αυτου διαλεγοντες"
-   ],
-   "unique_runs_if_b_dropped": [],
-   "words_absent_from_a": 72,
-   "words_b": 360
   },
   {
    "bigram_coverage_a": 0.5724,
@@ -68946,7 +67754,7 @@
    "bigrams_a": 309,
    "bigrams_b": 323,
    "containment": 0.5696,
-   "file": "data/corpus_secondary/himerius.declamationes-et-orationes.duplicate-read-merged.jsonl",
+   "file": "data/corpus_secondary/eunapius.vitae-sophistarum-didot-1849.duplicate-read-merged.jsonl",
    "locus_a": "himerius_dubner_didot_0586",
    "locus_b": "himerius_dubner_didot_0604",
    "ordered_overlap": {
@@ -68966,7 +67774,6 @@
    },
    "page_offset": 18,
    "partial_overlap": false,
-   "run": "himerius_dubner_didot+18@586",
    "same_item": true,
    "served": false,
    "tokens_b": 329,
@@ -71879,60 +70686,6 @@
    "words_b": 376
   },
   {
-   "bigram_coverage_a": 0.5545,
-   "bigram_coverage_b": 0.5301,
-   "bigrams_a": 413,
-   "bigrams_b": 432,
-   "containment": 0.5545,
-   "file": "data/corpus/himerius.declamationes-et-orationes.jsonl",
-   "locus_a": "himerius_dubner_didot_0263",
-   "locus_b": "himerius_dubner_didot_0279",
-   "ordered_overlap": {
-    "matched_tokens": 319,
-    "span_a": [
-     0,
-     434
-    ],
-    "span_b": [
-     0,
-     453
-    ],
-    "tokens_a": 435,
-    "tokens_b": 454,
-    "unmatched_tokens_a": 116,
-    "unmatched_tokens_b": 135
-   },
-   "page_offset": 16,
-   "partial_overlap": false,
-   "same_item": true,
-   "served": true,
-   "tokens_b": 454,
-   "unique_runs_if_a_dropped": [
-    "υπερβασειν ουσαι εμπεπνωτα",
-    "ολντον γενη ηγεισθαι",
-    "αωποδων αφρι κτυπος",
-    "τεμπλων ενδικων παποιημενη",
-    "δικαλων αποδημια ετελειετη"
-   ],
-   "unique_runs_if_b_dropped": [
-    "λογι σμων επισταλακος",
-    "υπερωδησε ουδεια εμπαπτοντα",
-    "ονειροπολη σας παντα",
-    "οκταντον εχειν ηγουσθαι",
-    "λο γων εποιδιον",
-    "εισεσε αν δρα",
-    "ακωποδων αμαρι πτυκους",
-    "λο γων ερωμενου",
-    "κα ταλογητων ομους",
-    "αμα ξας χακεινα",
-    "εγοντων ηρι ξεν",
-    "δι καιων ξυνδικον ποιησαμενη",
-    "δι καιων απομιλιας ετελειτησεν"
-   ],
-   "words_absent_from_a": 116,
-   "words_b": 454
-  },
-  {
    "bigram_coverage_a": 0.5544,
    "bigram_coverage_b": 0.5019,
    "bigrams_a": 469,
@@ -74284,46 +73037,6 @@
    "words_b": 253
   },
   {
-   "bigram_coverage_a": 0.5405,
-   "bigram_coverage_b": 0.5444,
-   "bigrams_a": 420,
-   "bigrams_b": 417,
-   "containment": 0.5444,
-   "file": "data/corpus/himerius.declamationes-et-orationes.jsonl",
-   "locus_a": "himerius_dubner_didot_0105",
-   "locus_b": "himerius_dubner_didot_0107",
-   "ordered_overlap": {
-    "matched_tokens": 313,
-    "span_a": [
-     5,
-     433
-    ],
-    "span_b": [
-     1,
-     429
-    ],
-    "tokens_a": 433,
-    "tokens_b": 429,
-    "unmatched_tokens_a": 120,
-    "unmatched_tokens_b": 116
-   },
-   "page_offset": 2,
-   "partial_overlap": false,
-   "same_item": true,
-   "served": true,
-   "tokens_b": 429,
-   "unique_runs_if_a_dropped": [
-    "εκαστω θεω προσφερη"
-   ],
-   "unique_runs_if_b_dropped": [
-    "ερρωμενος απηλλα πεν",
-    "ξυγγραφαι μην εκεινον",
-    "εκαστου θεου προσφοραν"
-   ],
-   "words_absent_from_a": 92,
-   "words_b": 429
-  },
-  {
    "bigram_coverage_a": 0.544,
    "bigram_coverage_b": 0.4151,
    "bigrams_a": 364,
@@ -75664,62 +74377,6 @@
    ],
    "words_absent_from_a": 220,
    "words_b": 445
-  },
-  {
-   "bigram_coverage_a": 0.5351,
-   "bigram_coverage_b": 0.514,
-   "bigrams_a": 413,
-   "bigrams_b": 430,
-   "containment": 0.5351,
-   "file": "data/corpus/himerius.declamationes-et-orationes.jsonl",
-   "locus_a": "himerius_dubner_didot_0263",
-   "locus_b": "himerius_dubner_didot_0271",
-   "ordered_overlap": {
-    "matched_tokens": 309,
-    "span_a": [
-     4,
-     434
-    ],
-    "span_b": [
-     1,
-     449
-    ],
-    "tokens_a": 435,
-    "tokens_b": 450,
-    "unmatched_tokens_a": 126,
-    "unmatched_tokens_b": 141
-   },
-   "page_offset": 8,
-   "partial_overlap": false,
-   "same_item": true,
-   "served": true,
-   "tokens_b": 450,
-   "unique_runs_if_a_dropped": [
-    "φιλοστρατου βιοι σοφιστων ποκ",
-    "υπερβασειν ουσαι εμπεπνωτα",
-    "ολντον γενη ηγεισθαι",
-    "εως δημοσθενης ειθε",
-    "αωποδων αφρι κτυπος",
-    "τεμπλων ενδικων παποιημενη",
-    "δικαλων αποδημια ετελειετη"
-   ],
-   "unique_runs_if_b_dropped": [
-    "υποθεσεων χω ριοις",
-    "λογι σμων επισταλακος",
-    "προσμεμ νως ουδες",
-    "υπερβηναι οιεσθαι εμπαινοντα",
-    "δνειροπολ σας πειναν",
-    "ωαττον εχειν ηγουσθαι",
-    "εισεσε αν δρα",
-    "ωκυποδων αμφι πτυους",
-    "λο γων ερωμενου",
-    "αμαξ ασις κακεινα",
-    "εγοντων ηρι ξεν",
-    "δι κασιον ξυνοικον πλοπην",
-    "δι κασιον αποδημιας ετελευτησεν"
-   ],
-   "words_absent_from_a": 119,
-   "words_b": 450
   },
   {
    "bigram_coverage_a": 0.4825,
@@ -88199,60 +86856,6 @@
    "words_b": 445
   },
   {
-   "bigram_coverage_a": 0.4704,
-   "bigram_coverage_b": 0.4453,
-   "bigrams_a": 389,
-   "bigrams_b": 411,
-   "containment": 0.4704,
-   "file": "data/corpus/himerius.declamationes-et-orationes.jsonl",
-   "locus_a": "himerius_dubner_didot_0248",
-   "locus_b": "himerius_dubner_didot_0250",
-   "ordered_overlap": {
-    "matched_tokens": 268,
-    "span_a": [
-     0,
-     398
-    ],
-    "span_b": [
-     1,
-     424
-    ],
-    "tokens_a": 398,
-    "tokens_b": 424,
-    "unmatched_tokens_a": 130,
-    "unmatched_tokens_b": 156
-   },
-   "page_offset": 2,
-   "partial_overlap": false,
-   "same_item": true,
-   "served": true,
-   "tokens_b": 424,
-   "unique_runs_if_a_dropped": [
-    "εκδιδωσιν οι βαχειοι",
-    "λ ρουμενον τελωνων",
-    "ελογιστευσε πικαι δυστρωπως τουτω",
-    "ουλετι προσητι διδαξοντι",
-    "ν ων μιας",
-    "μηκετι καρτερειν α",
-    "αχρωσεται ονομενου χαν αδικουντα",
-    "φαινει βακ παθοντατι",
-    "διαιμετρηιτη εδατος αποπεμφαι",
-    "σοκ διορθωμενος επεγραψε",
-    "κτυπους πι σκηνης ετι παρετηγχανεν απευ",
-    "προτερους μ αποβαλων αρδως",
-    "ιν ενδεικνυμενου δηπου"
-   ],
-   "unique_runs_if_b_dropped": [
-    "ουκετι προσφει δικαζοντι",
-    "αχθουσα εκολογουμενος καν αδικουται",
-    "σκηναις ενι παρετυγχανεν απεδυ",
-    "προτερας φθαλμους αποβαλειν αρδυος",
-    "ρυγην ανδεικνυμενος δηπω"
-   ],
-   "words_absent_from_a": 123,
-   "words_b": 424
-  },
-  {
    "bigram_coverage_a": 0.2671,
    "bigram_coverage_b": 0.4699,
    "bigrams_a": 292,
@@ -91547,7 +90150,7 @@
    "bigrams_a": 394,
    "bigrams_b": 345,
    "containment": 0.4493,
-   "file": "data/corpus_secondary/himerius.declamationes-et-orationes.duplicate-read-merged.jsonl",
+   "file": "data/corpus_secondary/eunapius.vitae-sophistarum-didot-1849.duplicate-read-merged.jsonl",
    "locus_a": "himerius_dubner_didot_0585",
    "locus_b": "himerius_dubner_didot_0595",
    "ordered_overlap": {
@@ -100407,10 +99010,10 @@
   },
   {
    "band": "0.60-0.80",
-   "pairs": 129,
-   "same_item_pairs": 115,
-   "same_item_tokens": 30968,
-   "tokens": 34710
+   "pairs": 124,
+   "same_item_pairs": 110,
+   "same_item_tokens": 29243,
+   "tokens": 32985
   },
   {
    "band": "0.40-0.60",
