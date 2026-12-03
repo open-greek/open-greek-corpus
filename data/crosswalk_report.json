@@ -1,6 +1,6 @@
 {
   "headline": {
-    "works": 11101,
+    "works": 11102,
     "authors": 3327,
     "editions": 10290,
     "pct_works_with_canonical_locus": 36.5,
@@ -8,16 +8,16 @@
     "pct_works_with_work_qid": 5.2,
     "pct_works_with_author_qid": 54.2,
     "pct_authors_with_wikidata": 42.1,
-    "served_works": 3939,
+    "served_works": 3940,
     "pct_served_in_registry": 74.8,
-    "pct_served_with_work_qid": 13.2,
+    "pct_served_with_work_qid": 13.1,
     "pct_served_with_author_qid": 73.3,
     "pct_served_with_any_anchor": 84.9,
     "pct_served_with_logical_served_locus": 53.5
   },
   "work_aliases": {
     "cts": {
-      "count": 11071,
+      "count": 11072,
       "pct": 99.7
     },
     "wikidata": {
@@ -44,7 +44,7 @@
       "external": true
     },
     "cogGreek": {
-      "count": 3874,
+      "count": 3875,
       "pct": 34.9,
       "external": false
     }
@@ -451,7 +451,7 @@
       ]
     },
     "no_default_or_scheme": {
-      "count": 9100,
+      "count": 9101,
       "examples": [
         "abydenus.fragmenta",
         "acacius.fragmenta-in-epistulam-ad-romanos-in-catenis",
@@ -509,11 +509,11 @@
   },
   "served_set": {
     "what": "the registry-wide measures recomputed over the works cog actually serves (corpus_editions x work_index); the honest denominators for prioritizing enrichment",
-    "served_works": 3939,
+    "served_works": 3940,
     "in_registry": 2947,
     "absent_from_registry": {
       "what": "served works that are not registry keys (DFHG fragment collections, per-part OCR files); invisible to registry enrichment and carrying no edition scheme info",
-      "count": 992,
+      "count": 993,
       "examples": [
         "abas.fragmenta",
         "abron-vel-habron-batiensis.fragmenta",
@@ -568,12 +568,12 @@
       ]
     },
     "with_work_qid": 518,
-    "with_author_qid": 2886,
-    "with_any_external_anchor": 3344,
+    "with_author_qid": 2887,
+    "with_any_external_anchor": 3345,
     "with_logical_served_locus": 2107,
     "work_qid_via_author": {
       "what": "served work with no QID whose author has one (the actionable subset of the registry-wide list)",
-      "count": 2368,
+      "count": 2369,
       "examples": [
         "abydenus.fragmenta",
         "acesander.fragmenta",

@@ -12,7 +12,7 @@
   {
    "edition": "migne-ocr-qwen36",
    "rate": 0.000981,
-   "tokens": 11291
+   "tokens": 11290
   },
   {
    "edition": "cgpg",
@@ -48,11 +48,6 @@
    "edition": "perseus-grc2",
    "rate": 6.4e-05,
    "tokens": 566
-  },
-  {
-   "edition": "qwen36-himerius_dubner_didot",
-   "rate": 0.001456,
-   "tokens": 338
   },
   {
    "edition": "qwen36-justinian_novellae_schoell",
@@ -133,13 +128,18 @@
    "edition": "dfhg",
    "rate": 0.00023,
    "tokens": 159
+  },
+  {
+   "edition": "qwen36-scholia_platonem_zurich-masked",
+   "rate": 0.000897,
+   "tokens": 159
   }
  ],
  "by_source": [
   {
-   "rate": 0.000948,
+   "rate": 0.000943,
    "source": "ocr",
-   "tokens": 23491
+   "tokens": 23218
   },
   {
    "rate": 0.000395,
@@ -193,7 +193,7 @@
   }
  ],
  "counting_basis": "Greek regex runs in the checked frequency projection: shared collated attestations count once; unresolved, damaged, restored, and incomplete readings are excluded where explicit lexical eligibility is supplied",
- "forms": 25612,
+ "forms": 25431,
  "issue": "open-greek/open-greek-corpus#31",
  "largest_forms": [
   {
@@ -238,13 +238,13 @@
      "form": "ταλλα"
     }
    },
-   "tokens": 585
+   "tokens": 583
   },
   {
    "form": "ἂρα",
    "shapes": {
     "acute": {
-     "attested": 45944,
+     "attested": 45918,
      "form": "ἄρα"
     },
     "circumflex": {
@@ -256,11 +256,11 @@
      "form": "ἀ̓ρα"
     },
     "dropped": {
-     "attested": 361,
+     "attested": 355,
      "form": "ἀρα"
     }
    },
-   "tokens": 241
+   "tokens": 239
   },
   {
    "form": "τὸτο",
@@ -288,7 +288,7 @@
    "form": "τὶνα",
    "shapes": {
     "acute": {
-     "attested": 7212,
+     "attested": 7205,
      "form": "τίνα"
     },
     "circumflex": {
@@ -300,11 +300,11 @@
      "form": "τἰνα"
     },
     "dropped": {
-     "attested": 30596,
+     "attested": 30560,
      "form": "τινα"
     }
    },
-   "tokens": 170
+   "tokens": 168
   },
   {
    "form": "ἃτινα",
@@ -332,7 +332,7 @@
    "form": "Ὃτι",
    "shapes": {
     "acute": {
-     "attested": 23390,
+     "attested": 23386,
      "form": "Ὅτι"
     },
     "circumflex": {
@@ -388,7 +388,7 @@
      "form": "ἀ̓νὰ"
     },
     "dropped": {
-     "attested": 8199,
+     "attested": 8193,
      "form": "ἀνὰ"
     }
    },
@@ -420,7 +420,7 @@
    "form": "ἳνα",
    "shapes": {
     "acute": {
-     "attested": 68015,
+     "attested": 67982,
      "form": "ἵνα"
     },
     "circumflex": {
@@ -461,10 +461,32 @@
    "tokens": 106
   },
   {
+   "form": "ὣσπερ",
+   "shapes": {
+    "acute": {
+     "attested": 61886,
+     "form": "ὥσπερ"
+    },
+    "circumflex": {
+     "attested": 277,
+     "form": "ὧσπερ"
+    },
+    "crasis": {
+     "attested": 0,
+     "form": "ὡ̓σπερ"
+    },
+    "dropped": {
+     "attested": 5152,
+     "form": "ὡσπερ"
+    }
+   },
+   "tokens": 103
+  },
+  {
    "form": "ἓνα",
    "shapes": {
     "acute": {
-     "attested": 12165,
+     "attested": 12140,
      "form": "ἕνα"
     },
     "circumflex": {
@@ -480,29 +502,7 @@
      "form": "ἑνα"
     }
    },
-   "tokens": 104
-  },
-  {
-   "form": "ὣσπερ",
-   "shapes": {
-    "acute": {
-     "attested": 62034,
-     "form": "ὥσπερ"
-    },
-    "circumflex": {
-     "attested": 279,
-     "form": "ὧσπερ"
-    },
-    "crasis": {
-     "attested": 0,
-     "form": "ὡ̓σπερ"
-    },
-    "dropped": {
-     "attested": 5214,
-     "form": "ὡσπερ"
-    }
-   },
-   "tokens": 103
+   "tokens": 102
   },
   {
    "form": "Ὃπερ",
@@ -530,7 +530,7 @@
    "form": "ἂμα",
    "shapes": {
     "acute": {
-     "attested": 4065,
+     "attested": 4047,
      "form": "ἄμα"
     },
     "circumflex": {
@@ -552,7 +552,7 @@
    "form": "ἢδὲ",
    "shapes": {
     "acute": {
-     "attested": 170,
+     "attested": 169,
      "form": "ἤδὲ"
     },
     "circumflex": {
@@ -574,7 +574,7 @@
    "form": "ἒστιν",
    "shapes": {
     "acute": {
-     "attested": 36081,
+     "attested": 36051,
      "form": "ἔστιν"
     },
     "circumflex": {
@@ -586,7 +586,7 @@
      "form": "ἐ̓στιν"
     },
     "dropped": {
-     "attested": 103556,
+     "attested": 103515,
      "form": "ἐστιν"
     }
    },
@@ -604,7 +604,7 @@
      "form": "ᾶλλὰ"
     },
     "crasis": {
-     "attested": 184725,
+     "attested": 184385,
      "form": "ἀλλὰ"
     },
     "dropped": {
@@ -615,32 +615,10 @@
    "tokens": 82
   },
   {
-   "form": "Μὴδὲ",
-   "shapes": {
-    "acute": {
-     "attested": 0,
-     "form": "Μήδὲ"
-    },
-    "circumflex": {
-     "attested": 1,
-     "form": "Μῆδὲ"
-    },
-    "crasis": {
-     "attested": 0,
-     "form": "Μἠδὲ"
-    },
-    "dropped": {
-     "attested": 372,
-     "form": "Μηδὲ"
-    }
-   },
-   "tokens": 82
-  },
-  {
    "form": "ἂνθρωπος",
    "shapes": {
     "acute": {
-     "attested": 22037,
+     "attested": 22030,
      "form": "ἄνθρωπος"
     },
     "circumflex": {
@@ -659,14 +637,36 @@
    "tokens": 81
   },
   {
+   "form": "Μὴδὲ",
+   "shapes": {
+    "acute": {
+     "attested": 0,
+     "form": "Μήδὲ"
+    },
+    "circumflex": {
+     "attested": 1,
+     "form": "Μῆδὲ"
+    },
+    "crasis": {
+     "attested": 0,
+     "form": "Μἠδὲ"
+    },
+    "dropped": {
+     "attested": 370,
+     "form": "Μηδὲ"
+    }
+   },
+   "tokens": 81
+  },
+  {
    "form": "οὒτε",
    "shapes": {
     "acute": {
-     "attested": 67025,
+     "attested": 66945,
      "form": "οὔτε"
     },
     "circumflex": {
-     "attested": 92,
+     "attested": 91,
      "form": "οὖτε"
     },
     "crasis": {
@@ -674,7 +674,7 @@
      "form": "οὐ̓τε"
     },
     "dropped": {
-     "attested": 578,
+     "attested": 568,
      "form": "οὐτε"
     }
    },
@@ -692,7 +692,7 @@
      "form": "ᾶπὸ"
     },
     "crasis": {
-     "attested": 178485,
+     "attested": 178251,
      "form": "ἀπὸ"
     },
     "dropped": {
@@ -740,7 +740,7 @@
      "form": "τἀῦτα"
     },
     "dropped": {
-     "attested": 120059,
+     "attested": 119698,
      "form": "ταῦτα"
     }
    },
@@ -772,7 +772,7 @@
    "form": "ἣλιον",
    "shapes": {
     "acute": {
-     "attested": 5147,
+     "attested": 5136,
      "form": "ἥλιον"
     },
     "circumflex": {
@@ -794,7 +794,7 @@
    "form": "ἓως",
    "shapes": {
     "acute": {
-     "attested": 18507,
+     "attested": 18504,
      "form": "ἕως"
     },
     "circumflex": {
@@ -816,7 +816,7 @@
    "form": "ἂλλο",
    "shapes": {
     "acute": {
-     "attested": 27195,
+     "attested": 27155,
      "form": "ἄλλο"
     },
     "circumflex": {
@@ -828,7 +828,7 @@
      "form": "ἀ̓λλο"
     },
     "dropped": {
-     "attested": 128,
+     "attested": 122,
      "form": "ἀλλο"
     }
    },
@@ -860,7 +860,7 @@
    "form": "ἓτερον",
    "shapes": {
     "acute": {
-     "attested": 22692,
+     "attested": 22657,
      "form": "ἕτερον"
     },
     "circumflex": {
@@ -872,7 +872,7 @@
      "form": "ἑ̓τερον"
     },
     "dropped": {
-     "attested": 377,
+     "attested": 375,
      "form": "ἑτερον"
     }
    },
@@ -882,7 +882,7 @@
    "form": "ἃμα",
    "shapes": {
     "acute": {
-     "attested": 28327,
+     "attested": 28320,
      "form": "ἅμα"
     },
     "circumflex": {
@@ -904,7 +904,7 @@
    "form": "εἲδη",
    "shapes": {
     "acute": {
-     "attested": 7374,
+     "attested": 7358,
      "form": "εἴδη"
     },
     "circumflex": {
@@ -926,7 +926,7 @@
    "form": "ὃτε",
    "shapes": {
     "acute": {
-     "attested": 29106,
+     "attested": 29008,
      "form": "ὅτε"
     },
     "circumflex": {
@@ -1014,7 +1014,7 @@
    "form": "μὲνον",
    "shapes": {
     "acute": {
-     "attested": 1683,
+     "attested": 1678,
      "form": "μένον"
     },
     "circumflex": {
@@ -1026,7 +1026,7 @@
      "form": "μἐνον"
     },
     "dropped": {
-     "attested": 1097,
+     "attested": 1096,
      "form": "μενον"
     }
    },
@@ -1048,7 +1048,7 @@
      "form": "τὀῦ"
     },
     "dropped": {
-     "attested": 968293,
+     "attested": 965643,
      "form": "τοῦ"
     }
    },
@@ -1058,7 +1058,7 @@
    "form": "ἒστι",
    "shapes": {
     "acute": {
-     "attested": 45323,
+     "attested": 45280,
      "form": "ἔστι"
     },
     "circumflex": {
@@ -1070,7 +1070,7 @@
      "form": "ἐ̓στι"
     },
     "dropped": {
-     "attested": 97006,
+     "attested": 96955,
      "form": "ἐστι"
     }
    },
@@ -1124,7 +1124,7 @@
    "form": "τὰμὰ",
    "shapes": {
     "acute": {
-     "attested": 20,
+     "attested": 15,
      "form": "τάμὰ"
     },
     "circumflex": {
@@ -1136,7 +1136,7 @@
      "form": "τἀμὰ"
     },
     "dropped": {
-     "attested": 6,
+     "attested": 3,
      "form": "ταμὰ"
     }
    },
@@ -1190,7 +1190,7 @@
    "form": "ἓκαστον",
    "shapes": {
     "acute": {
-     "attested": 17537,
+     "attested": 17526,
      "form": "ἕκαστον"
     },
     "circumflex": {
@@ -1234,7 +1234,7 @@
    "form": "ἂτε",
    "shapes": {
     "acute": {
-     "attested": 1179,
+     "attested": 1176,
      "form": "ἄτε"
     },
     "circumflex": {
@@ -1278,7 +1278,7 @@
    "form": "ἂλλα",
    "shapes": {
     "acute": {
-     "attested": 22179,
+     "attested": 22151,
      "form": "ἄλλα"
     },
     "circumflex": {
@@ -1300,7 +1300,7 @@
    "form": "αὓτη",
    "shapes": {
     "acute": {
-     "attested": 18738,
+     "attested": 18724,
      "form": "αὕτη"
     },
     "circumflex": {
@@ -1334,7 +1334,7 @@
      "form": "Καἰρὸς"
     },
     "dropped": {
-     "attested": 215,
+     "attested": 213,
      "form": "Καιρὸς"
     }
    },
@@ -1344,7 +1344,7 @@
    "form": "ἂνθρωπον",
    "shapes": {
     "acute": {
-     "attested": 14543,
+     "attested": 14537,
      "form": "ἄνθρωπον"
     },
     "circumflex": {
@@ -1366,7 +1366,7 @@
    "form": "Ἒστι",
    "shapes": {
     "acute": {
-     "attested": 4992,
+     "attested": 4989,
      "form": "Ἔστι"
     },
     "circumflex": {
@@ -1432,11 +1432,11 @@
    "form": "τοὺτο",
    "shapes": {
     "acute": {
-     "attested": 1079,
+     "attested": 1074,
      "form": "τούτο"
     },
     "circumflex": {
-     "attested": 202418,
+     "attested": 202138,
      "form": "τοῦτο"
     },
     "crasis": {
@@ -1480,7 +1480,7 @@
      "form": "ἤτε"
     },
     "circumflex": {
-     "attested": 610,
+     "attested": 608,
      "form": "ἦτε"
     },
     "crasis": {
@@ -1498,7 +1498,7 @@
    "form": "εἲτε",
    "shapes": {
     "acute": {
-     "attested": 17853,
+     "attested": 17849,
      "form": "εἴτε"
     },
     "circumflex": {
@@ -1510,7 +1510,7 @@
      "form": "εἰ̓τε"
     },
     "dropped": {
-     "attested": 1809,
+     "attested": 1787,
      "form": "εἰτε"
     }
    },
@@ -1564,7 +1564,7 @@
    "form": "τὸτε",
    "shapes": {
     "acute": {
-     "attested": 38712,
+     "attested": 38659,
      "form": "τότε"
     },
     "circumflex": {
@@ -1630,7 +1630,7 @@
    "form": "ὢντος",
    "shapes": {
     "acute": {
-     "attested": 37,
+     "attested": 36,
      "form": "ὤντος"
     },
     "circumflex": {
@@ -1652,7 +1652,7 @@
    "form": "ἲδιον",
    "shapes": {
     "acute": {
-     "attested": 10602,
+     "attested": 10595,
      "form": "ἴδιον"
     },
     "circumflex": {
@@ -1678,7 +1678,7 @@
      "form": "Ἤσαν"
     },
     "circumflex": {
-     "attested": 447,
+     "attested": 446,
      "form": "Ἦσαν"
     },
     "crasis": {
@@ -1784,7 +1784,7 @@
    "form": "ἣκιστα",
    "shapes": {
     "acute": {
-     "attested": 3115,
+     "attested": 3110,
      "form": "ἥκιστα"
     },
     "circumflex": {
@@ -1814,7 +1814,7 @@
      "form": "αῦτοῦ"
     },
     "crasis": {
-     "attested": 191115,
+     "attested": 190740,
      "form": "αὐτοῦ"
     },
     "dropped": {
@@ -1840,7 +1840,7 @@
      "form": "ἀ̓πειρον"
     },
     "dropped": {
-     "attested": 546,
+     "attested": 545,
      "form": "ἀπειρον"
     }
    },
@@ -1894,7 +1894,7 @@
    "form": "εἲρηται",
    "shapes": {
     "acute": {
-     "attested": 20399,
+     "attested": 20373,
      "form": "εἴρηται"
     },
     "circumflex": {
@@ -1906,7 +1906,7 @@
      "form": "εἰ̓ρηται"
     },
     "dropped": {
-     "attested": 164,
+     "attested": 160,
      "form": "εἰρηται"
     }
    },
@@ -1982,7 +1982,7 @@
    "form": "ἃττα",
    "shapes": {
     "acute": {
-     "attested": 230,
+     "attested": 229,
      "form": "ἅττα"
     },
     "circumflex": {
@@ -2038,7 +2038,7 @@
      "form": "τὀυ"
     },
     "dropped": {
-     "attested": 10879,
+     "attested": 10873,
      "form": "του"
     }
    },
@@ -2048,7 +2048,7 @@
    "form": "εἲδους",
    "shapes": {
     "acute": {
-     "attested": 3996,
+     "attested": 3966,
      "form": "εἴδους"
     },
     "circumflex": {
@@ -2082,7 +2082,7 @@
      "form": "Τἀῦτα"
     },
     "dropped": {
-     "attested": 10343,
+     "attested": 10338,
      "form": "Ταῦτα"
     }
    },
@@ -2109,50 +2109,6 @@
     }
    },
    "tokens": 27
-  },
-  {
-   "form": "τὰνδρὸς",
-   "shapes": {
-    "acute": {
-     "attested": 12,
-     "form": "τάνδρὸς"
-    },
-    "circumflex": {
-     "attested": 1,
-     "form": "τᾶνδρὸς"
-    },
-    "crasis": {
-     "attested": 264,
-     "form": "τἀνδρὸς"
-    },
-    "dropped": {
-     "attested": 20,
-     "form": "τανδρὸς"
-    }
-   },
-   "tokens": 26
-  },
-  {
-   "form": "καὶτοῦ",
-   "shapes": {
-    "acute": {
-     "attested": 0,
-     "form": "καίτοῦ"
-    },
-    "circumflex": {
-     "attested": 0,
-     "form": "καῖτοῦ"
-    },
-    "crasis": {
-     "attested": 0,
-     "form": "καἰτοῦ"
-    },
-    "dropped": {
-     "attested": 1,
-     "form": "καιτοῦ"
-    }
-   },
-   "tokens": 26
   },
   {
    "form": "σοφὸρα",
@@ -2192,7 +2148,7 @@
      "form": "τὀι"
     },
     "dropped": {
-     "attested": 12885,
+     "attested": 12862,
      "form": "τοι"
     }
    },
@@ -2243,10 +2199,32 @@
    "tokens": 25
   },
   {
+   "form": "καὶτοῦ",
+   "shapes": {
+    "acute": {
+     "attested": 0,
+     "form": "καίτοῦ"
+    },
+    "circumflex": {
+     "attested": 0,
+     "form": "καῖτοῦ"
+    },
+    "crasis": {
+     "attested": 0,
+     "form": "καἰτοῦ"
+    },
+    "dropped": {
+     "attested": 1,
+     "form": "καιτοῦ"
+    }
+   },
+   "tokens": 25
+  },
+  {
    "form": "ἒξω",
    "shapes": {
     "acute": {
-     "attested": 12200,
+     "attested": 12189,
      "form": "ἔξω"
     },
     "circumflex": {
@@ -2258,7 +2236,7 @@
      "form": "ἐ̓ξω"
     },
     "dropped": {
-     "attested": 1216,
+     "attested": 1209,
      "form": "ἐξω"
     }
    },
@@ -2290,7 +2268,7 @@
    "form": "Ἓλληνας",
    "shapes": {
     "acute": {
-     "attested": 2892,
+     "attested": 2869,
      "form": "Ἕλληνας"
     },
     "circumflex": {
@@ -2312,11 +2290,11 @@
    "form": "ἣπερ",
    "shapes": {
     "acute": {
-     "attested": 673,
+     "attested": 670,
      "form": "ἥπερ"
     },
     "circumflex": {
-     "attested": 192,
+     "attested": 191,
      "form": "ἧπερ"
     },
     "crasis": {
@@ -2356,7 +2334,7 @@
    "form": "ὓστερον",
    "shapes": {
     "acute": {
-     "attested": 14258,
+     "attested": 14240,
      "form": "ὕστερον"
     },
     "circumflex": {
@@ -2368,7 +2346,7 @@
      "form": "ὑ̓στερον"
     },
     "dropped": {
-     "attested": 2034,
+     "attested": 2016,
      "form": "ὑστερον"
     }
    },
@@ -2400,7 +2378,7 @@
    "form": "ἂλλου",
    "shapes": {
     "acute": {
-     "attested": 7528,
+     "attested": 7517,
      "form": "ἄλλου"
     },
     "circumflex": {
@@ -2448,7 +2426,7 @@
      "form": "εἴναι"
     },
     "circumflex": {
-     "attested": 180544,
+     "attested": 180168,
      "form": "εἶναι"
     },
     "crasis": {
@@ -2456,7 +2434,7 @@
      "form": "εἰ̓ναι"
     },
     "dropped": {
-     "attested": 979,
+     "attested": 977,
      "form": "εἰναι"
     }
    },
@@ -2485,32 +2463,10 @@
    "tokens": 22
   },
   {
-   "form": "καὶται",
-   "shapes": {
-    "acute": {
-     "attested": 11,
-     "form": "καίται"
-    },
-    "circumflex": {
-     "attested": 11,
-     "form": "καῖται"
-    },
-    "crasis": {
-     "attested": 0,
-     "form": "καἰται"
-    },
-    "dropped": {
-     "attested": 3,
-     "form": "καιται"
-    }
-   },
-   "tokens": 22
-  },
-  {
    "form": "ἓκαστα",
    "shapes": {
     "acute": {
-     "attested": 4105,
+     "attested": 4098,
      "form": "ἕκαστα"
     },
     "circumflex": {
@@ -2522,7 +2478,7 @@
      "form": "ἑ̓καστα"
     },
     "dropped": {
-     "attested": 40,
+     "attested": 39,
      "form": "ἑκαστα"
     }
    },
@@ -2551,32 +2507,10 @@
    "tokens": 22
   },
   {
-   "form": "μηδεὶνα",
-   "shapes": {
-    "acute": {
-     "attested": 0,
-     "form": "μηδείνα"
-    },
-    "circumflex": {
-     "attested": 0,
-     "form": "μηδεῖνα"
-    },
-    "crasis": {
-     "attested": 0,
-     "form": "μηδεἰνα"
-    },
-    "dropped": {
-     "attested": 0,
-     "form": "μηδεινα"
-    }
-   },
-   "tokens": 22
-  },
-  {
    "form": "ὃλον",
    "shapes": {
     "acute": {
-     "attested": 14953,
+     "attested": 14934,
      "form": "ὅλον"
     },
     "circumflex": {
@@ -2620,7 +2554,7 @@
    "form": "αἲτιον",
    "shapes": {
     "acute": {
-     "attested": 10511,
+     "attested": 10506,
      "form": "αἴτιον"
     },
     "circumflex": {
@@ -2642,7 +2576,7 @@
    "form": "ὂνομα",
    "shapes": {
     "acute": {
-     "attested": 24113,
+     "attested": 24077,
      "form": "ὄνομα"
     },
     "circumflex": {
@@ -2654,7 +2588,7 @@
      "form": "ὀ̓νομα"
     },
     "dropped": {
-     "attested": 198,
+     "attested": 194,
      "form": "ὀνομα"
     }
    },
@@ -2683,23 +2617,23 @@
    "tokens": 21
   },
   {
-   "form": "καὶτο",
+   "form": "καὶται",
    "shapes": {
     "acute": {
-     "attested": 6,
-     "form": "καίτο"
+     "attested": 10,
+     "form": "καίται"
     },
     "circumflex": {
-     "attested": 0,
-     "form": "καῖτο"
+     "attested": 11,
+     "form": "καῖται"
     },
     "crasis": {
      "attested": 0,
-     "form": "καἰτο"
+     "form": "καἰται"
     },
     "dropped": {
-     "attested": 2,
-     "form": "καιτο"
+     "attested": 3,
+     "form": "καιται"
     }
    },
    "tokens": 21
@@ -2774,7 +2708,7 @@
    "form": "εἲπερ",
    "shapes": {
     "acute": {
-     "attested": 11433,
+     "attested": 11423,
      "form": "εἴπερ"
     },
     "circumflex": {
@@ -2815,28 +2749,6 @@
    "tokens": 21
   },
   {
-   "form": "ἢσαν",
-   "shapes": {
-    "acute": {
-     "attested": 326,
-     "form": "ἤσαν"
-    },
-    "circumflex": {
-     "attested": 16929,
-     "form": "ἦσαν"
-    },
-    "crasis": {
-     "attested": 0,
-     "form": "ἠ̓σαν"
-    },
-    "dropped": {
-     "attested": 130,
-     "form": "ἠσαν"
-    }
-   },
-   "tokens": 20
-  },
-  {
    "form": "ἐγὼμε",
    "shapes": {
     "acute": {
@@ -2859,36 +2771,14 @@
    "tokens": 20
   },
   {
-   "form": "εἰδὼτι",
-   "shapes": {
-    "acute": {
-     "attested": 0,
-     "form": "εἰδώτι"
-    },
-    "circumflex": {
-     "attested": 0,
-     "form": "εἰδῶτι"
-    },
-    "crasis": {
-     "attested": 0,
-     "form": "εἰδὠτι"
-    },
-    "dropped": {
-     "attested": 0,
-     "form": "εἰδωτι"
-    }
-   },
-   "tokens": 20
-  },
-  {
    "form": "ταὺτα",
    "shapes": {
     "acute": {
-     "attested": 390,
+     "attested": 389,
      "form": "ταύτα"
     },
     "circumflex": {
-     "attested": 120059,
+     "attested": 119698,
      "form": "ταῦτα"
     },
     "crasis": {
@@ -2925,23 +2815,23 @@
    "tokens": 20
   },
   {
-   "form": "τοὺςδε",
+   "form": "μηδεὶνα",
    "shapes": {
     "acute": {
-     "attested": 3,
-     "form": "τούςδε"
+     "attested": 0,
+     "form": "μηδείνα"
     },
     "circumflex": {
      "attested": 0,
-     "form": "τοῦςδε"
+     "form": "μηδεῖνα"
     },
     "crasis": {
      "attested": 0,
-     "form": "τοὐςδε"
+     "form": "μηδεἰνα"
     },
     "dropped": {
      "attested": 0,
-     "form": "τουςδε"
+     "form": "μηδεινα"
     }
    },
    "tokens": 20
@@ -2950,7 +2840,7 @@
    "form": "Ἓλληνες",
    "shapes": {
     "acute": {
-     "attested": 3286,
+     "attested": 3273,
      "form": "Ἕλληνες"
     },
     "circumflex": {
@@ -2962,17 +2852,39 @@
      "form": "Ἑ̓λληνες"
     },
     "dropped": {
-     "attested": 40,
+     "attested": 39,
      "form": "Ἑλληνες"
     }
    },
    "tokens": 20
   },
   {
+   "form": "ἢσαν",
+   "shapes": {
+    "acute": {
+     "attested": 324,
+     "form": "ἤσαν"
+    },
+    "circumflex": {
+     "attested": 16867,
+     "form": "ἦσαν"
+    },
+    "crasis": {
+     "attested": 0,
+     "form": "ἠ̓σαν"
+    },
+    "dropped": {
+     "attested": 130,
+     "form": "ἠσαν"
+    }
+   },
+   "tokens": 19
+  },
+  {
    "form": "ἂρχοντος",
    "shapes": {
     "acute": {
-     "attested": 1669,
+     "attested": 1667,
      "form": "ἄρχοντος"
     },
     "circumflex": {
@@ -2984,8 +2896,52 @@
      "form": "ἀ̓ρχοντος"
     },
     "dropped": {
-     "attested": 157,
+     "attested": 155,
      "form": "ἀρχοντος"
+    }
+   },
+   "tokens": 19
+  },
+  {
+   "form": "καὶτο",
+   "shapes": {
+    "acute": {
+     "attested": 6,
+     "form": "καίτο"
+    },
+    "circumflex": {
+     "attested": 0,
+     "form": "καῖτο"
+    },
+    "crasis": {
+     "attested": 0,
+     "form": "καἰτο"
+    },
+    "dropped": {
+     "attested": 2,
+     "form": "καιτο"
+    }
+   },
+   "tokens": 19
+  },
+  {
+   "form": "εἰδὼτι",
+   "shapes": {
+    "acute": {
+     "attested": 0,
+     "form": "εἰδώτι"
+    },
+    "circumflex": {
+     "attested": 0,
+     "form": "εἰδῶτι"
+    },
+    "crasis": {
+     "attested": 0,
+     "form": "εἰδὠτι"
+    },
+    "dropped": {
+     "attested": 0,
+     "form": "εἰδωτι"
     }
    },
    "tokens": 19
@@ -3013,10 +2969,32 @@
    "tokens": 19
   },
   {
+   "form": "τοὺςδε",
+   "shapes": {
+    "acute": {
+     "attested": 3,
+     "form": "τούςδε"
+    },
+    "circumflex": {
+     "attested": 0,
+     "form": "τοῦςδε"
+    },
+    "crasis": {
+     "attested": 0,
+     "form": "τοὐςδε"
+    },
+    "dropped": {
+     "attested": 0,
+     "form": "τουςδε"
+    }
+   },
+   "tokens": 19
+  },
+  {
    "form": "ἓτερος",
    "shapes": {
     "acute": {
-     "attested": 6284,
+     "attested": 6267,
      "form": "ἕτερος"
     },
     "circumflex": {
@@ -3079,10 +3057,32 @@
    "tokens": 19
   },
   {
+   "form": "τὰνδρὸς",
+   "shapes": {
+    "acute": {
+     "attested": 12,
+     "form": "τάνδρὸς"
+    },
+    "circumflex": {
+     "attested": 1,
+     "form": "τᾶνδρὸς"
+    },
+    "crasis": {
+     "attested": 264,
+     "form": "τἀνδρὸς"
+    },
+    "dropped": {
+     "attested": 10,
+     "form": "τανδρὸς"
+    }
+   },
+   "tokens": 18
+  },
+  {
    "form": "ἓκαστος",
    "shapes": {
     "acute": {
-     "attested": 7666,
+     "attested": 7656,
      "form": "ἕκαστος"
     },
     "circumflex": {
@@ -3094,7 +3094,7 @@
      "form": "ἑ̓καστος"
     },
     "dropped": {
-     "attested": 54,
+     "attested": 53,
      "form": "ἑκαστος"
     }
    },
@@ -3104,11 +3104,11 @@
    "form": "δὴλον",
    "shapes": {
     "acute": {
-     "attested": 1357,
+     "attested": 1356,
      "form": "δήλον"
     },
     "circumflex": {
-     "attested": 18376,
+     "attested": 18375,
      "form": "δῆλον"
     },
     "crasis": {
@@ -3126,7 +3126,7 @@
    "form": "πρὸτερον",
    "shapes": {
     "acute": {
-     "attested": 28493,
+     "attested": 28462,
      "form": "πρότερον"
     },
     "circumflex": {
@@ -3160,7 +3160,7 @@
      "form": "μἐνος"
     },
     "dropped": {
-     "attested": 1296,
+     "attested": 1292,
      "form": "μενος"
     }
    },
@@ -3170,7 +3170,7 @@
    "form": "ἂλλῳ",
    "shapes": {
     "acute": {
-     "attested": 5796,
+     "attested": 5784,
      "form": "ἄλλῳ"
     },
     "circumflex": {
@@ -3321,28 +3321,6 @@
    "tokens": 17
   },
   {
-   "form": "εἰπὼντος",
-   "shapes": {
-    "acute": {
-     "attested": 1,
-     "form": "εἰπώντος"
-    },
-    "circumflex": {
-     "attested": 0,
-     "form": "εἰπῶντος"
-    },
-    "crasis": {
-     "attested": 0,
-     "form": "εἰπὠντος"
-    },
-    "dropped": {
-     "attested": 0,
-     "form": "εἰπωντος"
-    }
-   },
-   "tokens": 17
-  },
-  {
    "form": "ἂὲ",
    "shapes": {
     "acute": {
@@ -3434,7 +3412,7 @@
    "form": "ἃπαντα",
    "shapes": {
     "acute": {
-     "attested": 8950,
+     "attested": 8949,
      "form": "ἅπαντα"
     },
     "circumflex": {
@@ -3585,6 +3563,28 @@
    "tokens": 16
   },
   {
+   "form": "εἰπὼντος",
+   "shapes": {
+    "acute": {
+     "attested": 1,
+     "form": "εἰπώντος"
+    },
+    "circumflex": {
+     "attested": 0,
+     "form": "εἰπῶντος"
+    },
+    "crasis": {
+     "attested": 0,
+     "form": "εἰπὠντος"
+    },
+    "dropped": {
+     "attested": 0,
+     "form": "εἰπωντος"
+    }
+   },
+   "tokens": 16
+  },
+  {
    "form": "ἐπεὶδὴ",
    "shapes": {
     "acute": {
@@ -3600,7 +3600,7 @@
      "form": "ἐπεἰδὴ"
     },
     "dropped": {
-     "attested": 32222,
+     "attested": 32009,
      "form": "ἐπειδὴ"
     }
    },
@@ -3632,7 +3632,7 @@
    "form": "ἒπειτα",
    "shapes": {
     "acute": {
-     "attested": 11019,
+     "attested": 11014,
      "form": "ἔπειτα"
     },
     "circumflex": {
@@ -3698,7 +3698,7 @@
    "form": "ὓλη",
    "shapes": {
     "acute": {
-     "attested": 4944,
+     "attested": 4939,
      "form": "ὕλη"
     },
     "circumflex": {
@@ -3720,7 +3720,7 @@
    "form": "ἂπερ",
    "shapes": {
     "acute": {
-     "attested": 1493,
+     "attested": 1486,
      "form": "ἄπερ"
     },
     "circumflex": {
@@ -3732,7 +3732,7 @@
      "form": "ἀ̓περ"
     },
     "dropped": {
-     "attested": 406,
+     "attested": 404,
      "form": "ἀπερ"
     }
    },
@@ -3838,7 +3838,7 @@
      "form": "οῦτος"
     },
     "crasis": {
-     "attested": 384,
+     "attested": 382,
      "form": "οὐτος"
     },
     "dropped": {
@@ -3852,7 +3852,7 @@
    "form": "ὃπου",
    "shapes": {
     "acute": {
-     "attested": 10466,
+     "attested": 10434,
      "form": "ὅπου"
     },
     "circumflex": {
@@ -3918,7 +3918,7 @@
    "form": "ἂτομον",
    "shapes": {
     "acute": {
-     "attested": 542,
+     "attested": 541,
      "form": "ἄτομον"
     },
     "circumflex": {
@@ -4006,7 +4006,7 @@
    "form": "ἒχουσιν",
    "shapes": {
     "acute": {
-     "attested": 7161,
+     "attested": 7158,
      "form": "ἔχουσιν"
     },
     "circumflex": {
@@ -4040,7 +4040,7 @@
      "form": "οὐδἐμία"
     },
     "dropped": {
-     "attested": 2322,
+     "attested": 2317,
      "form": "οὐδεμία"
     }
    },
@@ -4072,7 +4072,7 @@
    "form": "ὢντως",
    "shapes": {
     "acute": {
-     "attested": 30,
+     "attested": 29,
      "form": "ὤντως"
     },
     "circumflex": {
@@ -4094,7 +4094,7 @@
    "form": "τὰναντία",
    "shapes": {
     "acute": {
-     "attested": 293,
+     "attested": 291,
      "form": "τάναντία"
     },
     "circumflex": {
@@ -4116,7 +4116,7 @@
    "form": "Ἓλλησιν",
    "shapes": {
     "acute": {
-     "attested": 1737,
+     "attested": 1727,
      "form": "Ἕλλησιν"
     },
     "circumflex": {
@@ -4128,7 +4128,7 @@
      "form": "Ἑ̓λλησιν"
     },
     "dropped": {
-     "attested": 47,
+     "attested": 45,
      "form": "Ἑλλησιν"
     }
    },
@@ -4150,7 +4150,7 @@
      "form": "ὁ̓ι"
     },
     "dropped": {
-     "attested": 19,
+     "attested": 18,
      "form": "ὁι"
     }
    },
@@ -4194,7 +4194,7 @@
      "form": "ἐ̓μψυχον"
     },
     "dropped": {
-     "attested": 212,
+     "attested": 210,
      "form": "ἐμψυχον"
     }
    },
@@ -4216,7 +4216,7 @@
      "form": "εἰ̓πομεν"
     },
     "dropped": {
-     "attested": 25,
+     "attested": 24,
      "form": "εἰπομεν"
     }
    },
@@ -4270,7 +4270,7 @@
    "form": "ἓνεκα",
    "shapes": {
     "acute": {
-     "attested": 10474,
+     "attested": 10461,
      "form": "ἕνεκα"
     },
     "circumflex": {
@@ -4282,7 +4282,7 @@
      "form": "ἑ̓νεκα"
     },
     "dropped": {
-     "attested": 44,
+     "attested": 42,
      "form": "ἑνεκα"
     }
    },
@@ -4292,7 +4292,7 @@
    "form": "ἂτι",
    "shapes": {
     "acute": {
-     "attested": 122,
+     "attested": 121,
      "form": "ἄτι"
     },
     "circumflex": {
@@ -4336,7 +4336,7 @@
    "form": "ὃλης",
    "shapes": {
     "acute": {
-     "attested": 4747,
+     "attested": 4745,
      "form": "ὅλης"
     },
     "circumflex": {
@@ -4358,7 +4358,7 @@
    "form": "ὃσον",
    "shapes": {
     "acute": {
-     "attested": 19981,
+     "attested": 19908,
      "form": "ὅσον"
     },
     "circumflex": {
@@ -4380,11 +4380,11 @@
    "form": "μὰλλον",
    "shapes": {
     "acute": {
-     "attested": 245,
+     "attested": 243,
      "form": "μάλλον"
     },
     "circumflex": {
-     "attested": 66336,
+     "attested": 66162,
      "form": "μᾶλλον"
     },
     "crasis": {
@@ -4392,7 +4392,7 @@
      "form": "μἀλλον"
     },
     "dropped": {
-     "attested": 127,
+     "attested": 125,
      "form": "μαλλον"
     }
    },
@@ -4556,7 +4556,7 @@
    "form": "ἒτει",
    "shapes": {
     "acute": {
-     "attested": 3792,
+     "attested": 3790,
      "form": "ἔτει"
     },
     "circumflex": {
@@ -4598,19 +4598,19 @@
   }
  ],
  "repair_reach": {
-  "tokens_with_exactly_one": 8787,
-  "tokens_with_more_than_one_attested_shape": 14676,
-  "tokens_with_none": 17891
+  "tokens_with_exactly_one": 8713,
+  "tokens_with_more_than_one_attested_shape": 14605,
+  "tokens_with_none": 17763
  },
- "served_tokens": 65271513,
- "share": 0.000634,
+ "served_tokens": 65092548,
+ "share": 0.000631,
  "skeleton_class": {
-  "accent_only_forms": 2659,
-  "accent_only_tokens": 7990,
+  "accent_only_forms": 2645,
+  "accent_only_tokens": 7966,
   "base": {
    "excludes": "OCR sources, and every flagged form, so an illegal form cannot vote on the legal one",
-   "forms": 1160592,
-   "tokens": 36120619
+   "forms": 1160590,
+   "tokens": 36120616
   },
   "decided": [
    {
@@ -4618,14 +4618,14 @@
     "clean_class": 32863,
     "clean_hits": 30182,
     "form": "ἂρα",
-    "ocr_tokens": 151,
+    "ocr_tokens": 149,
     "runner_up": {
      "clean_tokens": 1667,
      "form": "ἆρα"
     },
     "share": 0.9184,
     "target": "ἄρα",
-    "tokens": 241
+    "tokens": 239
    },
    {
     "accent_only": true,
@@ -4727,16 +4727,6 @@
    },
    {
     "accent_only": true,
-    "clean_class": 62,
-    "clean_hits": 62,
-    "form": "Μὴδὲ",
-    "ocr_tokens": 82,
-    "share": 1.0,
-    "target": "Μηδέ",
-    "tokens": 82
-   },
-   {
-    "accent_only": true,
     "clean_class": 13142,
     "clean_hits": 12305,
     "form": "ἂνθρωπος",
@@ -4747,6 +4737,16 @@
     },
     "share": 0.9363,
     "target": "ἄνθρωπος",
+    "tokens": 81
+   },
+   {
+    "accent_only": true,
+    "clean_class": 62,
+    "clean_hits": 62,
+    "form": "Μὴδὲ",
+    "ocr_tokens": 81,
+    "share": 1.0,
+    "target": "Μηδέ",
     "tokens": 81
    },
    {
@@ -5202,20 +5202,6 @@
     "tokens": 27
    },
    {
-    "accent_only": false,
-    "clean_class": 321,
-    "clean_hits": 315,
-    "form": "τὰνδρὸς",
-    "ocr_tokens": 26,
-    "runner_up": {
-     "clean_tokens": 6,
-     "form": "τάνδρός"
-    },
-    "share": 0.9813,
-    "target": "τἀνδρός",
-    "tokens": 26
-   },
-   {
     "accent_only": true,
     "clean_class": 67,
     "clean_hits": 67,
@@ -5451,20 +5437,6 @@
    },
    {
     "accent_only": true,
-    "clean_class": 11011,
-    "clean_hits": 10297,
-    "form": "ἢσαν",
-    "ocr_tokens": 9,
-    "runner_up": {
-     "clean_tokens": 204,
-     "form": "ἤσαν"
-    },
-    "share": 0.9352,
-    "target": "ἦσαν",
-    "tokens": 20
-   },
-   {
-    "accent_only": true,
     "clean_class": 76973,
     "clean_hits": 71174,
     "form": "ταὺτα",
@@ -5490,6 +5462,20 @@
     "share": 0.9526,
     "target": "Ἕλληνες",
     "tokens": 20
+   },
+   {
+    "accent_only": true,
+    "clean_class": 11011,
+    "clean_hits": 10297,
+    "form": "ἢσαν",
+    "ocr_tokens": 8,
+    "runner_up": {
+     "clean_tokens": 204,
+     "form": "ἤσαν"
+    },
+    "share": 0.9352,
+    "target": "ἦσαν",
+    "tokens": 19
    },
    {
     "accent_only": true,
@@ -5528,6 +5514,20 @@
     "share": 1.0,
     "target": "Ἐπειδήπερ",
     "tokens": 19
+   },
+   {
+    "accent_only": false,
+    "clean_class": 321,
+    "clean_hits": 315,
+    "form": "τὰνδρὸς",
+    "ocr_tokens": 18,
+    "runner_up": {
+     "clean_tokens": 6,
+     "form": "τάνδρός"
+    },
+    "share": 0.9813,
+    "target": "τἀνδρός",
+    "tokens": 18
    },
    {
     "accent_only": true,
@@ -6442,20 +6442,6 @@
     "tokens": 10
    },
    {
-    "accent_only": false,
-    "clean_class": 7768,
-    "clean_hits": 7048,
-    "form": "ἢττον",
-    "ocr_tokens": 3,
-    "runner_up": {
-     "clean_tokens": 352,
-     "form": "ἧττόν"
-    },
-    "share": 0.9073,
-    "target": "ἧττον",
-    "tokens": 10
-   },
-   {
     "accent_only": true,
     "clean_class": 75,
     "clean_hits": 75,
@@ -6685,6 +6671,20 @@
     },
     "share": 0.9464,
     "target": "αὐτόν",
+    "tokens": 9
+   },
+   {
+    "accent_only": false,
+    "clean_class": 7768,
+    "clean_hits": 7048,
+    "form": "ἢττον",
+    "ocr_tokens": 2,
+    "runner_up": {
+     "clean_tokens": 352,
+     "form": "ἧττόν"
+    },
+    "share": 0.9073,
+    "target": "ἧττον",
     "tokens": 9
    },
    {
@@ -7103,20 +7103,6 @@
     },
     "share": 0.973,
     "target": "ἐπείτοι",
-    "tokens": 8
-   },
-   {
-    "accent_only": false,
-    "clean_class": 321,
-    "clean_hits": 315,
-    "form": "τὰνδρός",
-    "ocr_tokens": 8,
-    "runner_up": {
-     "clean_tokens": 6,
-     "form": "τάνδρός"
-    },
-    "share": 0.9813,
-    "target": "τἀνδρός",
     "tokens": 8
    },
    {
@@ -7959,6 +7945,20 @@
     },
     "share": 0.9878,
     "target": "ἄνπερ",
+    "tokens": 6
+   },
+   {
+    "accent_only": false,
+    "clean_class": 321,
+    "clean_hits": 315,
+    "form": "τὰνδρός",
+    "ocr_tokens": 6,
+    "runner_up": {
+     "clean_tokens": 6,
+     "form": "τάνδρός"
+    },
+    "share": 0.9813,
+    "target": "τἀνδρός",
     "tokens": 6
    },
    {
@@ -8994,20 +8994,6 @@
     "tokens": 5
    },
    {
-    "accent_only": true,
-    "clean_class": 171,
-    "clean_hits": 162,
-    "form": "ἀπὸντων",
-    "ocr_tokens": 5,
-    "runner_up": {
-     "clean_tokens": 8,
-     "form": "ἁπόντων"
-    },
-    "share": 0.9474,
-    "target": "ἀπόντων",
-    "tokens": 5
-   },
-   {
     "accent_only": false,
     "clean_class": 44177,
     "clean_hits": 42778,
@@ -9896,6 +9882,20 @@
     "tokens": 4
    },
    {
+    "accent_only": true,
+    "clean_class": 171,
+    "clean_hits": 162,
+    "form": "ἀπὸντων",
+    "ocr_tokens": 4,
+    "runner_up": {
+     "clean_tokens": 8,
+     "form": "ἁπόντων"
+    },
+    "share": 0.9474,
+    "target": "ἀπόντων",
+    "tokens": 4
+   },
+   {
     "accent_only": false,
     "clean_class": 57,
     "clean_hits": 57,
@@ -9958,13 +9958,13 @@
     "tokens": 4
    }
   ],
-  "decided_forms_total": 3560,
+  "decided_forms_total": 3546,
   "decided_is_a_sample": "the 400 largest by flagged tokens, of decided_forms_total. The tranche sheets are emitted from the full list; a sheet built from this sample truncates the pass, which is how the 2026-08-10 third-party apply missed 418 eligible forms.",
-  "marks_moved_tokens": 1897,
+  "marks_moved_tokens": 1884,
   "page_diffusion": {
-   "distinct_scan_pages": 15215,
+   "distinct_scan_pages": 15030,
    "reading": "a re-OCR reaches a few percent of this class; it is spread thin, not concentrated on bad pages",
-   "tokens_on_the_densest_500_pages": 3468
+   "tokens_on_the_densest_500_pages": 3457
   },
   "params": {
    "dominant_share": 0.9,
@@ -9973,35 +9973,35 @@
   "partition": [
    {
     "bucket": "0.70-0.90",
-    "forms": 794,
-    "tokens": 2725
+    "forms": 792,
+    "tokens": 2717
    },
    {
     "bucket": "below 0.70",
-    "forms": 687,
-    "tokens": 3132
+    "forms": 683,
+    "tokens": 3121
    },
    {
     "bucket": "class thinner than 20",
-    "forms": 3952,
-    "tokens": 6238
+    "forms": 3923,
+    "tokens": 6183
    },
    {
     "bucket": "dominant >= 0.9",
-    "forms": 3560,
-    "tokens": 9887
+    "forms": 3546,
+    "tokens": 9850
    },
    {
     "bucket": "no clean sibling",
-    "forms": 16619,
-    "tokens": 19372
+    "forms": 16487,
+    "tokens": 19210
    }
   ],
   "what": "for each flagged form, which clean Greek word has its letters. Grouped on the letter skeleton with every combining mark stripped, counted over the non-OCR corpus only, with a grave on the last nucleus read as an acute because that alternation is positional.",
   "why_this_and_not_the_four_shapes": "the block above is still true: no mechanical reshaping of the accent is right for a majority. That is a fact about those four shapes, not about the class. Asking which word it is decides half the mass and gets every counterexample above right, including that ἐπεὶδὴ is ἐπειδή, where the grave is dropped rather than moved."
  },
- "surface_served_tokens": 65554188,
- "tokens": 41354,
+ "surface_served_tokens": 65375223,
+ "tokens": 41081,
  "what": "served tokens carrying a grave on a syllable that is not the ultima, partitioned by source, edition and by what a repair could be pointed at",
- "works_touched": 1647
+ "works_touched": 1648
 }

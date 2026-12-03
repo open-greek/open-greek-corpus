@@ -12818,24 +12818,24 @@
   "ingested_partial_works": 116,
   "ingested_via_cgpg_volume": 0,
   "ingested_via_served_parts": 2,
-  "ingested_words_actual": 50598476,
+  "ingested_words_actual": 50592591,
   "partial_missing_words": {
    "actionable": 605746,
    "structural": 569495
   },
   "pct_duplicate": 1.55,
   "pct_ingested": 72.89,
-  "pct_ingested_actual": 67.49,
+  "pct_ingested_actual": 67.48,
   "pct_locked": 11.68,
   "pct_reachable_not_ingested": 13.88,
   "source_overrides_applied": 108,
   "total_words": 74975998,
   "total_works": 7209,
   "underfilled_50_90_missing_words": {
-   "actionable": 1518282,
+   "actionable": 1524167,
    "structural": 179834
   },
-  "underfilled_50_90_works": 450
+  "underfilled_50_90_works": 451
  },
  "ingested_not_in_sourcing_map": {
   "items": [
@@ -13798,6 +13798,14 @@
     "n_passages": 20,
     "n_tokens": 16590,
     "source": "cgpg"
+   },
+   {
+    "edition": "qwen36-himerius_dubner_didot",
+    "key": "eunapius.vitae-sophistarum-didot-1849",
+    "license": "PD",
+    "n_passages": 551,
+    "n_tokens": 16097,
+    "source": "ocr"
    },
    {
     "edition": "cgpg",
@@ -19240,8 +19248,8 @@
     "source": "ocr"
    }
   ],
-  "n_tokens": 8296015,
-  "works": 800
+  "n_tokens": 8312112,
+  "works": 801
  },
  "partial_ingestions": [
   {
@@ -21105,6 +21113,17 @@
    "tlg_id": "tlg4089",
    "word_count": 50561,
    "work_id": "004"
+  },
+  {
+   "author": "Himerius",
+   "coverage_ratio": 0.863,
+   "ingested_tokens": 36995,
+   "missing_words": 5885,
+   "source": "ocr",
+   "title": "Declamationes Et Orationes",
+   "tlg_id": "tlg2051",
+   "word_count": 42880,
+   "work_id": "001"
   },
   {
    "author": "Democritus",

@@ -31,7 +31,7 @@
    "works": 528
   },
   "first1k": {
-   "analysis_tokens": 21865694,
+   "analysis_tokens": 21865691,
    "passages": 269504,
    "works": 1041
   },
@@ -56,9 +56,9 @@
    "works": 3
   },
   "ocr": {
-   "analysis_tokens": 24789993,
-   "passages": 1284483,
-   "works": 1246
+   "analysis_tokens": 24611031,
+   "passages": 1281023,
+   "works": 1247
   },
   "perseus": {
    "analysis_tokens": 9695795,
@@ -86,7 +86,7 @@
    "works": 3
   }
  },
- "corpus_sha256": "198896e776965c8c81c86dd0a9ff24cfff4f50881339ef1f4822f71f448d7be3",
+ "corpus_sha256": "3dff4dbc1a4ab37c4a3ff94fb529bfc33959ea5d5e4ef3bf2194084ed1eda550",
  "counting_basis": "Greek regex runs in the checked frequency projection: shared collated attestations count once; unresolved, damaged, restored, and incomplete readings are excluded where explicit lexical eligibility is supplied",
  "frequency_projection_sha256": "d4fc93c201c33195f135d8760cc3b8eddae0946c69bab803a62435387438a391",
  "generated_by": "scripts/build_source_components.py",
@@ -375,7 +375,7 @@
   "anonymi-in-hermogenis-de-statibus.peri-ton-staseon-walz-v-591.jsonl": "e3bc3b21f87d819dc42f0d0f9da73ccf6bfb908acd850b86ce51c647078b7405",
   "anonymi-in-hermogenis-de-statibus.prolegomena-ton-staseon-walz-i.jsonl": "e6ef450ebccb7b2a6be78b2f74dcbf9533b71d5a0faf1790fdd5c27e38657791",
   "anonymi-in-hermogenis-de-statibus.prolegomena-ton-staseon-walz-ii.jsonl": "7bd1ffb00efee4951e3cb53cfb1e5b5903e211c052d6acf9f22b7794c0574492",
-  "anonymi-in-hermogenis-de-statibus.scholia-eis-tas-hermogenous-staseis.jsonl": "c6443c3c758b5e3d9ff01cac78e102ba084e5125acd6b15e07ba384bfbbdea8b",
+  "anonymi-in-hermogenis-de-statibus.scholia-eis-tas-hermogenous-staseis.jsonl": "0412bc310c6c90f2df8fe06b98a84db52948ea0b9adac46f8683d3fc17f79f2d",
   "anonymi-in-oppiani-opera.in-oppiani-halieutica-exegesis-e-cod-paris-gr-2735.jsonl": "943b2e1577e1b10749f812c75950a2d0baef1e44ff9b86a48b489a58645d2c44",
   "anonymi-logoi-duo.logoi-duo.jsonl": "992b100ce65b22f15f55d8c6b233f4aa8c1e2df12e246265283ab0a737419631",
   "anonymi-paradoxographi.de-incredibilibus-excerpta-vaticana.jsonl": "1b41215bac83da77a2dd82cf2d1261bf58f05621bae4a8576665ff101aed1425",
@@ -424,7 +424,7 @@
   "antiphon-tragedy.fragmenta.jsonl": "20163b663a7c5e6c7cd05940be00ac202aec10fa5615460f5ba18a7100bc74f8",
   "antisthenes-atheniensis.testimonia.jsonl": "c8e753bf09c154d47ebbdb87dd2a7c579eed4cd98df316d16e2a59e05401b7d1",
   "antisthenes.declamationes-fragmenta.jsonl": "7c27c96b89f30f140364db4bf4ce8ed5d09bf7c8aca3f2cb3f640c78711dec2b",
-  "antonius-diogenes.hercher.jsonl": "2d519312ebecc5dc87d242c42a0eb67d0a8d3abea8b3f376993f6d04333efbe7",
+  "antonius-diogenes.hercher.jsonl": "297542c547961b39f7f7fd382e544ccc507efe4fb9e4c59e9c1e4672915a80f9",
   "anubion.fragmenta.jsonl": "eb52d89b16896336023411cf15161199ca4cc8e3ef7ac8692e46a74a8ff77804",
   "apellas-sive-apollas-ponticus.fragmenta.jsonl": "1252168e1c0927ebb7bb4032a20c7c05f896b07c849b4e07cb6376f8014f42a6",
   "aphrodisius-vel-euphemius.fragmenta.jsonl": "05a44ca0212026052d0094df2d2432aeeb12d219e60c7e68ff89dfcc07c6bcfe",
@@ -509,7 +509,7 @@
   "aretaeus.de-curatione-acutorum-morborum-libri-duo.jsonl": "efaca7c1295dedb222da43907d229d9957885d259eb5a06fc403d21da01bf6c1",
   "aretaeus.de-curatione-diuturnorum-morborum-libri-duo.jsonl": "b537c76cd404dee65bac4222efe0b70fe1a1a18063ec180612aca5c0b45ee6b5",
   "ariaethus-tegeata.fragmenta.jsonl": "55a751bb3941482b4390f1a1b167a926a6d50c772bd18aaee0b833b60c308b27",
-  "aristaenetus.epistulae.jsonl": "3befc6017e361926766bf0791e8a974f6b62baf8b80a2424082e58e192c9543c",
+  "aristaenetus.epistulae.jsonl": "27739350c34cf1a1d02dcaee72e9ba54dfc9bce018663682509d93fe13f1406d",
   "aristaenetus.fragmenta.jsonl": "5ac590295f34480069543084a285d7e8154c93238d2b9447a5222674a4fe8418",
   "aristaeus.fragmenta.jsonl": "73e7ac41ab2282445802dda6f861bc1b2d5e564242b3e2692fb9b2845b6b657f",
   "aristagoras-comedy.fragmenta.jsonl": "47303b8bbab685c120afa226b1670e94932999abb9d6ab1f1b3d84f63cd63ddd",
@@ -666,7 +666,7 @@
   "athanasius-theology.epistula-ad-afros-episcopos.jsonl": "a186edfd15e0e43eefa1375d74d39d3e800f4d0f733e18cdbf1eff73774d6665",
   "athanasius-theology.epistula-ad-epictetum.jsonl": "044f1a8ea07a5c8f9ba1eb2d3053f471fa132379ee0a9ae7701100ae069f95f3",
   "athanasius-theology.epistula-ad-jovianum.jsonl": "f61f47c415ba90b34299e51a5265497ce6cfd6596a9f1f85490c54361b05a267",
-  "athanasius-theology.epistula-ad-marcellinum-de-interpretatione-psalmorum.jsonl": "ccbaf31f48a3a3dbb4d0e80ae8a8c7972784f506d370905a0a33a450c8600d08",
+  "athanasius-theology.epistula-ad-marcellinum-de-interpretatione-psalmorum.jsonl": "278731049305f5a82e3fc06766bde37a549d1baf8f73dc71b55a557750f479c6",
   "athanasius-theology.epistula-ad-maximum.jsonl": "48bd772383ff5eaa46ed5e0cdca59fa37a75d9ac55bf8855f86b64b5e06fbbb3",
   "athanasius-theology.epistula-ad-monachos-2.jsonl": "3732aa04c9810b45a6ca11135eb6de2c398a607d1c14aef49a9bd0b863f20fdf",
   "athanasius-theology.epistula-ad-rufinianum.jsonl": "fde2b1b548064c9f03a2c149c32111291053706c76537b29c65e320c0f313059",
@@ -930,7 +930,7 @@
   "chionis-epistulae.epistulae.jsonl": "97d9c1bc001ed8f1196114bf508599dc89878cc2569c73bffd57381bdde5185c",
   "choerilus-tragedy.fragmenta.jsonl": "0b5bece9290555e547fb47d059c2a2b98a7e31af72dc0a5d8b2920a3271e3887",
   "choerilus.fragmenta-epica.jsonl": "9b87ce40f319b685a5e52e78c167035763c9ae9e5f5033a41b00ae4c9189faf7",
-  "choricius.opera.jsonl": "52decdabce29ef1a50c6e77c5d0c9a69d55e3372ecabcc63916035f69458af87",
+  "choricius.opera.jsonl": "2278a13ff6e742775f4eaac4495aaf8903721f60236fc42365f166c0ec6048df",
   "chronicon-paschale.chronicon-paschale.jsonl": "3807fbdd015013370d96a4e215ec886d20604cf167f98e0d30301e1fa0942a42",
   "chrysermus.fragmenta.jsonl": "ce42513dea9102421762abf6f11fbf5085b202c53ecbdac04516fbcbe7ca2d3c",
   "chryseros-nomenclator.fragmenta.jsonl": "e833fb7285763d68317b8a23dd14e701a339e630c6333b2e13ace599f6561d57",
@@ -1001,7 +1001,7 @@
   "colluthus.raptio-helenae.jsonl": "0a73003740d73c0d71b93d26c3a0e505a8b3ac29f79f84a70493d07488be19a2",
   "comarius.de-lapide-philosophorum-e-cod-paris-b-n-gr-2327-fol-74r.jsonl": "3d6b34cf137ddc64f783427bb512bf8f1ec0514e7d918104d633ed6615f82cf6",
   "comarius.peri-th-s-qei-as-kai-i-era-s-te-xnhs-tw-n-filoso-fwn-e.jsonl": "2211002baf4b44fbad7dac654cd39c3c3887362bf03f98155a17edd6c73dcc63",
-  "comica-adespota-caf.fragmenta-incertorum-poetarum.jsonl": "fb89680b8fae4141ab9f7d03f7cac20dce6fc1530d28c3aaaa40458f2aaaf56c",
+  "comica-adespota-caf.fragmenta-incertorum-poetarum.jsonl": "3828e585f24ca0b71dda52f5d090e8f25eb40b9cdf885ad051b42303617e5c4e",
   "commentaria-in-dionysii-thracis-artem-grammaticam.prolegomena-vossiana.jsonl": "40bcb844520fa0ce9be06ccb3b12fb14a7c10a30f82a8baa3c4b1cb5a2fb24dc",
   "conon.fragmenta.jsonl": "60dec4856ca53ebe5aec11df3e3e111e12e3ee6836bbd0a8b411b88a9dec0c2f",
   "constantinus-manasses.oppian-manasses-westermann.jsonl": "cb2113e1a79074f5da3334bed285eb68726d7004c5d108313007d722d915b756",
@@ -1111,12 +1111,12 @@
   "cyrillus-theology.responsiones-ad-tiberium-diaconum-sociosque-suos.jsonl": "cf9714699892253fa5a2163c3e953ebeebfce181ffcda345ab6a38db87b4ee6e",
   "cyrillus-theology.scholia-de-incarnatione-unigeniti-fragmenta.jsonl": "7534bf665b7e6c627d76924f29dbf4d4f9495066cdaa22790a8af79b240a59b3",
   "cyrillus-theology.sermo-de-obitu-sanctorum-trium-puerorum-fragmenta-sp.jsonl": "aa7c3016c32a59171d33cd48de5f276b72f4ede29e405c0f7fc10e0f89e9dc90",
-  "cyrillus-theology.thesaurus-de-sancta-consubstantiali-trinitate.jsonl": "3e3c8c6dd346cae6307e798c8434523183b893929d7840740bf1f5e54cda88e8",
+  "cyrillus-theology.thesaurus-de-sancta-consubstantiali-trinitate.jsonl": "62e74495df63b6a05e2cba5b5b0fae4631ce9f3c5f3dd4cf8b96624a678e2353",
   "cyrus-rhetor.peri-diaphoras-staseos.jsonl": "2b78065e77c970dea2ba2a38b06f315ac8b8ab1cfded7d82162184c1a51eecfd",
   "daes-colonensis.fragmenta.jsonl": "f8e35c895e43483b8b699412ead6c7fa1590985b12a728a6f62afe60dd3b6f4c",
   "daimachus-history.fragmenta.jsonl": "5850acd334ba07fa8049252c7724b3137365b8129799bcede9e5d8cdff550eaa",
-  "damascius.de-principiis.jsonl": "f47c5cdfe306e213994def8c7bbb18fde39a6a2e074c5898f7f1bb0d7376e6c1",
-  "damascius.in-parmenidem.jsonl": "b2def35e8701fda8fffda99b57ea6bf74e2452a90a53b0659d32225a666a5122",
+  "damascius.de-principiis.jsonl": "1ad20bb2061b10741198c6a9a568c9d7718aea44abbe3e13a1ad36915b83ee47",
+  "damascius.in-parmenidem.jsonl": "9f27c6e35446070cb5dcf58fa3e9c1715327ad520a0b9675ea915c692971760f",
   "damascius.vita-isidori-ap-sudam-hesychium-photium-et-e-cod-vat.jsonl": "2c8d43695cb1bf3e5a80d6c5c6dc4e2d9e97caa2b66b6959c3d75d15266ee1f8",
   "damastes-sigeensis.fragmenta.jsonl": "2ed199808c2d05333de657261b0d417b2ec3870235db6acb7eff4cfac4f37ae7",
   "damianus-scriptor-de-opticis.optica.jsonl": "992ad824fff40af2321c6f1096353e81ac34d4253e05bf00f64c373a6694bd19",
@@ -1306,10 +1306,10 @@
   "diophantus-lacedaemonius.fragmenta.jsonl": "48507eba2dcda660e2a9396c1703c1bab1515cdc5fe7305cdbbde6116226f5f5",
   "diophantus-mathematics.arithmeticorum-libri-sex.jsonl": "d640f0e51ec1c43c2fc70d2cd51a377847b9b979ae24cc6a01bfb5e435a63741",
   "diophantus-mathematics.fragmentum-sp-e-cod-paris-453.jsonl": "d74c06beabf16919914b1b96f87237e96a101f4e425de267d5c8f496bcdf992f",
-  "diophantus-mathematics.fragmentum-sp-e-cod-paris-gr-2448.jsonl": "b0db9c9b48ea05f9c485dda15b6af54aae97d17ce1085cae6b1d2a91ba834338",
+  "diophantus-mathematics.fragmentum-sp-e-cod-paris-gr-2448.jsonl": "002b6223979ddd7532577c1db5e0cd9d204ae65d69af08567e6a6eb8d2942939",
   "diophantus-mathematics.fragmentum-sp-e-cod-paris-suppl-gr-387-fol-181r.jsonl": "3040c4a6098ab241bcc3bcc03602a8a60849fb57d2a94509f418f2ed20ce7ac3",
   "diophantus.fragmenta.jsonl": "6608bfbaf46164041508c0cd9a67536dd3df344006badcd76a7e8040bc1a951b",
-  "dioscorides-pedanius.de-materia-medica.jsonl": "12e46b77270b874e1e9963184692cfa4e5575d3f75f662c5086fae99fca707c5",
+  "dioscorides-pedanius.de-materia-medica.jsonl": "56c1882880f08d938c39bd366febbea5e248a4db75a32f3c0b195011f7736f5e",
   "dioscorides-pedanius.euporista-vel-de-simplicibus-medicinis.jsonl": "3573de26e8c55fa1ab9e25c73966ec4f0592392c0a1e9230357f028863d4868d",
   "dioscorides.fragmenta.jsonl": "4faa0a1915625550725a63f7344168dacb88ae24b2bf700eea6afa2a852bd2e0",
   "dioscurides.fragmenta.jsonl": "2d4804ec49db2ea77866307fbf47b5e100dce7b28c977c16516c57fc93ffdbf0",
@@ -1363,14 +1363,14 @@
   "epictetus.enchiridion.jsonl": "d5cad698ca0d0db34bc5222ac2e392f22214902063938addab55543c0a05a8d9",
   "epictetus.gnomologium-epicteteum-e-stobaei-libris-1-2.jsonl": "938bb838a1ad6dd67de2527683236a0e3776d7d0fd55ac40c725c42106a743fe",
   "epictetus.gnomologium-epicteteum-e-stobaei-libris-3-4.jsonl": "fea1a9a6c4c8d0415df32d3d529562802b79753e617b45b0daaff2da7e2b17df",
-  "epicurus.deperditorum-librorum-reliquiae.jsonl": "299f0c7d59fb9aa973f4a49d1c5417ab44081c2a7a623de42ffbc8ef4f368ff0",
+  "epicurus.deperditorum-librorum-reliquiae.jsonl": "ab7dfa659dfed6f155c9cb79a4d18fb273d58b0373d4b6cec42b0ecb5344449f",
   "epicurus.epistula-ad-herodotum.jsonl": "649519df425effb8bd12ea7a2bea079b3c3b1198a491c08aa1607858415f8b31",
   "epicurus.epistula-ad-menoeceum.jsonl": "219445b74e06899c047b2249093c9c353fad7ef628094f594df3914bc68b2aaa",
   "epicurus.epistula-ad-pythoclem.jsonl": "96615365375da2a077f45197232bd103cd2504e095c647127509f4f25a475969",
   "epicurus.gnomologium-vaticanum-epicureum.jsonl": "2dc7ed9c39c199a8d6df4b416ba212dcd792ff03ebb9ad1abb5563755d408e13",
   "epicurus.ratae-sententiae.jsonl": "be5ec1675571ca82d6c2577156ac1396817e66cf1f9e34bc746bda450f012b2a",
   "epigenes.fragmenta.jsonl": "abab209b284e67b327602439e0c4e116fd334fe408ff1d2f4918cf3282516a5d",
-  "epigonus-ap-cougny-v1.jsonl": "9e9989e3320f97ea19471589293226e20844e2519a7b2d15499ecad9e67dd926",
+  "epigonus-ap-cougny-v1.jsonl": "fb0241bed9670fe546e92295a0321c32fa9d40262b12280f6ea9fd12fa7f9dbc",
   "epilycus.fragmenta.jsonl": "870ba48ad7b6d0898bbb6941daebbc74de9b21b3d5d9dc747c6ed6ea26d4ccd3",
   "epimenides.fragmenta-2.jsonl": "1d8a643abf3fb7696d672fb9ddc9ff4ec6675cfdb417a3ddc6875a5c0176a699",
   "epimenides.testimonia-2.jsonl": "92c37b133087e2176a5878df0ce172d3278ddf628192c5508293209a6d7e9494",
@@ -1388,7 +1388,7 @@
   "erxias.fragmenta.jsonl": "e8435eb1322e33bfc78192f394b9023a4717473d8b7127fb16d9c51aaad1e449",
   "esaias-cyprius.epistola-de-processione-spiritus-sancti.jsonl": "c01e637de1a2863ad375aa70d32e7058da4e9be38f6b5e61ad24369ec27f976a",
   "etymologicum-genuinum.etymologicum-genuinum-mwsge-pws.jsonl": "7dbaa6bdc785b30c4780470dc49ad0efeee1c344739ffb16c4e4803b91be033a",
-  "etymologicum-gudianum.etymologicum-gudianum-lion-zeiai.jsonl": "f02b252d15e794d383f84c7dc04ef67f0184e06d2cd9c286cd68239662312224",
+  "etymologicum-gudianum.etymologicum-gudianum-lion-zeiai.jsonl": "09d458ec3696cac68765b6afed102974f27f60e9b69c9622fdb24aab32013726",
   "euagon.fragmenta.jsonl": "84fabd6a5d20ccee49c18ba19091942253c75d849ec51cc0f3c6327bed37c5b2",
   "eualces.fragmenta.jsonl": "1ed7df9abe41f34b14e6622865c953fa81c4f50f1bdcb4dd8fe6666c574ada35",
   "euangelus.fragmentum.jsonl": "58dda4498764d309c6963cc5c961181b7f3ca74305e3b6731ca48b837cec22b2",
@@ -1422,6 +1422,7 @@
   "eumachus-neapolitanus.fragmenta.jsonl": "f0b12f649771a3e342c746df1fc733cda7b93f704bfead2452187baa7c6e2637",
   "eumelus.fragmentum.jsonl": "2d9dfc8fb1457107d87192efa2553a5704be8ada52dd0f498d8a08eb88b5df3d",
   "eunapius.fragmenta-historica.jsonl": "31155d61844a630ea05bb7452f05b8974e246551ba56f7cb1681b4e0f6852a78",
+  "eunapius.vitae-sophistarum-didot-1849.jsonl": "e476331240ca43cadb91d01c4e5f7dad8899a496f9f400740b4d99f9bc8a9e3b",
   "eunapius.vitae-sophistarum.jsonl": "6b9f30f4be7edf065e9baa00e5bbe9cd56832f7584453533f2fc36c50615c107",
   "eunicus.fragmentum.jsonl": "b82863af072079d6c9f55dfea5779729009c20ebeebb385a32b895d5a6d946e3",
   "euphantus-olynthius.fragmenta.jsonl": "aa391471e1e1291f15444d0476ab69c630ae6643a87f608fb3ecb00117d4b1f7",
@@ -1483,7 +1484,7 @@
   "eusebius.fragmenta.jsonl": "62f1248d13ec0f3a93ffadd21eb90a6bd8522078818969060da7cd7db7bbf607",
   "eustathius-epiphaniensis.fragmenta.jsonl": "0d2313c7f947b25e5e8d9207a35801c7b5cbd9b32f12796877ee262125ea7c53",
   "eustathius-philol.commentarii-ad-homeri-iliadem.jsonl": "9986a0df4e29c2544a01b82ebeedecce5a60ebad4984f81b850ace0a7cce920b",
-  "eustathius-philol.commentarii-ad-homeri-odysseam.jsonl": "cb9f0510b2a850dd834131ad4679658a768bf31c53cd81dd4f8dcab2b07c0afc",
+  "eustathius-philol.commentarii-ad-homeri-odysseam.jsonl": "f2613af3a17facc84a722c4faaebc1480db76d8965cf4bbc3d0000740535f4b9",
   "eustathius-thessalonicensis.pindar-eustathius-westermann.jsonl": "d5467c4606986b3dfda68414a40d5a04492b0811213ebb839e78e0fb3772303d",
   "eustochius-cappadox.fragmenta.jsonl": "615f70f1e33cd3bd3f3e8f96809ac239386ca74894b94b32d2c81efa939b7b16",
   "eustratius.in-aristotelis-analyticorum-posteriorum-librum-secundum-commentarium.jsonl": "ad9b9c3752c7681e41e493d3b277cb663b6471124f3483f5e1b30d4f1927868e",
@@ -1697,7 +1698,7 @@
   "gaudentius.harmonica-introductio.jsonl": "bea086ad306036674361148333e6200c683ac3ed2b517090231dc4542efaa8d9",
   "gelasius.historia-ecclesiastica.jsonl": "20e487e9cdd648ee4f0a714826c193f8277bc51c40fc07a9d591e143ca749a08",
   "geminus.elementa-astronomiae.jsonl": "d1ebf5dd778e984fdb47f4e0a8870d6b4b5e1de5d23c4b90813e5b8f7df4b811",
-  "geoponica.geoponica.jsonl": "0634e715745fdd7bf06a756c743a5f1848dc9110bbf9eb2f010c3b2c7139bb3a",
+  "geoponica.geoponica.jsonl": "22b5c8ab731a0bc31704c733f75fc046cad5f933bd39be4afc2dce3a91c764be",
   "georgius-acropolites.annales.jsonl": "a49680e7a63b211f856d1cdc3bfe296c964b163998d377b43363021936202a11",
   "georgius-acropolites.contra-latinos.jsonl": "3a26cc9bb2fd649368436abc6431752b5b052b922dc733efb927cb9a5bfb1060",
   "georgius-cedrenus.compendium-historiarum.jsonl": "c63109eea51e8ddc05efe963016135cd796e0021c7fe014910129522a309acea",
@@ -1724,7 +1725,7 @@
   "gregorius-nazianzenus.ad-julianum-tributorum-exaequatorem-orat-19.jsonl": "b7a24fa8f8cf0ad940826dd90cac39fedc71e3fc1fb705da2820876f4d0c58a8",
   "gregorius-nazianzenus.ad-patrem-orat-12.jsonl": "dadc80d937f089eba6088f5cfff8270e3569a2d0955814341e0d30a95e003964",
   "gregorius-nazianzenus.adversus-eunomianos-orat-27.jsonl": "73c38a6ab48519b89ef55cbdc30d3155d8e64fec428d0eb2c56e8934689e8c7c",
-  "gregorius-nazianzenus.apologetica-orat-2.jsonl": "b2b427ac223cdfd478b5105d674a244063409f27cbb2a54a0471aa4e53446ed0",
+  "gregorius-nazianzenus.apologetica-orat-2.jsonl": "cfe56357f1c206917a858651bafe55c4f0dad97a70a80de0c37fd7757716a9e0",
   "gregorius-nazianzenus.apologeticus-ad-patrem-orat-9.jsonl": "c831381e2fffe9a360d0dad5882a918a7e8475f1940ad7fa5f2f2a99fc9eb615",
   "gregorius-nazianzenus.carmina-de-se-ipso.jsonl": "59825e3c6b3e5a55031e7a00dbf44ca3dfb02e2717a085b20988af44451e4045",
   "gregorius-nazianzenus.carmina-dogmatica.jsonl": "e2935d7cd417c11b6a083632858306e3d1ad71172e493a2199716eaedb4c1e0f",
@@ -1747,14 +1748,14 @@
   "gregorius-nazianzenus.epistulae.jsonl": "b953daa4050aed31d441dd39928911d64bc6e53951c18f8a256a2f24b2a55615",
   "gregorius-nazianzenus.fragmentum-ex-oratione-contra-astronomos-sp.jsonl": "fdd2a75ad7a7ea763f6357f82049a9609e8992e0405c9bcef110414b37c95efd",
   "gregorius-nazianzenus.funebris-in-laudem-caesarii-fratris-oratio-orat-7.jsonl": "aac45da41bc93f74fd77843acb1e30cb44b4e00bca7ca86a56b5dc225660bc56",
-  "gregorius-nazianzenus.funebris-oratio-in-laudem-basilii-magni-caesareae-in-cappadocia.jsonl": "eac3bf92deee44a57b3f4e52daa073059e3822d8d90bba4d1237a22176836f84",
+  "gregorius-nazianzenus.funebris-oratio-in-laudem-basilii-magni-caesareae-in-cappadocia.jsonl": "29d8650f70ede6989f30f2d49b419b4950a2cce22b4e287ae27a89ce6fa6d04b",
   "gregorius-nazianzenus.funebris-oratio-in-patrem-orat-18.jsonl": "8320b25f705e388d3f775399375c2d413cb870a8542f0c14d6c043f6cbee7320",
   "gregorius-nazianzenus.in-aegyptiorum-adventum-orat-34.jsonl": "709a0a76064e339cdc20276d742fbfe6f64efb3070fb2af8e428fe323c60efa6",
   "gregorius-nazianzenus.in-consecratione-eulalii-doarensium-episcopi-orat-13.jsonl": "2f97424bcb423aa91ec4d09fcf4c3bd34260cf217de41d93bbc99dd23cdbe43b",
   "gregorius-nazianzenus.in-dictum-evangelii-cum-consummasset-jesus-hos-sermones-orat-37.jsonl": "f5e4b8efefa00cb6b84a6ac392f890f0efc4b9baff8c190a99480ed57e8dffb0",
-  "gregorius-nazianzenus.in-laudem-athanasii-orat-21.jsonl": "13d6715a4aa3c24037581e616d4af60b72e4b9cb78336bc5f0a2de4480f4e5d6",
+  "gregorius-nazianzenus.in-laudem-athanasii-orat-21.jsonl": "5c907b5071f408969c6cee2d49c5b67da4fc301ba9917aaedc17670249511328",
   "gregorius-nazianzenus.in-laudem-heronis-philosophi-orat-25.jsonl": "c352de2fed5107d74cd65e9ea14cd56c32f1f0b54bb19ebd44629686b9edcaad",
-  "gregorius-nazianzenus.in-laudem-sororis-gorgoniae-orat-8.jsonl": "227c1b3cda97922b421507ec9ea31478dcd93a4e5a70b888c11bf0f933421975",
+  "gregorius-nazianzenus.in-laudem-sororis-gorgoniae-orat-8.jsonl": "b4c6367f665c9ae6574f742a72ea0d8cac594ac53ce2e8affa287076b3bd6336",
   "gregorius-nazianzenus.in-machabaeorum-laudem-orat-15.jsonl": "792acce18fa3d77c8b47a71ac340cabc4879289f1247bd1b23c12c552fb1fe48",
   "gregorius-nazianzenus.in-novam-dominicam-orat-44.jsonl": "d619bbc331295a25934979ae1c811b4a9e7926b438f2833e87a0a69394530b63",
   "gregorius-nazianzenus.in-patrem-tacentem-orat-16.jsonl": "757230811186a043d1d5f6057beadc0a5ea8b9af6214ffe1a13aad63c07a54ef",
@@ -1819,7 +1820,7 @@
   "gregorius-nyssenus.in-luciferam-sanctam-domini-resurrectionem-vulgo-in.jsonl": "cab4a29779a5dbf6763d6cb3a106c4a3e999a20273a5c8b2ee9e0df50d3469cf",
   "gregorius-nyssenus.in-sanctum-ephraim.jsonl": "5a58d85c0e0e5b83d9a943171b98f6add2111f895d71b193e6b8e481155833a0",
   "gregorius-nyssenus.in-sanctum-et-salutare-pascha-vulgo-in-christi.jsonl": "319d9942abd22d761f4d184f51e4ca15465fa7f3c4205da75a2289b56aa20467",
-  "gregorius-nyssenus.in-sanctum-pascha-vulgo-in-christi-resurrectionem-oratio.jsonl": "66addf5a1257c72d059720a4dd12cdfa98aa4a9541c903fdc2ce04709cf4c013",
+  "gregorius-nyssenus.in-sanctum-pascha-vulgo-in-christi-resurrectionem-oratio.jsonl": "c8130a742b4998b645336df1dbf3cd04af6aaa695835ee826452b9da0dc55a87",
   "gregorius-nyssenus.oratio-catechetica-magna.jsonl": "fa6871a2abeded7bdf3ea1899b771fc5fb711e51abbdff1498613f7b487f7708",
   "gregorius-nyssenus.oratio-consolatoria-in-pulcheriam.jsonl": "362ff307ad016922c81b1755074717c0e9b4b2eef6c328eb20ce509877bcda0d",
   "gregorius-nyssenus.oratio-funebris-in-flacillam-imperatricem.jsonl": "69d250ccf7c5f461d28df36fac47501ac3daaad0b3cc774675facd3387b943bf",
@@ -1903,9 +1904,9 @@
   "heron.geometrica.jsonl": "f10a7201ec838ac1db70f6f4ba358ca21efb82c36e98f0c8b4cf818c6b8754b1",
   "heron.liber-geeponicus-sp.jsonl": "015a8646932dc70a6921f2c4fdbe01dd837816a6b222cd8c510f361d97184ab7",
   "heron.mechanicorum-fragmenta.jsonl": "b55374915abe967c509db53cceaee0fcec161e44ce9b8e754c8d15c5221efe00",
-  "heron.metrica.jsonl": "1e787ac4738a7221cd276086a90728583d8c3fbd670f9439cb5a5c01920cd01d",
+  "heron.metrica.jsonl": "2a7c665240a64210092598a3ec2dcbf0dbb823c1d80be23253add80d741eb9b3",
   "heron.pneumatica.jsonl": "b3a42b269f7ffd2a785ca0b4ef96694fc8c8e34fb5c688c4f0bf4af1bd96edf1",
-  "heron.stereometrica.jsonl": "81308a4e075f90ce38d74c62134708b11a6f507a9352e7d93fc91befbad2f4ab",
+  "heron.stereometrica.jsonl": "4e184ab498d24f26babba27bd89b350974afdfa78fadbdf17ecaee13e8036e7d",
   "heropythus.fragmenta.jsonl": "07b120ba0f04a3ba0139e6d7e409d47192db89a3004f3647418309bc202e535f",
   "hesiodus.fragmenta.jsonl": "ccb2135fb791163ee90b80f13978a2b6c0c26c76926bc06e55ddd3d44a305500",
   "hesiodus.opera-et-dies.jsonl": "f3a5563e2f7140ea20df9b7982b7bb6793cf1945276b01fc5ee830f2e1b60498",
@@ -1926,7 +1927,7 @@
   "hieronymus.fragmenta.jsonl": "3440f92d6cce054cdc0ede63b37504844a3ccc3c92d0539e34819a396461186a",
   "hierotheus-alchemy.ieroqe-ou-peri-th-s-i-era-s-te-xnhs-e-cod-paris-b-n-gr.jsonl": "be83edb09912034f29618207e8ededcf4a10320e80cb6ea679f8a97c1f49e732",
   "hilarion-monachus.oratio-dialectica-de-pane-mystico.jsonl": "7ae2e21cf8913d32e86449e8b0e5c401407d75a4d741cdd3622cf793e0611ca4",
-  "himerius.declamationes-et-orationes.jsonl": "56a5edb5f3aa40fa228b36ff6c7393c5a7592a76fac66b5af12cbcad288c5d08",
+  "himerius.declamationes-et-orationes.jsonl": "cd5928668714bbb59ff2959fffb17bbf14d73299b548b66e835364b8fca9ed62",
   "hippagoras.fragmenta.jsonl": "fcacbe2eb0011b134b55dc6b43466dc747f11d2f529c8a607b500c5200b59a9a",
   "hipparchus-astronomy.in-arati-et-eudoxi-phaenomena-commentariorum-libri-iii.jsonl": "24bb2c8a44f5ce8e8182a590c700893a1572e2708014154d55b50045ae994c2d",
   "hipparchus-comedy.fragmenta.jsonl": "63fd401a5be53c948c83dcedbd29083c24a010e56cbe7f3a3aa9662bfaa810de",
@@ -2084,7 +2085,7 @@
   "isaeus.de-pyrrho.jsonl": "7704203e9b61e712f81a3634b74d9d6e6b722f61200c462198bae7209ec8e1b7",
   "isaeus.pro-euphileto.jsonl": "e5fbcc2ecdbec6cb0b366cf5720fc42dc709d15552e06c428e98437a8a626b1c",
   "isidore-charax.mansiones-parthicae.jsonl": "674f754e8c3cda457d8292bccbebb836256f5c5dc3e97be2e078d0e7e7dfef15",
-  "isidorus-scholasticus-anthol-didot.jsonl": "0bd9b61079bee8fbe3568da71e78db178b01a037035358bf19646e2f9597eb3c",
+  "isidorus-scholasticus-anthol-didot.jsonl": "5e0906e75035c25c8fd36fc9d736e98ce5d3fc314cdda9297b94d11fac04b6e9",
   "isidorus-thessalonicensis.sermones-in-deiparam.jsonl": "4c17b668c3b54938b753750358aec3d661a22d2958c971678fff2cabea488a86",
   "isigonus-nicaeensis.fragmenta.jsonl": "c44cee11592fd3c072e37974f9a68062836528f43f30d008f8feb0ec30737fa6",
   "isocrates.ad-alexandrum-epist-5.jsonl": "4eb717cd9bc08bd2bfb5aab35935f0df68e78fdd149715a05ff469b1997b145b",
@@ -2127,9 +2128,9 @@
   "joannes-argyropulus.de-processione-spiritus-sancti-ad-magnum-ducem.jsonl": "ba3a50a80566c084af8e0a776cb09cf8f5fb3c638093d8e8e64f36a05e1d7d3b",
   "joannes-cameniates.de-expugnatione-thessalonicae.jsonl": "397bb7cfc6bc19ec8fdb9f1262f66ab37ae0b9b4d99539447480169159fb618f",
   "joannes-chrysostomus.ad-demetrium-de-compunctione-lib-1.jsonl": "839bad355b1e07919ac691740735a7c85f5b687babcf5c0a0c028b49cf9314b8",
-  "joannes-chrysostomus.ad-eos-qui-scandalizati-sunt.jsonl": "73eb3f19a33e6f7743fb26cc0b8091195b7a61f90e36b33ac70303e612d4d965",
+  "joannes-chrysostomus.ad-eos-qui-scandalizati-sunt.jsonl": "e5841018480a6e9d5b974d12e7359bdf8daee5c8955342c42a5093a1837ad1fe",
   "joannes-chrysostomus.ad-illuminandos-catecheses-1-2-series-prima-et-secunda.jsonl": "6e4632335fb0935636e4d105500576a287cbedf6756ed500453fe8b103104c2f",
-  "joannes-chrysostomus.ad-populum-antiochenum-homiliae-1-21.jsonl": "951bae7cebf98e54afa34e4f9ab4702661425f4cae3d53ea6488fc097b409e62",
+  "joannes-chrysostomus.ad-populum-antiochenum-homiliae-1-21.jsonl": "a6e3ea5db74d4e178ab5a31a4a26e0037a64762c159df6551ef134f111538a47",
   "joannes-chrysostomus.ad-stagirium-daemone-vexatum-lib-1-3.jsonl": "bbfd7b52cbcc6b3507026daf402995bcd3ff7a9b7e0b24110b503aee337921a5",
   "joannes-chrysostomus.ad-stelechium-de-compunctione-lib-2.jsonl": "821df337222e75addcecfa38fde34f49dcd9ebd1f6145bf2938a4c5db8acc6a9",
   "joannes-chrysostomus.ad-theodorum-lapsum-lib-1.jsonl": "72265d23e08610aa4858459bcc5959160bd4eb289a7d0cb4968adb3327f49857",
@@ -2146,7 +2147,7 @@
   "joannes-chrysostomus.contra-judaeos-gentiles-et-haereticos-et-in-illud-vocatus-est-jesus.jsonl": "e53ded9d6ef4b674da63557ae29f8552c7eaade4d37f22d8f4bb707d42389d6f",
   "joannes-chrysostomus.contra-ludos-et-theatra.jsonl": "007092765e2092c620ba2b17827118f07fce86271d9c43941d2127d06376618c",
   "joannes-chrysostomus.de-anna-sermones-1-5.jsonl": "3c9eb65471c2ad867bad57c83b94b6e97dc865b3fe20becb328bbe13d62f828c",
-  "joannes-chrysostomus.de-babyla-contra-julianum-et-gentiles.jsonl": "4f25ab02279e39b4d1416b55c687f16eb0ceba3a1fa0b977214c9a7f4e0e322a",
+  "joannes-chrysostomus.de-babyla-contra-julianum-et-gentiles.jsonl": "d688da5b05b4b05d432a9b8e0c21a87382524b7b2a2ce52a674ddb9921061125",
   "joannes-chrysostomus.de-beato-abraham-sp.jsonl": "496de2e15e55d86c9104ce86fd65b893b5cc7c916fa995d83b2d010eb8199427",
   "joannes-chrysostomus.de-chananaea-dub.jsonl": "d8bb254c2666bc3c2fcc435a86e832029b0b9070e5c55283d7c2ca8f3bc31d18",
   "joannes-chrysostomus.de-christi-divinitate-contra-anomoeos-homilia-12.jsonl": "205df4ffc7161c707d44b757fc8a294d15e7bbc1cbc64cd218e5e19f36e0590f",
@@ -2207,21 +2208,21 @@
   "joannes-chrysostomus.in-dictum-pauli-nolo-vos-ignorare.jsonl": "219d077325c962fa01621173b7e8da422f218b573cac9b96a72955f9010897e0",
   "joannes-chrysostomus.in-dictum-pauli-oportet-haereses-esse.jsonl": "a397466ee49e304608ac0fa47d33169bd72327a119c6470834ac160b067dbcc8",
   "joannes-chrysostomus.in-epistulam-ad-colossenses-homiliae-1-12.jsonl": "f8502444d2097d88c1e0387118cec89fc4925c68d09bae0ebb62ef42aa8b8ffd",
-  "joannes-chrysostomus.in-epistulam-ad-ephesios-homiliae-1-24.jsonl": "dc86ba51314cdc56596517484bfd8703bbb42d03297e67185938ff277071c4d7",
+  "joannes-chrysostomus.in-epistulam-ad-ephesios-homiliae-1-24.jsonl": "cd440c86fe8b1e7913865aaa9885de048f8f1c0fb0d5f632ac3c8fe57a992399",
   "joannes-chrysostomus.in-epistulam-ad-galatas-commentarius.jsonl": "7d565723e2808d8e0a9e09a7f09979ea57a0f7d479cf0a1ce54f9bff2c9da652",
   "joannes-chrysostomus.in-epistulam-ad-hebraeos-homiliae-1-34.jsonl": "13e041ce44524fa3da9da48f65b05ae2c1d13f505306d1e0df4bd41af59148a6",
-  "joannes-chrysostomus.in-epistulam-ad-philemonem-homiliae-1-3.jsonl": "d3e9047b9f90850c4a88427719282273a293e5da7b296cd91a047f17de70b0a2",
+  "joannes-chrysostomus.in-epistulam-ad-philemonem-homiliae-1-3.jsonl": "5fd6444057a9a9e877f170793ae2d57c37ec2f326ef7cb4dcc0b7870efa32d83",
   "joannes-chrysostomus.in-epistulam-ad-philippenses-homiliae-1-15.jsonl": "b26838d672d62786bde8fb36a302d82c60e5e6815656de87e84167c79d420d89",
   "joannes-chrysostomus.in-epistulam-ad-romanos-homiliae-1-32.jsonl": "4d60afc52bdf3c4d2e0f350769411e46a389833b26f8763eeb01680717b93be0",
   "joannes-chrysostomus.in-epistulam-ad-titum-homiliae-1-6.jsonl": "524d185a00eeee4f13f39e72ebcff85daaa609114a7753ec357801d1972e7461",
-  "joannes-chrysostomus.in-epistulam-i-ad-corinthios-homiliae-1-44.jsonl": "e7e1c655c67c2a6ae2410175c0a063f81951d223cb0a972a2ef9e2e4f6c8819d",
+  "joannes-chrysostomus.in-epistulam-i-ad-corinthios-homiliae-1-44.jsonl": "ace4e5de605f42039f2d08fe6f0c51044803cd550342d712fdea99ba42aaec28",
   "joannes-chrysostomus.in-epistulam-i-ad-thessalonicenses-homiliae-1-11.jsonl": "a87984d32f09ec08842114ca14db5bccf77efd21b90ec9043bd511700801846a",
   "joannes-chrysostomus.in-epistulam-i-ad-timotheum-homiliae-1-18.jsonl": "2547315d1eb2361c49930e42b7eacc8b96a29076e8f377a0a31350c0fb03ce57",
   "joannes-chrysostomus.in-epistulam-ii-ad-corinthios-homiliae-1-30.jsonl": "235c0c05d2cfb9a28b14c41a6b7cb1490b80bf75e16e93dafc29c0f3373ff910",
   "joannes-chrysostomus.in-epistulam-ii-ad-thessalonicenses-homiliae-1-5.jsonl": "7d72786d801f289b24c4271579e75a9e7bf27bfacd3d7a367aa4228f194b5a19",
   "joannes-chrysostomus.in-epistulam-ii-ad-timotheum-homiliae-1-10.jsonl": "2c39340bfb42acd0ab845c9c97f643076d2551ed862d48f9814aef0e506aebe5",
   "joannes-chrysostomus.in-eutropium.jsonl": "4b5a3aee7c75aa438441d84982189a4de5b41f108e5c4a46c223addb7d7b4786",
-  "joannes-chrysostomus.in-genesim-homiliae-1-67.jsonl": "c18066fafd844228e4cad59dfdae3de9a2725dc7bd17af98dd4eae70cfe96af6",
+  "joannes-chrysostomus.in-genesim-homiliae-1-67.jsonl": "6e444d5dc0dcc706589f54239beaac8e6c27c8b9c6f7ee82dced782eeb694e26",
   "joannes-chrysostomus.in-genesim-sermones-1-9.jsonl": "69e0619cab56505127c12b244980ca1c8263ec2876609a4a0d6a8d7ec40f4cd2",
   "joannes-chrysostomus.in-heliam-et-viduam.jsonl": "5d9b92491e37511a08ab8d3fa08864cc08e0dafec65d46e93b8c90331e8a26a0",
   "joannes-chrysostomus.in-illud-filius-ex-se-nihil-facit.jsonl": "b0d251343e362ed30e491afcb6cd6aacf3e727ed46e9e7cef2e7b7a52d003149",
@@ -2241,7 +2242,7 @@
   "joannes-chrysostomus.in-isaiam.jsonl": "34bc3e984fd0dd8ff5dd3730f84b225b7b13007ce16562148687a38ead37325f",
   "joannes-chrysostomus.in-joannem-homiliae-1-88.jsonl": "80daec76be1b8d506a1358e226c4f888f6daf0f2526f9ad846e6fa4134eacdab",
   "joannes-chrysostomus.in-martyres-aegyptios.jsonl": "b339fb66431bcae7ad43ef520c2e80be92b216513b005560847abf3015d79584",
-  "joannes-chrysostomus.in-matthaeum-homiliae-1-90.jsonl": "da46d3878994146618b263aee0ea18d1eaf68918a3e7670a482be56bd648e1d6",
+  "joannes-chrysostomus.in-matthaeum-homiliae-1-90.jsonl": "1d8c7dc688879eb318cd1015249cb211ec0e0fb8032b32fa8d1eeb1acc0b82ad",
   "joannes-chrysostomus.in-novam-dominicam-et-in-apostolum-thomam-sp.jsonl": "eb85a9f52cfd40c67f042bb4df6f4c7716ae7068f0512287bb714dc7e128fce4",
   "joannes-chrysostomus.in-pentecosten-sermo-1-sp.jsonl": "ad50bc3246e9950d7591cb04e7675ff1be90c0ddf6aff086c6762952311a6b58",
   "joannes-chrysostomus.in-pentecosten-sermo-2-sp.jsonl": "d0f199fa5166fea92171e8dc4608890fc257e4b94b8f055cd599d60511ad74ef",
@@ -2300,7 +2301,7 @@
   "joannes-doxopatres.rhetorikai-homiliai-eis-ta-progymnasmata.jsonl": "f1777739a36104c4f2ec878a6e21253f397cf1c961dc9ef53016511a81a5558a",
   "joannes-epiphaniensis.fragmenta.jsonl": "fa567cc3a9524de55f880b4cb58a65a1343e09e96318b1728a7e6fbe75bd189f",
   "joannes-epiphaniensis.fragmentum.jsonl": "ea27668e70522f3cb04600fcba574b2f2bc8b2354355ad269ff7b08a6025887b",
-  "joannes-grammar.ekfrasis-tou-kosmikou-pi-nakos.jsonl": "7d9a414bedab02a6a035f58f68597c23b549d220bcbfe3358b1008ff19a30388",
+  "joannes-grammar.ekfrasis-tou-kosmikou-pi-nakos.jsonl": "71a6ac7189a97e4e9a736f921ce03dcf3ba36818a21e6ef4da4b8bf2987dba0a",
   "joannes-hierosolymitanus.adversus-iconoclastas-olim-sub-auctore-joanne-damasceno.jsonl": "1e121673df8f12f171093c9c89968d3c81788936bd1664d72f6da9212f822005",
   "joannes-hierosolymitanus.narratio.jsonl": "48b76f6511aa21679e59008e5a7476ee60d10083b6039edfd618cf5e56cb9391",
   "joannes-laurentius-lydus.de-mensibus.jsonl": "6fd4b3a0dd63de281efed47c1b3c9d59c197964e02ce0ce5632fabf5aa695671",
@@ -2829,7 +2830,7 @@
   "nymphis.fragmenta.jsonl": "39ff9b3ad7a3e09f48e9a48268a908e2586c1d12228d43299d1d9dc42fc146d8",
   "nymphodorus.fragmenta.jsonl": "e0d21c526867494c4e61456c1d49dd16971308f134d09554384295aa7ba59b72",
   "ocellus.de-universi-natura-sp.jsonl": "953ea9e66ad3561101a4d43cb8a726092bc97781bdf7e8cf15a1b0709fd880c1",
-  "ocr.mansi_ephesus_t4.jsonl": "7466da6e9a7cd14adf9d1d390985c804894502a7da069e21a6e9de3270fb8fa3",
+  "ocr.mansi_ephesus_t4.jsonl": "f18161d0baaaf16664b123fe7ad7664c4e75810cefe9827fcbc9cfce3eb804a6",
   "ocr.mansi_ephesus_t5.jsonl": "6593b8147b33cc59696681e62cc0dcabcede17cabbf54b43445ec9510a534d76",
   "ocr.oribasius_v3.jsonl": "f8c96b4fc3d1d3870df2c464ed177758574c4c1613c9a9284b9876284f12ecce",
   "ocr.oribasius_v4.jsonl": "062f0d27bec3806f2ec684af04f81e2de67d529f57d2a1f0fe000d591e6e4dae",
@@ -2912,7 +2913,7 @@
   "origenes.homiliae-in-lucam.jsonl": "13c24ee7d77dfa932d48b3c03e3b49c815920a71fd919ef7a2ee033d2919c578",
   "origenes.in-jeremiam-homiliae-1-11.jsonl": "39b61eb071879e29f4b4997bb90e1af1e96fd2b9aacb1593fb3fc419103cbc0c",
   "origenes.in-jeremiam-homiliae-12-20.jsonl": "3091f0359067a6328c90b49b949c18c899a27fdbf923d5506b072e867363c5c5",
-  "origenes.philocalia-sive-ecloga-de-operibus-origenis-basilio-et.jsonl": "68e255c97a0f6fa057d97f1f5af1c9f57e7ed7a346c3c842afb79c6d25cc0272",
+  "origenes.philocalia-sive-ecloga-de-operibus-origenis-basilio-et.jsonl": "17fe628ae0c27afc008bf6dc44dba331f9bf17b0eb514d22b176890c29662828",
   "origenes.scholia-in-canticum-canticorum.jsonl": "396156413c51d7ea73e276d8ce8c26d9969900d5664d57aa1c551563fb7ceb5a",
   "origenes.scholia-in-lucam-fragmenta-e-cod-venet-28.jsonl": "425bf80f4bc3d99f1d6e89c9196ee4e4b1c133ce386263dc5b8a456352477ab3",
   "origenes.scholia-in-matthaeum.jsonl": "adac7397380367af4642e15301e4e00c18c96d30c57631d4cb9578c6af6cdcab",
@@ -3335,7 +3336,7 @@
   "praxagoras.fragmentum.jsonl": "9085b67454afa4fe9f12679f779d5c19b4cf5b911e5a367a373b4be28fc5bc76",
   "praxilla.fragmenta.jsonl": "897a53167763543e277bcae9f1def06cac629489224b28a3a76c0b131d616a55",
   "praxion.fragmenta.jsonl": "c831d850658b811deb367ac510dab8b776cc51b0ac99b2c28f8e2df0a9936ffa",
-  "priscianus.metaphrasis-in-theophrastum.jsonl": "87c9776b4d3c680c398018afd8d8e32d61dc718d3dd47854808a1e907c4d568f",
+  "priscianus.metaphrasis-in-theophrastum.jsonl": "8cbd18973d64a1e66d7b740d32d8abb524114f627e5e21ae41a0ae498a220587",
   "priscus-history.fragmenta.jsonl": "4a85045269e6dbdd1484dfb54f21bb9d7d96f92dc6e82d8b71f29363a0e6643f",
   "priscus-history.testimonia.jsonl": "6e815837aebdda8610486f4d97f9243980573e6cf7abafdf8e5c41751dd52fa5",
   "priscus.fragmenta.jsonl": "748f68f4f71bb12e194234e187acec0fb93b93204d24f70174e72ef3cd31fb50",
@@ -3349,7 +3350,7 @@
   "procopius-history.de-bellis.jsonl": "45940b6fff886f5eadc265eb8e50e2a7a4fc4490a59d23aaade0310749cc4bc2",
   "procopius-history.historia-arcana-anecdota.jsonl": "bffc6ab1aa232f9f70b734b3744146c2967664b715bec916f7d40e508c321bca",
   "procopius-rhetoric.commentarii-in-octateuchum.jsonl": "1fbd7e61d06c57885c21544a985012833bd3bde457d2afad4bdaa6894abc3fc8",
-  "procopius-rhetoric.epistulae-1-166.jsonl": "502e8ed98f61dc6fc58b7b344d01db99d46f67e929fcfa9a6d8a2398a63f7ec3",
+  "procopius-rhetoric.epistulae-1-166.jsonl": "9a2c137e7390a62c468c031d1b4254e24911adbb6366f19e4ad413ed82741f1b",
   "procopius-rhetoric.in-libros-regum-et-paralipomenon-scholia.jsonl": "79812ecf7a8b73663290f98b917c5510f764fff5dc4dfbf7b31b79731774db46",
   "procopius-rhetoric.in-proverbia.jsonl": "96861f65da12f3b3d2806b92b5d03e476a33526958dadc034d9eff35a4d75c8c",
   "prodicus.fragmenta.jsonl": "107352f5d8bf3de885cf412b7f5d36052687603264e81017e44cafeafcb6879e",
@@ -3457,7 +3458,7 @@
   "satyrus-biography.fragmenta.jsonl": "e9c8795b84e141437394d69948146e6961d16be28b66582d90bd68bfb23b10c1",
   "satyrus.vita-euripidis-p-oxy-9-1176.jsonl": "24129534bbfcb94f7aecc7e9b8fbe009cf1603f97c7e688b72fedff8a4190936",
   "scamon-mytilenaeus.fragmenta.jsonl": "d211f899771a9b5f116dd0f4a1fac06a63ffaa08080b4f52bf90b88606a5bad0",
-  "scholia-in-aelium-aristidem.scholia-in-aelium-aristidem-scholia-vetera.jsonl": "1f3285db8cd1fc29aa975a5ed9ed17177ad566944e9e08320b4c48e4aed3c8f5",
+  "scholia-in-aelium-aristidem.scholia-in-aelium-aristidem-scholia-vetera.jsonl": "0255c6d17e9f64833f9b612608df82ba4bf137a257df3149ee48ec7c95d719bd",
   "scholia-in-aeschinem.scholia-in-aeschinem-scholia-vetera.jsonl": "65e6ae98bb94513a839ab1edb3a9dd8e3af4a4034cb6904ff6310c74b6219106",
   "scholia-in-aeschylum.scholia-in-aeschylum-scholia-vetera.jsonl": "05f8ad22b251a0270dd33d94c8a61f5256e81cdf27ef2f52e2f9b16a00179b19",
   "scholia-in-apollonium-rhodium.scholia-in-apollonii-rhodii-argonautica-scholia-vetera.jsonl": "8caf0f23f4fddef0b4a384ec801e521cecf9295266544f4ea5503330a0caa480",
@@ -3503,14 +3504,14 @@
   "scholia-in-nicandrum.scholia-et-glossae-in-nicandri-alexipharmaca-scholia-vetera-et.jsonl": "13d581dec5a817c9bda35cc9201d879db24957967fbf93707dafb86894eb0ad6",
   "scholia-in-nicandrum.scholia-et-glossae-in-nicandri-theriaca-scholia-vetera-et.jsonl": "72faae84b41f913b518b73eec8a250bea44db56b3260e5812ec142a40c01587a",
   "scholia-in-oppianum.scholia-et-glossae-in-cynegetica-scholia-vetera-et-recentiora.jsonl": "56099a19bed1f7994454f8f392e1598bb2e8929db886d107ebd4aba92e3fa88f",
-  "scholia-in-oppianum.scholia-et-glossae-in-halieutica-scholia-vetera-et-recentiora.jsonl": "9c35f7edcdf4668c035577e937297cb368a8ddff447b6b3efe7e3dae3f187a20",
+  "scholia-in-oppianum.scholia-et-glossae-in-halieutica-scholia-vetera-et-recentiora.jsonl": "41bc92bc1873b6d8c017d5ed53964313669772b042247cd11318872d5a4cc191",
   "scholia-in-pindarum.scholia-in-pindarum-scholia-vetera.jsonl": "40b9e13373adcbdd91cd81fc2324d3296bc04367676cd0d95cd03f215c987a6b",
   "scholia-in-platonem.scholia-in-platonem-scholia-vetera.jsonl": "db5dede5e1970b1b9bbfcee7b030871d94c500fb6bf9a90c009cdcd5097a70db",
   "scholia-in-sophoclem.scholia-in-sophoclem-scholia-vetera.jsonl": "4b3f44f19b87269b366f65465d6e7d5c645dbda03173ee0e9371041e54e28255",
   "scholia-in-theocritum.scholia-vetera-et-recentiora.jsonl": "ec17f53309aac1128f29940d1bfad3b7ccd45d5c0a177cd1beca64c3c970533e",
   "scholia-in-theonem.scholia-in-progymnasmata.jsonl": "90b3500cdf5340818d512c30202c037dfd4ab4e4c216c9bf0a6005576ccbda6e",
   "scholia-in-xenophontem.scholia-in-anabasin-cyri-scholia-vetera.jsonl": "eeb4e4f17cb74d6386342011473e888bdb3a30aeb853f0d6d89dec29fc56a3dd",
-  "scylax.periplus-scylacis.jsonl": "ae8500c8e1e5363fb0c0a7effa6c01bc4c173d3b539de89bd1ce9f2ed3f44674",
+  "scylax.periplus-scylacis.jsonl": "c8fed83d7371095f0a299fd06d84c86792eb3b063e13cf2dd0a1be13bb8e5d47",
   "scylitzes-continuatus.continuatio-scylitzae.jsonl": "7f8100acc8aaa69a0089f99bb9198388cf2f2ad3644fb5ea7a9eb96a62d0470d",
   "scythinus-poet-phil.fragmenta.jsonl": "083a3f2d34e29fa35fb90bc945ba2a4b31edbab7fdd84bf6046c76c7e3a88ad4",
   "scythinus-poet-phil.testimonia.jsonl": "65820490ed1d98da9ccbe2548ad7b6424c043c4d011fd538417cfb2c13b96bf8",
@@ -3796,7 +3797,7 @@
   "theodoretus.epistulae-collectio-sirmondiana-epistulae-1-95.jsonl": "0294f3a24f962cc5518474cdd3a2afe7423fbfbc64144fbb7ab4699bcd476819",
   "theodoretus.eranistes.jsonl": "e58ead9ab89507d21bc23dd82b8f9d3a8dfc9148062d72668a875ae8199b9866",
   "theodoretus.explanatio-in-canticum-canticorum.jsonl": "56698cb99783e6241938373a99f8ae8b8bd7d7bf10afeff6cd7eb23f2787212f",
-  "theodoretus.graecarum-affectionum-curatio.jsonl": "70a9367c6835b0ef5f38bed14fa06cb1979d095ee17d39573e0240efc891b2e3",
+  "theodoretus.graecarum-affectionum-curatio.jsonl": "bbca1321bf0701e2e1e11f15f123064e2997a44b8068b79544d213a6f0550cec",
   "theodoretus.haereticarum-fabularum-compendium.jsonl": "aa1f002d7f314c3ef2e7f426fdc7729b633fca496b3decb21ee2aa3ff647ea7b",
   "theodoretus.historia-ecclesiastica.jsonl": "14f534f5865db6ee56fdf77e4b9338e437b248f7dc6be2e3927c39972263211f",
   "theodoretus.historia-religiosa-philotheus.jsonl": "d7bbc31e153858d6bc8e9d71528cd51f2a2a602d2b67faaa07d879b2a01d2464",
@@ -3805,10 +3806,10 @@
   "theodoretus.interpretatio-in-jeremiam.jsonl": "6ed8e7ba9aae154f7bdc3ddf9c2322b66b8273b8b378e88d265b8d2c50775330",
   "theodoretus.interpretatio-in-psalmos.jsonl": "2b95b0ba850801d6c7941ccb498b448b0fd7691ded7a548dfd163ef324a83698",
   "theodoretus.interpretatio-in-xii-prophetas-minores.jsonl": "a380fb91fd3d2fe9b7fafc92399ac9d5c49fd03a30e30b4f7a0384913a171055",
-  "theodoretus.interpretatio-in-xiv-epistulas-sancti-pauli.jsonl": "251a9e5affe356006f69d333e6a6856e6a5b38c1c187b5c4327a6f0e432fd589",
+  "theodoretus.interpretatio-in-xiv-epistulas-sancti-pauli.jsonl": "fd4f6c265c0addbd68ea46e75b2bd9e3362b7e3d85e6bd471c0a5ab2aa417244",
   "theodoretus.libellus-contra-nestorium-ad-sporacium-sp.jsonl": "33da659db626b58380086a6e3be93877d98ffe405b56033f36f0d2320468afff",
-  "theodoretus.quaestiones-in-libros-regnorum-et-paralipomenon.jsonl": "4056cef2d35c3898a351c800e837981043c78eba8bcba3c38ad6645426a5844c",
-  "theodoretus.quaestiones-in-octateuchum.jsonl": "bb70c14225c82594ece618e14e3ba0930c5db76b4229f66995113a182ccd6663",
+  "theodoretus.quaestiones-in-libros-regnorum-et-paralipomenon.jsonl": "b6ad15caf32299a56715b2f42bdc0318a52308135248e0748b84741a8eb08551",
+  "theodoretus.quaestiones-in-octateuchum.jsonl": "2589c3cf03c07bd6d7a812f2b1e7b0754924aa37bdbe2f238bf7899ae6e1ec46",
   "theodorus-agallianus.refutatio-contra-joannem-argyropulum.jsonl": "70c364365b7bc980d25525c6a90b3e8e10859c21b229eb8e396a9c1707e432d8",
   "theodorus-hierapolita.fragmenta.jsonl": "d62f612d18f7fd8eb80a1af2fee1537ae0d5fd5aa69318ebed23efee00ad42a1",
   "theodorus-iliensis.fragmenta.jsonl": "8a6d1a867509b13186040a2749548f3bfeadfd458d9f9407d1e8d36493d4cbc0",
@@ -3918,7 +3919,7 @@
   "timon.fragmenta-et-tituli.jsonl": "b02fa4206177c239ab854bb1dcdabc1f9c91474ce90e2334e65bcb448cef0b19",
   "timonax.fragmenta.jsonl": "2fcfcbe77f68a1ed12ba0ce7f982bb250ae21dbfa0dbbf6eb157ff2d3f47f8b0",
   "timonides.fragmenta.jsonl": "f04e0f1166b44bc3059affa0419c84444c2dd081801a51deeaefd3f200bc1ac2",
-  "timosthenes-ggm1.jsonl": "c4e937f94356b7955354ab79c17aede459b42c542b9df4092fe0ccbb69751e27",
+  "timosthenes-ggm1.jsonl": "899c6a5b4c27f6d44d3236379f4d9c817925585c4eb30d36e5345ef830dca2fa",
   "timostratus.fragmenta.jsonl": "2d3d012b225259039fc927483e9f0b9d58b7e2ab119231df8c74ac501adc3ea6",
   "timotheus-comedy.fragmenta.jsonl": "460387329c4162da56ce71c26f08a1cb583913e32edf0bfea3210938eeab9d6b",
   "timotheus-grammar.timotheus-gaza-haupt-opuscula.jsonl": "927e6cf0d43ef8cd5029931a8d72407f6150cdf8f908be12a05aa9dc260f5788",
@@ -4039,14 +4040,14 @@
  "schema_version": 1,
  "scope": "Source, edition and license describe components. Correction stamps do not establish correction coverage of another component; mixed OCR/digital works have no assessed whole-work correction status.",
  "totals": {
-  "analysis_tokens": 65271513,
+  "analysis_tokens": 65092548,
   "mixed_ocr_analysis_tokens": 552999,
   "mixed_works": 4,
-  "ocr_analysis_tokens": 29141353,
-  "ocr_passages": 1295897,
-  "ocr_works": 1445,
-  "passages": 1913683,
-  "works": 3939
+  "ocr_analysis_tokens": 28962391,
+  "ocr_passages": 1292437,
+  "ocr_works": 1446,
+  "passages": 1910223,
+  "works": 3940
  },
  "works": {
   "abas.fragmenta": {
@@ -12466,10 +12467,10 @@
    }
   },
   "antonius-diogenes.hercher": {
-   "analysis_tokens": 100171,
+   "analysis_tokens": 100168,
    "components": [
     {
-     "analysis_tokens": 100171,
+     "analysis_tokens": 100168,
      "edition": "qwen36-antonius_diogenes_hercher",
      "license": "PD",
      "passages": 2841,
@@ -12480,12 +12481,12 @@
    "mixed_ocr_digital": false,
    "non_ocr_analysis_tokens": 0,
    "non_ocr_passages": 0,
-   "ocr_analysis_tokens": 100171,
+   "ocr_analysis_tokens": 100168,
    "ocr_passages": 2841,
    "passages": 2841,
    "sources": {
     "ocr": {
-     "analysis_tokens": 100171,
+     "analysis_tokens": 100168,
      "passages": 2841
     }
    }
@@ -29872,10 +29873,10 @@
    }
   },
   "damascius.de-principiis": {
-   "analysis_tokens": 118079,
+   "analysis_tokens": 118062,
    "components": [
     {
-     "analysis_tokens": 118079,
+     "analysis_tokens": 118062,
      "edition": "ruelle-qwen36-hathitrust-rover",
      "license": "PD",
      "passages": 1985,
@@ -29886,12 +29887,12 @@
    "mixed_ocr_digital": false,
    "non_ocr_analysis_tokens": 0,
    "non_ocr_passages": 0,
-   "ocr_analysis_tokens": 118079,
+   "ocr_analysis_tokens": 118062,
    "ocr_passages": 1985,
    "passages": 1985,
    "sources": {
     "ocr": {
-     "analysis_tokens": 118079,
+     "analysis_tokens": 118062,
      "passages": 1985
     }
    }
@@ -34703,10 +34704,10 @@
    }
   },
   "diophantus-mathematics.fragmentum-sp-e-cod-paris-gr-2448": {
-   "analysis_tokens": 3177,
+   "analysis_tokens": 3178,
    "components": [
     {
-     "analysis_tokens": 3177,
+     "analysis_tokens": 3178,
      "edition": "1st1K-grc1",
      "license": "CC-BY-SA-4.0",
      "passages": 92,
@@ -34715,14 +34716,14 @@
    ],
    "correction_scope": "Homogeneous OCR/digital source category; existing work-level correction classification applies.",
    "mixed_ocr_digital": false,
-   "non_ocr_analysis_tokens": 3177,
+   "non_ocr_analysis_tokens": 3178,
    "non_ocr_passages": 92,
    "ocr_analysis_tokens": 0,
    "ocr_passages": 0,
    "passages": 92,
    "sources": {
     "first1k": {
-     "analysis_tokens": 3177,
+     "analysis_tokens": 3178,
      "passages": 92
     }
    }
@@ -34778,10 +34779,10 @@
    }
   },
   "dioscorides-pedanius.de-materia-medica": {
-   "analysis_tokens": 93515,
+   "analysis_tokens": 93514,
    "components": [
     {
-     "analysis_tokens": 93515,
+     "analysis_tokens": 93514,
      "edition": "1st1K-grc1",
      "license": "CC-BY-SA-4.0",
      "passages": 1507,
@@ -34790,14 +34791,14 @@
    ],
    "correction_scope": "Homogeneous OCR/digital source category; existing work-level correction classification applies.",
    "mixed_ocr_digital": false,
-   "non_ocr_analysis_tokens": 93515,
+   "non_ocr_analysis_tokens": 93514,
    "non_ocr_passages": 1507,
    "ocr_analysis_tokens": 0,
    "ocr_passages": 0,
    "passages": 1507,
    "sources": {
     "first1k": {
-     "analysis_tokens": 93515,
+     "analysis_tokens": 93514,
      "passages": 1507
     }
    }
@@ -36163,10 +36164,10 @@
    }
   },
   "epicurus.deperditorum-librorum-reliquiae": {
-   "analysis_tokens": 64435,
+   "analysis_tokens": 64434,
    "components": [
     {
-     "analysis_tokens": 64435,
+     "analysis_tokens": 64434,
      "edition": "qwen36-usener-epicurea-1887",
      "license": "PD",
      "passages": 4122,
@@ -36177,12 +36178,12 @@
    "mixed_ocr_digital": false,
    "non_ocr_analysis_tokens": 0,
    "non_ocr_passages": 0,
-   "ocr_analysis_tokens": 64435,
+   "ocr_analysis_tokens": 64434,
    "ocr_passages": 4122,
    "passages": 4122,
    "sources": {
     "ocr": {
-     "analysis_tokens": 64435,
+     "analysis_tokens": 64434,
      "passages": 4122
     }
    }
@@ -36338,10 +36339,10 @@
    }
   },
   "epigonus-ap-cougny-v1": {
-   "analysis_tokens": 79318,
+   "analysis_tokens": 79317,
    "components": [
     {
-     "analysis_tokens": 79318,
+     "analysis_tokens": 79317,
      "edition": "qwen36-epigonus_ap_cougny_v1",
      "license": "PD",
      "passages": 12737,
@@ -36352,12 +36353,12 @@
    "mixed_ocr_digital": false,
    "non_ocr_analysis_tokens": 0,
    "non_ocr_passages": 0,
-   "ocr_analysis_tokens": 79318,
+   "ocr_analysis_tokens": 79317,
    "ocr_passages": 12737,
    "passages": 12737,
    "sources": {
     "ocr": {
-     "analysis_tokens": 79318,
+     "analysis_tokens": 79317,
      "passages": 12737
     }
    }
@@ -36788,10 +36789,10 @@
    }
   },
   "etymologicum-gudianum.etymologicum-gudianum-lion-zeiai": {
-   "analysis_tokens": 323263,
+   "analysis_tokens": 323264,
    "components": [
     {
-     "analysis_tokens": 323263,
+     "analysis_tokens": 323264,
      "edition": "qwen36-etym-gudianum-sturz-bsb",
      "license": "PD",
      "passages": 14167,
@@ -36802,12 +36803,12 @@
    "mixed_ocr_digital": false,
    "non_ocr_analysis_tokens": 0,
    "non_ocr_passages": 0,
-   "ocr_analysis_tokens": 323263,
+   "ocr_analysis_tokens": 323264,
    "ocr_passages": 14167,
    "passages": 14167,
    "sources": {
     "ocr": {
-     "analysis_tokens": 323263,
+     "analysis_tokens": 323264,
      "passages": 14167
     }
    }
@@ -37659,6 +37660,31 @@
     "first1k": {
      "analysis_tokens": 807,
      "passages": 13
+    }
+   }
+  },
+  "eunapius.vitae-sophistarum-didot-1849": {
+   "analysis_tokens": 16131,
+   "components": [
+    {
+     "analysis_tokens": 16131,
+     "edition": "qwen36-himerius_dubner_didot",
+     "license": "PD",
+     "passages": 551,
+     "source": "ocr"
+    }
+   ],
+   "correction_scope": "Homogeneous OCR/digital source category; existing work-level correction classification applies.",
+   "mixed_ocr_digital": false,
+   "non_ocr_analysis_tokens": 0,
+   "non_ocr_passages": 0,
+   "ocr_analysis_tokens": 16131,
+   "ocr_passages": 551,
+   "passages": 551,
+   "sources": {
+    "ocr": {
+     "analysis_tokens": 16131,
+     "passages": 551
     }
    }
   },
@@ -49762,10 +49788,10 @@
    }
   },
   "heron.stereometrica": {
-   "analysis_tokens": 17324,
+   "analysis_tokens": 17323,
    "components": [
     {
-     "analysis_tokens": 17324,
+     "analysis_tokens": 17323,
      "edition": "1st1K-grc1",
      "license": "CC-BY-SA-4.0",
      "passages": 269,
@@ -49774,14 +49800,14 @@
    ],
    "correction_scope": "Homogeneous OCR/digital source category; existing work-level correction classification applies.",
    "mixed_ocr_digital": false,
-   "non_ocr_analysis_tokens": 17324,
+   "non_ocr_analysis_tokens": 17323,
    "non_ocr_passages": 269,
    "ocr_analysis_tokens": 0,
    "ocr_passages": 0,
    "passages": 269,
    "sources": {
     "first1k": {
-     "analysis_tokens": 17324,
+     "analysis_tokens": 17323,
      "passages": 269
     }
    }
@@ -50308,13 +50334,13 @@
    }
   },
   "himerius.declamationes-et-orationes": {
-   "analysis_tokens": 232103,
+   "analysis_tokens": 37032,
    "components": [
     {
-     "analysis_tokens": 232103,
+     "analysis_tokens": 37032,
      "edition": "qwen36-himerius_dubner_didot",
      "license": "PD",
-     "passages": 5187,
+     "passages": 1176,
      "source": "ocr"
     }
    ],
@@ -50322,13 +50348,13 @@
    "mixed_ocr_digital": false,
    "non_ocr_analysis_tokens": 0,
    "non_ocr_passages": 0,
-   "ocr_analysis_tokens": 232103,
-   "ocr_passages": 5187,
-   "passages": 5187,
+   "ocr_analysis_tokens": 37032,
+   "ocr_passages": 1176,
+   "passages": 1176,
    "sources": {
     "ocr": {
-     "analysis_tokens": 232103,
-     "passages": 5187
+     "analysis_tokens": 37032,
+     "passages": 1176
     }
    }
   },
@@ -75133,10 +75159,10 @@
    }
   },
   "origenes.philocalia-sive-ecloga-de-operibus-origenis-basilio-et": {
-   "analysis_tokens": 63363,
+   "analysis_tokens": 63362,
    "components": [
     {
-     "analysis_tokens": 63363,
+     "analysis_tokens": 63362,
      "edition": "1st1K-grc1",
      "license": "CC-BY-SA-4.0",
      "passages": 247,
@@ -75145,14 +75171,14 @@
    ],
    "correction_scope": "Homogeneous OCR/digital source category; existing work-level correction classification applies.",
    "mixed_ocr_digital": false,
-   "non_ocr_analysis_tokens": 63363,
+   "non_ocr_analysis_tokens": 63362,
    "non_ocr_passages": 247,
    "ocr_analysis_tokens": 0,
    "ocr_passages": 0,
    "passages": 247,
    "sources": {
     "first1k": {
-     "analysis_tokens": 63363,
+     "analysis_tokens": 63362,
      "passages": 247
     }
    }
@@ -90238,10 +90264,10 @@
    }
   },
   "scylax.periplus-scylacis": {
-   "analysis_tokens": 8392,
+   "analysis_tokens": 8391,
    "components": [
     {
-     "analysis_tokens": 8392,
+     "analysis_tokens": 8391,
      "edition": "1st1K-grc1",
      "license": "CC-BY-SA-4.0",
      "passages": 114,
@@ -90250,14 +90276,14 @@
    ],
    "correction_scope": "Homogeneous OCR/digital source category; existing work-level correction classification applies.",
    "mixed_ocr_digital": false,
-   "non_ocr_analysis_tokens": 8392,
+   "non_ocr_analysis_tokens": 8391,
    "non_ocr_passages": 114,
    "ocr_analysis_tokens": 0,
    "ocr_passages": 0,
    "passages": 114,
    "sources": {
     "first1k": {
-     "analysis_tokens": 8392,
+     "analysis_tokens": 8391,
      "passages": 114
     }
    }
@@ -97677,10 +97703,10 @@
    }
   },
   "theodoretus.quaestiones-in-libros-regnorum-et-paralipomenon": {
-   "analysis_tokens": 58247,
+   "analysis_tokens": 58246,
    "components": [
     {
-     "analysis_tokens": 58247,
+     "analysis_tokens": 58246,
      "edition": "migne-ocr-qwen36",
      "license": "PD",
      "passages": 2049,
@@ -97691,12 +97717,12 @@
    "mixed_ocr_digital": false,
    "non_ocr_analysis_tokens": 0,
    "non_ocr_passages": 0,
-   "ocr_analysis_tokens": 58247,
+   "ocr_analysis_tokens": 58246,
    "ocr_passages": 2049,
    "passages": 2049,
    "sources": {
     "ocr": {
-     "analysis_tokens": 58247,
+     "analysis_tokens": 58246,
      "passages": 2049
     }
    }

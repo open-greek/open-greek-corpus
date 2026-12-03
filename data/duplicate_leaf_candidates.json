@@ -41,7 +41,7 @@
   "what": "consecutive pages repeating at a fixed offset inside one scan item: a leaf-run the OCR delivered twice",
   "why": "containment asks whether two pages say the same thing, and a second read garbled differently enough fails that test however safe the gate is. Position asks something the garbling cannot touch, so a run admits a pair the score alone would refuse. It admits it for CONSIDERATION only; every post-condition in collapse_duplicate_reads.py still has to pass before any page is displaced."
  },
- "files_scanned": 4500,
+ "files_scanned": 4502,
  "issue": "open-greek/open-greek-corpus#33",
  "method": "bigram containment over min(|a|,|b|), which ignores reading order; the shed in carve_cgpg_volume.py uses difflib similarity, which a column-reordered second read defeats (PG118 loci 22 and 24 scored 0.482 there and 0.841 here)",
  "overlapping_not_copies": 20,

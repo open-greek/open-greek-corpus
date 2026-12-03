@@ -4669,7 +4669,7 @@
   "source": "ocr",
   "license": "PD",
   "n_passages": 1985,
-  "n_tokens": 117992,
+  "n_tokens": 117991,
   "merge": "ROVER(Qwen3.6-27B,HathiTrust)",
   "date": "2026-07-08"
  },
@@ -4681,7 +4681,7 @@
   "source": "ocr",
   "license": "PD",
   "n_passages": 2206,
-  "n_tokens": 130960,
+  "n_tokens": 130962,
   "merge": "ROVER(Qwen3.6-27B,HathiTrust)",
   "date": "2026-07-08"
  },
@@ -6731,10 +6731,26 @@
   "edition": "qwen36-himerius_dubner_didot",
   "source": "ocr",
   "license": "PD",
-  "pages": 1,
+  "pages": 646,
   "pages_skipped_collapsed": 0,
-  "n_passages": 5187,
-  "n_tokens": 231564
+  "n_passages": 1176,
+  "n_tokens": 36995,
+  "source_url": "https://archive.org/details/philostratorume00dbgoog",
+  "scope_note": "Historical whole-volume OCR of the Didot volume (Philostratus, Callistratus, Eunapius, Himerius), not this many pages of Himerius. The division of the volume into its works and the preserved original rows are recorded in data/corpus_changes/didot-1849-philostratus-scope/changes.json."
+ },
+ {
+  "urn": "eunapius.vitae-sophistarum-didot-1849",
+  "author": "",
+  "title": "",
+  "edition": "qwen36-himerius_dubner_didot",
+  "source": "ocr",
+  "license": "PD",
+  "pages": 66,
+  "pages_skipped_collapsed": 0,
+  "n_passages": 551,
+  "n_tokens": 16097,
+  "source_url": "https://archive.org/details/philostratorume00dbgoog",
+  "scope_note": "Carved from the whole-volume OCR of the Didot volume formerly served as Himerius (scan pages 545-624); the division and the preserved original rows are recorded in data/corpus_changes/didot-1849-philostratus-scope/changes.json."
  },
  {
   "urn": "joannes-laurentius-lydus.de-mensibus",
@@ -11928,7 +11944,7 @@
   "pages": 376,
   "pages_skipped_collapsed": 0,
   "n_passages": 14167,
-  "n_tokens": 322529
+  "n_tokens": 322530
  },
  {
   "urn": "tlg1140.tlg001",

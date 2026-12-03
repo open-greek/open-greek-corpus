@@ -1,0 +1,878 @@
+{
+ "before_encoding": "base64",
+ "before_sha256": "2986e168026b8b99322a77f5f9e0a0bc4742bc49e913834897d0c7b118abc243",
+ "counts": {
+  "original_greek_tokens": 257215,
+  "original_rows": 5639,
+  "primary_comparative_greek_tokens": 174734,
+  "primary_comparative_rows": 3255,
+  "primary_editorial_greek_tokens": 3014,
+  "primary_editorial_rows": 143,
+  "primary_primary_greek_tokens": 17257,
+  "primary_primary_rows": 608,
+  "primary_retained_greek_tokens": 37098,
+  "primary_retained_rows": 1181,
+  "repeated_page_greek_tokens_to_secondary": 1192,
+  "repeated_page_rows_to_secondary": 62,
+  "secondary_comparative_greek_tokens": 14362,
+  "secondary_comparative_rows": 214,
+  "secondary_primary_greek_tokens": 5291,
+  "secondary_primary_rows": 71,
+  "secondary_retained_greek_tokens": 5459,
+  "secondary_retained_rows": 167
+ },
+ "evidence": {
+  "anchors": {
+   "callistratus": {
+    "all_rows_four_word_hits": [
+     1546,
+     3448
+    ],
+    "first": {
+     "four_word_hits": [
+      127,
+      303
+     ],
+     "locus": "himerius_dubner_didot_0496.4",
+     "unit": "callistratus"
+    },
+    "following_other_unit": {
+     "four_word_hits": [
+      0,
+      231
+     ],
+     "locus": "himerius_dubner_didot_0545.6",
+     "unit": "eunapius"
+    },
+    "last": {
+     "four_word_hits": [
+      135,
+      264
+     ],
+     "locus": "himerius_dubner_didot_0505.3",
+     "unit": "callistratus"
+    },
+    "preceding_other_unit": {
+     "four_word_hits": [
+      0,
+      172
+     ],
+     "locus": "himerius_dubner_didot_0494.3",
+     "unit": "imagines-junior"
+    },
+    "target": "callistratus-soph.statuarum-descriptiones"
+   },
+   "epistulae": {
+    "all_rows_four_word_hits": [
+     2548,
+     6704
+    ],
+    "first": {
+     "four_word_hits": [
+      33,
+      61
+     ],
+     "locus": "himerius_dubner_didot_0384.2",
+     "unit": "epistulae"
+    },
+    "following_other_unit": {
+     "four_word_hits": [
+      0,
+      5
+     ],
+     "locus": "himerius_dubner_didot_0404.4",
+     "unit": "imagines"
+    },
+    "last": {
+     "four_word_hits": [
+      194,
+      453
+     ],
+     "locus": "himerius_dubner_didot_0403.2",
+     "unit": "epistulae"
+    },
+    "preceding_other_unit": {
+     "four_word_hits": [
+      0,
+      15
+     ],
+     "locus": "himerius_dubner_didot_0383.4",
+     "unit": "heroicus"
+    },
+    "target": "flavius-philostratus.epistulae-et-dialexeis"
+   },
+   "eunapius-libanius": {
+    "all_rows_four_word_hits": [
+     983,
+     2544
+    ],
+    "first": {
+     "four_word_hits": [
+      176,
+      399
+     ],
+     "locus": "himerius_dubner_didot_0587.2",
+     "unit": "eunapius-libanius"
+    },
+    "following_other_unit": {
+     "four_word_hits": [
+      0,
+      169
+     ],
+     "locus": "himerius_dubner_didot_0615.2",
+     "unit": "eunapius"
+    },
+    "last": {
+     "four_word_hits": [
+      138,
+      398
+     ],
+     "locus": "himerius_dubner_didot_0614.2",
+     "unit": "eunapius-libanius"
+    },
+    "preceding_other_unit": {
+     "four_word_hits": [
+      0,
+      17
+     ],
+     "locus": "himerius_dubner_didot_0586.9",
+     "unit": "eunapius"
+    },
+    "target": "eunapius.vitae-sophistarum"
+   },
+   "heroicus": {
+    "all_rows_four_word_hits": [
+     8324,
+     21788
+    ],
+    "first": {
+     "four_word_hits": [
+      12,
+      17
+     ],
+     "locus": "himerius_dubner_didot_0324.6",
+     "unit": "heroicus"
+    },
+    "following_other_unit": {
+     "four_word_hits": [
+      0,
+      61
+     ],
+     "locus": "himerius_dubner_didot_0384.2",
+     "unit": "epistulae"
+    },
+    "last": {
+     "four_word_hits": [
+      3,
+      15
+     ],
+     "locus": "himerius_dubner_didot_0383.4",
+     "unit": "heroicus"
+    },
+    "preceding_other_unit": {
+     "four_word_hits": [
+      1,
+      278
+     ],
+     "locus": "himerius_dubner_didot_0322.1",
+     "unit": "vitae-sophistarum"
+    },
+    "target": "flavius-philostratus.heroicus"
+   },
+   "imagines": {
+    "all_rows_four_word_hits": [
+     7527,
+     20488
+    ],
+    "first": {
+     "four_word_hits": [
+      1,
+      5
+     ],
+     "locus": "himerius_dubner_didot_0404.4",
+     "unit": "imagines"
+    },
+    "following_other_unit": {
+     "four_word_hits": [
+      0,
+      6
+     ],
+     "locus": "himerius_dubner_didot_0462.3",
+     "unit": "telephus-epigram"
+    },
+    "last": {
+     "four_word_hits": [
+      83,
+      178
+     ],
+     "locus": "himerius_dubner_didot_0461.2",
+     "unit": "imagines"
+    },
+    "preceding_other_unit": {
+     "four_word_hits": [
+      0,
+      453
+     ],
+     "locus": "himerius_dubner_didot_0403.2",
+     "unit": "epistulae"
+    },
+    "target": "philostratus-major-soph.imagines"
+   },
+   "imagines-junior": {
+    "all_rows_four_word_hits": [
+     3913,
+     9897
+    ],
+    "first": {
+     "four_word_hits": [
+      140,
+      357
+     ],
+     "locus": "himerius_dubner_didot_0466.5",
+     "unit": "imagines-junior"
+    },
+    "following_other_unit": {
+     "four_word_hits": [
+      0,
+      303
+     ],
+     "locus": "himerius_dubner_didot_0496.4",
+     "unit": "callistratus"
+    },
+    "last": {
+     "four_word_hits": [
+      83,
+      172
+     ],
+     "locus": "himerius_dubner_didot_0494.3",
+     "unit": "imagines-junior"
+    },
+    "preceding_other_unit": {
+     "four_word_hits": [
+      0,
+      6
+     ],
+     "locus": "himerius_dubner_didot_0462.3",
+     "unit": "telephus-epigram"
+    },
+    "target": "philostratus-junior-soph.imagines"
+   },
+   "photius-165": {
+    "all_rows_four_word_hits": [
+     108,
+     512
+    ],
+    "first": {
+     "four_word_hits": [
+      64,
+      328
+     ],
+     "locus": "himerius_dubner_didot_0660.1",
+     "unit": "photius-165"
+    },
+    "following_other_unit": {
+     "four_word_hits": [
+      9,
+      18
+     ],
+     "locus": "himerius_dubner_didot_0662.3",
+     "unit": "photius-243-heading"
+    },
+    "last": {
+     "four_word_hits": [
+      36,
+      164
+     ],
+     "locus": "himerius_dubner_didot_0662.2",
+     "unit": "photius-165"
+    },
+    "preceding_other_unit": {
+     "four_word_hits": [
+      0,
+      5
+     ],
+     "locus": "himerius_dubner_didot_0658.31",
+     "unit": "dubner-notes"
+    },
+    "target": "photius.bibliotheca"
+   },
+   "photius-243-heading": {
+    "all_rows_four_word_hits": [
+     9,
+     18
+    ],
+    "first": {
+     "four_word_hits": [
+      9,
+      18
+     ],
+     "locus": "himerius_dubner_didot_0662.3",
+     "unit": "photius-243-heading"
+    },
+    "following_other_unit": {
+     "four_word_hits": [
+      21,
+      35
+     ],
+     "locus": "himerius_dubner_didot_0662.6",
+     "unit": "himerius"
+    },
+    "last": {
+     "four_word_hits": [
+      9,
+      18
+     ],
+     "locus": "himerius_dubner_didot_0662.3",
+     "unit": "photius-243-heading"
+    },
+    "preceding_other_unit": {
+     "four_word_hits": [
+      36,
+      164
+     ],
+     "locus": "himerius_dubner_didot_0662.2",
+     "unit": "photius-165"
+    },
+    "target": "photius.bibliotheca"
+   },
+   "telephus-epigram": {
+    "all_rows_four_word_hits": [
+     12,
+     12
+    ],
+    "first": {
+     "four_word_hits": [
+      6,
+      6
+     ],
+     "locus": "himerius_dubner_didot_0460.3",
+     "unit": "telephus-epigram"
+    },
+    "following_other_unit": {
+     "four_word_hits": [
+      0,
+      357
+     ],
+     "locus": "himerius_dubner_didot_0466.5",
+     "unit": "imagines-junior"
+    },
+    "last": {
+     "four_word_hits": [
+      6,
+      6
+     ],
+     "locus": "himerius_dubner_didot_0462.3",
+     "unit": "telephus-epigram"
+    },
+    "preceding_other_unit": {
+     "four_word_hits": [
+      0,
+      177
+     ],
+     "locus": "himerius_dubner_didot_0459.2",
+     "unit": "imagines"
+    },
+    "target": "anthologia-graeca.anthologia-graeca"
+   },
+   "vita-apollonii": {
+    "all_rows_four_word_hits": [
+     30038,
+     81252
+    ],
+    "first": {
+     "four_word_hits": [
+      104,
+      203
+     ],
+     "locus": "himerius_dubner_didot_0020.2",
+     "unit": "vita-apollonii"
+    },
+    "following_other_unit": {
+     "four_word_hits": [
+      1,
+      105
+     ],
+     "locus": "himerius_dubner_didot_0238.3",
+     "unit": "vitae-sophistarum"
+    },
+    "last": {
+     "four_word_hits": [
+      6,
+      58
+     ],
+     "locus": "himerius_dubner_didot_0236.4",
+     "unit": "vita-apollonii"
+    },
+    "preceding_other_unit": {
+     "four_word_hits": [
+      0,
+      17
+     ],
+     "locus": "himerius_dubner_didot_0019.2",
+     "unit": "westermann-preface"
+    },
+    "target": "flavius-philostratus.vita-apollonii"
+   },
+   "vitae-sophistarum": {
+    "all_rows_four_word_hits": [
+     10714,
+     30160
+    ],
+    "first": {
+     "four_word_hits": [
+      73,
+      105
+     ],
+     "locus": "himerius_dubner_didot_0238.3",
+     "unit": "vitae-sophistarum"
+    },
+    "following_other_unit": {
+     "four_word_hits": [
+      0,
+      17
+     ],
+     "locus": "himerius_dubner_didot_0324.6",
+     "unit": "heroicus"
+    },
+    "last": {
+     "four_word_hits": [
+      127,
+      278
+     ],
+     "locus": "himerius_dubner_didot_0322.1",
+     "unit": "vitae-sophistarum"
+    },
+    "preceding_other_unit": {
+     "four_word_hits": [
+      0,
+      58
+     ],
+     "locus": "himerius_dubner_didot_0236.4",
+     "unit": "vita-apollonii"
+    },
+    "target": "flavius-philostratus.vitae-sophistarum"
+   }
+  },
+  "comparative_targets": {
+   "anthologia-graeca.anthologia-graeca": {
+    "editions": [
+     "perseus-grc10",
+     "perseus-grc6",
+     "perseus-grc7",
+     "perseus-grc8",
+     "perseus-grc9"
+    ],
+    "rows": 21066,
+    "sha256": "178370e7d2e0a4b92c72b5eef0bb084f4a3cb71178c28e70d62a45de5ce051ff",
+    "sources": [
+     "perseus"
+    ]
+   },
+   "callistratus-soph.statuarum-descriptiones": {
+    "editions": [
+     "perseus-grc2"
+    ],
+    "rows": 14,
+    "sha256": "c66c05dfbc4e2c377f4f55e75e201a3ad01716f1cda35a8e9cc26ba236e81ac7",
+    "sources": [
+     "perseus"
+    ]
+   },
+   "eunapius.vitae-sophistarum": {
+    "editions": [
+     "1st1K-grc1"
+    ],
+    "rows": 13,
+    "sha256": "1d9ffa7951bbdc1328e249c8af7d460800ff02aca4a6ebd570a6cb4a239cd8bd",
+    "sources": [
+     "first1k"
+    ]
+   },
+   "flavius-philostratus.epistulae-et-dialexeis": {
+    "editions": [
+     "perseus-grc2"
+    ],
+    "rows": 75,
+    "sha256": "65e1e300dca811518e5da8bb68a0dd79342b899f088065c5937709453911620c",
+    "sources": [
+     "perseus"
+    ]
+   },
+   "flavius-philostratus.heroicus": {
+    "editions": [
+     "perseus-grc2"
+    ],
+    "rows": 94,
+    "sha256": "d75bfa766062ab5cef522eab62e6416734743e1a0835ad7d1fb44b0d6f913db6",
+    "sources": [
+     "perseus"
+    ]
+   },
+   "flavius-philostratus.vita-apollonii": {
+    "editions": [
+     "perseus-grc2"
+    ],
+    "rows": 373,
+    "sha256": "60ea2e20a865e643c4e39e6b26595bba8b5dc465cf8adbc8b3f8bace30be3dca",
+    "sources": [
+     "perseus"
+    ]
+   },
+   "flavius-philostratus.vitae-sophistarum": {
+    "editions": [
+     "perseus-grc2"
+    ],
+    "rows": 166,
+    "sha256": "1ff813e98cca9f2c253da4f1b1d6c0d861b39d0621a4e3edd4961118d275fd4b",
+    "sources": [
+     "perseus"
+    ]
+   },
+   "philostratus-junior-soph.imagines": {
+    "editions": [
+     "perseus-grc2"
+    ],
+    "rows": 18,
+    "sha256": "58689937704d29a30c5642adf2bef57a97c20bcf17ec07cb9a1846cde88458dd",
+    "sources": [
+     "perseus"
+    ]
+   },
+   "philostratus-major-soph.imagines": {
+    "editions": [
+     "perseus-grc2"
+    ],
+    "rows": 65,
+    "sha256": "84e4cfec5afc0e20efec8e1e55f6379b093999038116ed0cbbd331e9e4efbbdc",
+    "sources": [
+     "perseus"
+    ]
+   },
+   "photius.bibliotheca": {
+    "editions": [
+     "bekker1824-independent-ocr-consensus",
+     "bekker1825-complete-source-reviewed",
+     "bekker1825-reviewed-body-consensus",
+     "bekker1825-reviewed-historical-readings"
+    ],
+    "rows": 3782,
+    "sha256": "64f37b6731e5d2429b865e499bb7919e3830f4ec7dfe31b192ce2552a27e6b58",
+    "sources": [
+     "ocr",
+     "reviewed-text-consensus"
+    ]
+   }
+  },
+  "epistulae_other_version_against_the_served_epistulae": [
+   4,
+   818
+  ],
+  "method": "Rows of at least eight words, normalized to unaccented lower-case Greek letters, in page order (a second reading after the served one); four-word sequences of the row found in the target's whole text. OCR noise and editorial differences keep the rates of the same text below one; the neighbouring rows of other units are the control.",
+  "repeated_pages": {
+   "582": {
+    "first_line": "οἱ δὲ Ἑρμοῦ Λογίου τύπον· οἱ δὲ ἀντίτεχνοι διὰ φθόνον",
+    "greek_tokens": [
+     434,
+     434
+    ],
+    "keeps": 600,
+    "printed_page": "490 (Eunapius)",
+    "rows": [
+     2,
+     1
+    ],
+    "running_head": "490 ΕΥΝΑΠΙΟΥ ΒΙΟΙ",
+    "runs_of_the_kept_copy_the_second_one_lacks": [
+     "αφθων μαγην νεκυλμενοι",
+     "αναγκαιων συμμαχιχων επιστημιων"
+    ],
+    "runs_of_the_second_copy_the_kept_one_lacks": [
+     "ορθην μαχην νενικημενοι",
+     "αρχαιων συμμαχικων επτοημεναι"
+    ]
+   },
+   "598": {
+    "first_line": "ρίαν καὶ Λυκίαν τείνοντα, πρὸς Παμφυλίαν καὶ τὸν Ταῦ-",
+    "greek_tokens": [
+     419,
+     411
+    ],
+    "keeps": 580,
+    "printed_page": "488 (Eunapius)",
+    "rows": [
+     55,
+     54
+    ],
+    "running_head": "488 ΕΥΝΑΠΙΟΥ ΒΙΟΙ",
+    "runs_of_the_kept_copy_the_second_one_lacks": [],
+    "runs_of_the_second_copy_the_kept_one_lacks": []
+   },
+   "624": {
+    "first_line": "σπευσάμενος, παράλογον εἶναι τὸ κενωθὲν ἔφη, καὶ",
+    "greek_tokens": [
+     278,
+     281
+    ],
+    "keeps": 622,
+    "printed_page": "505 (Eunapius)",
+    "rows": [
+     2,
+     2
+    ],
+    "running_head": "EUNAPII VITAE 505",
+    "runs_of_the_kept_copy_the_second_one_lacks": [],
+    "runs_of_the_second_copy_the_kept_one_lacks": []
+   },
+   "785": {
+    "first_line": "ἀγαθοῖς καὶ τὸ τῆς Ἀμαλθείας κ....",
+    "greek_tokens": [
+     66,
+     66
+    ],
+    "keeps": 775,
+    "printed_page": "106 (Himerius)",
+    "rows": [
+     5,
+     5
+    ],
+    "running_head": "106 HIMERII OR. XXXIV.",
+    "runs_of_the_kept_copy_the_second_one_lacks": [],
+    "runs_of_the_second_copy_the_kept_one_lacks": []
+   }
+  },
+  "repeated_pages_method": "The running heads of both scan pages print the same page number and the same first line, read from the scan by two independent readers. Of the two copies, the one with the higher net attested score (collapse_duplicate_reads.py: attested minus twice unattested tokens against build_ocr_quality_report.py's attestation set) stays served; runs of three or more words that either copy lacks are listed, so what the second reading holds is enumerated, not assumed.",
+  "repeated_pages_scores": {
+   "580": 160,
+   "582": 172,
+   "598": 156,
+   "600": 178,
+   "622": 120,
+   "624": 97,
+   "775": 34,
+   "785": 32
+  }
+ },
+ "inputs": {
+  "data/corpus/himerius.declamationes-et-orationes.jsonl": "e43078eccb7d7fe5061121e26b562d201f2cefa43fe7d6046bb6dd08ca8a9918",
+  "data/corpus_secondary/himerius.declamationes-et-orationes.duplicate-read-merged.jsonl": "ec526d536062e4e2a7e436115c5ffe6d49a63267a298900307c0e24194821421"
+ },
+ "outputs": {
+  "data/corpus/eunapius.vitae-sophistarum-didot-1849.jsonl": "35fc4b661a9a0cfbd1af23d223fb5c2779e9ceb165dc04ea56fc64be5b39f828",
+  "data/corpus/himerius.declamationes-et-orationes.jsonl": "8b0792693311e2d4b4b25e6f53244a7c2f567ba351ceb1daf4d69e1f836f8f30",
+  "data/corpus_changes/didot-1849-philostratus-scope/passage-aliases.json": "6d22d28f50c38bee9ae4995de8be25aaaede4a495b583f4a00989568e8ba6e18",
+  "data/corpus_changes/didot-1849-philostratus-scope/records.jsonl.gz": "81b5d4b4c967482cb122784ac8a2b7a946fc1a156a6177cf13adcd7972d87285",
+  "data/corpus_changes/himerius.declamationes-et-orationes.per-treatise-carve.didot-1849-philostratus.json": "eb2f5687b6e57c386c8d648f6cdff9b1980bc183307a446762f04b9032677cde",
+  "data/corpus_secondary/eunapius.vitae-sophistarum-didot-1849.duplicate-read-merged.jsonl": "7652051da1a8e0f8934f9ff32b2f7d9c9e5c19903310b906e1c5af37a355a0fb",
+  "data/corpus_secondary/himerius.declamationes-et-orationes.duplicate-read-merged.jsonl": "8b47dc40b6aecd9b5f60787281d1fee80a964af358b2e726405796d6281a39b1",
+  "data/ocr_witnesses/didot-1849-philostratus-comparative.jsonl": "ac767ad34a526e567056ca5ae64f7ce5fb915aeaae5ab428c1d15ddf2886dac8",
+  "data/paratext/didot-1849-philostratus-editorial.jsonl": "6b0d122039d34c2eb3451c6efa963e8f06e5d0fd8fbc5c6e8293cf9cdc1340a0"
+ },
+ "qualification": "Printed work boundaries of the Didot volume repair the historical assignment of the whole volume to Himerius. Every row is kept whole, with its locus, edition and reading. Text that another primary already serves is comparative, not another lexical occurrence; editorial matter is paratext; the second copy of a printed page the scan delivers twice is a second reading. This source-scope review does not certify unreviewed OCR spellings.",
+ "recorded_at": "2026-12-02T15:00:00+00:00",
+ "reversal": "python3 scripts/repair_didot_philostratus_scope.py undo restores the exact original files and removes the ones the split created; it refuses while a later change sits on an output. Derived indexes, registries and reports are then rebuilt normally.",
+ "schema": "didot-1849-philostratus-scope-v1",
+ "source": {
+  "item": "philostratorume00dbgoog",
+  "scan_page": "A locus page N is page N of the scan, Internet Archive leaf n{N-1}.",
+  "title": "Philostratorum et Callistrati opera, recognovit Antonius Westermann. Eunapii Vitae sophistarum, iterum edidit Jo. Fr. Boissonade. Himerii sophistae Declamationes, emendavit Fr. Dübner. Paris: Didot, 1849 (the scan is of the 1878 issue)",
+  "url": "https://archive.org/details/philostratorume00dbgoog"
+ },
+ "units": {
+  "callistratus": {
+   "admission": "comparative",
+   "canonical_target": "callistratus-soph.statuarum-descriptiones",
+   "counts": {
+    "primary_greek_tokens": 3570,
+    "primary_rows": 36
+   },
+   "evidence": "Title ΚΑΛΛΙΣΤΡΑΤΟΥ at 0496.1; running head ΚΑΛΛΙΣΤΡΑΤΟΥ ΕΚΦΡΑΣΕΙΣ on pages 497-499.",
+   "title": "Callistratus, Descriptiones (Westermann, Didot 1849)",
+   "witness_urn": "callistratus-soph.statuarum-descriptiones-westermann-1849"
+  },
+  "dubner-index": {
+   "admission": "editorial",
+   "counts": {
+    "primary_greek_tokens": 3,
+    "primary_rows": 3
+   },
+   "evidence": "Scan pages 776-780 and 786-794 print the Index nominum et rerum.",
+   "title": "Dübner's index to Himerius"
+  },
+  "dubner-notes": {
+   "admission": "editorial",
+   "counts": {
+    "primary_greek_tokens": 1767,
+    "primary_rows": 98
+   },
+   "evidence": "Scan pages 628-658: Himerius' title, Dübner's Praefatio and its critical notes (OR. I, § 4 ...; P. 30, l. 6 ...), and the appendix on the Excerpta of Nicolaus of Damascus.",
+   "title": "Dübner's notes to Himerius and his appendix on Nicolaus of Damascus"
+  },
+  "epistulae": {
+   "admission": "comparative",
+   "canonical_target": "flavius-philostratus.epistulae-et-dialexeis",
+   "counts": {
+    "primary_greek_tokens": 7290,
+    "primary_rows": 177
+   },
+   "evidence": "Title ΕΠΙΣΤΟΛΑΙ at 0384.1; running head ΦΙΛΟΣΤΡΑΤΟΥ ΕΠΙΣΤΟΛΑΙ on pages 385-403. Row 0392.3 ends with the first four lines of the block at the foot of its page (from οὐδεὶς — οὐδὲ λέοντας); the rest of it is letter XXIX of the text above.",
+   "title": "Philostratus, Epistulae (Westermann, Didot 1849)",
+   "witness_urn": "flavius-philostratus.epistulae-westermann-1849"
+  },
+  "epistulae-other-version": {
+   "admission": "editorial",
+   "counts": {
+    "primary_greek_tokens": 923,
+    "primary_rows": 32
+   },
+   "evidence": "The blocks below the text of scan pages 385-395 (see the page images: 0385.6 VII. Ὅτι πένης — Ἀλκιβιάδης ..., 0387.45-49 XII. Πόθεν μου — ... XIII. Ὁ καλὸς — ...). Row 0393.7 is the last line of the text above (XXXIV. Γυναικὶ πόρνῃ. Οὐχ οἶδα, τί σου μᾶλλον) joined to the first four lines of the block (βραχείας σώματος ἡδονῆς ...), which hold most of its words.",
+   "lang": "grc",
+   "title": "Philostratus, Epistulae: the other version of letters VII-XXXIX at the foot of the page (Westermann, Didot 1849)",
+   "why_not_served": "Westermann prints at the foot of these pages, in smaller type, the other version of letters VII-XXXIX, each opening with the letter's number and first words and abbreviated with dashes where it agrees with the text above. It is not a continuous text, and no primary serves it."
+  },
+  "eunapius": {
+   "admission": "primary",
+   "counts": {
+    "primary_greek_tokens": 17257,
+    "primary_rows": 608,
+    "repeated_page_greek_tokens_to_secondary": 1126,
+    "repeated_page_rows_to_secondary": 57,
+    "secondary_greek_tokens": 5291,
+    "secondary_rows": 71
+   },
+   "evidence": "Title ΕΥΝΑΠΙΟΥ at 0545.1; running heads ΕΥΝΑΠΙΟΥ ΒΙΟΙ and EUNAPII VITAE, printed pages 454-505, on scan pages 546-624. No other primary serves these lives: eunapius.vitae-sophistarum (First1K) holds only the Life of Libanius. Scan pages 584-624 repeat printed pages 488-505 several times; the duplicate-read merge had already kept one copy of most of them.",
+   "slug": "eunapius.vitae-sophistarum-didot-1849",
+   "title": "Vitae Sophistarum (Boissonade, Didot 1849)"
+  },
+  "eunapius-libanius": {
+   "admission": "comparative",
+   "canonical_target": "eunapius.vitae-sophistarum",
+   "counts": {
+    "primary_greek_tokens": 796,
+    "primary_rows": 53,
+    "secondary_greek_tokens": 1994,
+    "secondary_rows": 5
+   },
+   "evidence": "Heading ΛΙΒΑΝΙΟΣ at 0597.2, the life at 0597.3 and 0590.2-52 (ending συμβάντων before ΑΚΑΚΙΟΣ at 0615.1), and the second readings of those leaves; the First1K text of eunapius.vitae-sophistarum is this life.",
+   "title": "Eunapius, Vitae sophistarum: the Life of Libanius (Boissonade, Didot 1849)",
+   "witness_urn": "eunapius.vita-libanii-boissonade-1849"
+  },
+  "heroicus": {
+   "admission": "comparative",
+   "canonical_target": "flavius-philostratus.heroicus",
+   "counts": {
+    "primary_greek_tokens": 21922,
+    "primary_rows": 512,
+    "secondary_greek_tokens": 1749,
+    "secondary_rows": 21
+   },
+   "evidence": "Title at 0324.1; running head ΦΙΛΟΣΤΡΑΤΟΥ ΗΡΩΙΚΟΣ on pages 325-383.",
+   "title": "Philostratus, Heroicus (Westermann, Didot 1849)",
+   "witness_urn": "flavius-philostratus.heroicus-westermann-1849"
+  },
+  "himerius": {
+   "admission": "retained",
+   "counts": {
+    "primary_greek_tokens": 37098,
+    "primary_rows": 1181,
+    "repeated_page_greek_tokens_to_secondary": 66,
+    "repeated_page_rows_to_secondary": 5,
+    "secondary_greek_tokens": 5459,
+    "secondary_rows": 167
+   },
+   "evidence": "From the first Ecloga at 0662.4 to the end of Oration XXXIV at 0775 (printed page 106 of the Himerius part). The Eclogae are Photius' excerpts of Himerius (cod. 243): they are part of this work, as in the TLG's Declamationes et orationes, although photius.bibliotheca serves them too. Scan pages 781-785 repeat 771-775 (printed pages 102-106); the duplicate-read merge served 783 instead of 773, and 785 is the second copy of 775 (REPEATED_PAGES).",
+   "title": "Himerius, Eclogae and Orationes (Dübner, Didot 1849)"
+  },
+  "imagines": {
+   "admission": "comparative",
+   "canonical_target": "philostratus-major-soph.imagines",
+   "counts": {
+    "primary_greek_tokens": 22429,
+    "primary_rows": 605
+   },
+   "evidence": "Title ΕΙΚΟΝΕΣ at 0404.1; running head ΦΙΛΟΣΤΡΑΤΟΥ ΕΙΚΟΝΕΣ on pages 409-461.",
+   "title": "Philostratus the Elder, Imagines (Westermann, Didot 1849)",
+   "witness_urn": "philostratus-major-soph.imagines-westermann-1849"
+  },
+  "imagines-junior": {
+   "admission": "comparative",
+   "canonical_target": "philostratus-junior-soph.imagines",
+   "counts": {
+    "primary_greek_tokens": 8442,
+    "primary_rows": 73,
+    "secondary_greek_tokens": 1696,
+    "secondary_rows": 17
+   },
+   "evidence": "Title ΦΙΛΟΣΤΡΑΤΟΥ ΤΟΥ ΝΕΩΤΕΡΟΥ at 0466.1-2; running head ΦΙΛΟΣΤΡΑΤΟΥ ΤΟΥ ΝΕΩΤΕΡΟΥ ΕΙΚΟΝΕΣ on pages 475-489.",
+   "title": "Philostratus the Younger, Imagines (Westermann, Didot 1849)",
+   "witness_urn": "philostratus-junior-soph.imagines-westermann-1849"
+  },
+  "photius-165": {
+   "admission": "comparative",
+   "canonical_target": "photius.bibliotheca",
+   "counts": {
+    "primary_greek_tokens": 521,
+    "primary_rows": 3
+   },
+   "evidence": "DE HIMERIO, Photius cod. 165 (Ἀνεγνώσθησαν Ἱμερίου σοφιστοῦ μελέται ...) at 0660.1 and 0662.1-2; photius.bibliotheca serves the codex.",
+   "title": "Photius, Bibliotheca cod. 165, De Himerio (Dübner, Didot 1849)",
+   "witness_urn": "photius.bibliotheca-cod-165-dubner-1849"
+  },
+  "photius-243-heading": {
+   "admission": "comparative",
+   "canonical_target": "photius.bibliotheca",
+   "counts": {
+    "primary_greek_tokens": 21,
+    "primary_rows": 1
+   },
+   "evidence": "Ἀνεγνώσθη ἐκ τῶν Ἱμερίου τοῦ σοφιστοῦ ... at 0662.3, Photius' own words before the first Ecloga (0662.4 Ἐκ τοῦ ὑπὲρ Δημοσθένους Ὑπερίδου).",
+   "title": "Photius, Bibliotheca cod. 243, heading of the excerpts (Dübner, Didot 1849)",
+   "witness_urn": "photius.bibliotheca-cod-243-heading-dubner-1849"
+  },
+  "telephus-epigram": {
+   "admission": "comparative",
+   "canonical_target": "anthologia-graeca.anthologia-graeca",
+   "counts": {
+    "primary_greek_tokens": 102,
+    "primary_rows": 20
+   },
+   "evidence": "ΕΠΙΓΡΑΜΜΑ ΕΣ ΕΙΚΟΝΑ ΤΗΛΕΦΟΥ ΤΕΤΡΩΜΕΝΟΥ after the Imagines, rows 1-10 of pages 460 and 462 (one printed page read twice); anthologia-graeca.anthologia-graeca 16.110.",
+   "title": "Epigram on a picture of the wounded Telephus (Anthologia Planudea 16.110)",
+   "witness_urn": "anthologia-graeca.telephus-epigram-westermann-1849"
+  },
+  "vita-apollonii": {
+   "admission": "comparative",
+   "canonical_target": "flavius-philostratus.vita-apollonii",
+   "counts": {
+    "primary_greek_tokens": 79020,
+    "primary_rows": 1276,
+    "secondary_greek_tokens": 7410,
+    "secondary_rows": 155
+   },
+   "evidence": "Heading ΤΑ ΕΣ ΤΟΝ ΤΥΑΝΕΑ ΑΠΟΛΛΩΝΙΟΝ at 0020.1; running head ΦΙΛΟΣΤΡΑΤΟΥ ΤΑ ΕΣ ΑΠΟΛΛΩΝΙΟΝ on pages 21-228.",
+   "title": "Philostratus, Vita Apollonii (Westermann, Didot 1849)",
+   "witness_urn": "flavius-philostratus.vita-apollonii-westermann-1849"
+  },
+  "vitae-sophistarum": {
+   "admission": "comparative",
+   "canonical_target": "flavius-philostratus.vitae-sophistarum",
+   "counts": {
+    "primary_greek_tokens": 30621,
+    "primary_rows": 499,
+    "secondary_greek_tokens": 1513,
+    "secondary_rows": 16
+   },
+   "evidence": "Title at 0237 and 0238.1; running head ΦΙΛΟΣΤΡΑΤΟΥ ΒΙΟΙ ΣΟΦΙΣΤΩΝ on pages 242-319.",
+   "title": "Philostratus, Vitae sophistarum (Westermann, Didot 1849)",
+   "witness_urn": "flavius-philostratus.vitae-sophistarum-westermann-1849"
+  },
+  "westermann-preface": {
+   "admission": "editorial",
+   "counts": {
+    "primary_greek_tokens": 321,
+    "primary_rows": 10
+   },
+   "evidence": "Scan pages 12-19 print Westermann's Praefatio; the rows hold its critical notes (lemmata with vulg., codd., editors' names).",
+   "title": "Westermann's preface notes to Philostratus and Callistratus"
+  }
+ }
+}

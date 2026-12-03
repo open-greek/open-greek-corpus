@@ -48,5 +48,20 @@ coverage, lemma, and frequency rollup.
   `scripts/repair_photius_index.py`; its audit and exact original file are in
   `data/corpus_changes/photius-bekker-index/`.
 
+- `didot-1849-philostratus-editorial.jsonl` - the editorial matter of the
+  Didot volume of 1849 (Westermann's Philostratus and Callistratus, Boissonade's
+  Eunapius, Dübner's Himerius) that was served as Himerius: Westermann's preface
+  notes, the other version of Philostratus' letters VII-XXXIX that Westermann
+  prints at the foot of the page (abbreviated with dashes, `lang: grc`),
+  Dübner's preface, notes and appendix on Nicolaus of Damascus, and three rows of
+  his index. 143 rows, `urn: didot-1849-philostratus.edition-apparatus`,
+  `class: edition-apparatus`; each keeps its locus and names its
+  `original_work` and `why_not_served`. The volume's Philostratus, Callistratus,
+  Photius and Life of Libanius rows are comparative witnesses of the works that
+  serve those texts, in
+  `data/ocr_witnesses/didot-1849-philostratus-comparative.jsonl`. Rebuild or undo
+  with `scripts/repair_didot_philostratus_scope.py`; the record and the exact
+  original files are in `data/corpus_changes/didot-1849-philostratus-scope/`.
+
 Records: `{slug, page, lang, license, source, edition, text}` keyed by the OCR
 source volume slug and printed page. All from the Qwen3.6-27B re-OCR.
