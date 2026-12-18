@@ -1,5 +1,5 @@
 {
- "date": "2026-12-02",
+ "date": "2026-12-15",
  "edition": "Wellmann, Pedanii Dioscuridis Anazarbei De materia medica libri quinque, Berlin, 1906-1914",
  "issues": [
   "https://github.com/open-greek/open-greek-corpus/issues/163"
@@ -41,6 +41,13 @@
    "reason": "an acute on the final syllable before δὲ, which is not an enclitic; the edition sets the grave there, as on δὲ and προσλαβὼν in the same line"
   },
   {
+   "corpus": "λεῖα τὰ",
+   "locus": "4.97",
+   "page": "vol. 2 p. 255 l. 2",
+   "print": "λεῖατὰ",
+   "reason": "λεῖα and τὰ are printed without the space between them, in both copies of the page; the edition means the two words (λεῖα τὰ χρόνια τῶν ἑλκῶν ἀπουλοῖ)"
+  },
+  {
    "corpus": "σπληνός,",
    "locus": "4.183.2",
    "page": "vol. 2 p. 332 l. 8",
@@ -69,7 +76,7 @@
    "reason": "the article of the neuter dative μίσυι is τῷ; the page sets an alpha for its omega"
   }
  ],
- "misprints_note": "Each entry is a word of the printed edition that the page misprints. The corpus text reads `corpus` in the passage `locus`; the page and line given print `print`. `reason` says why the printed form is a misprint.",
+ "misprints_note": "Each entry is a word of the printed edition that the page misprints. The corpus text reads `corpus` in the passage `locus`; the page and line given print `print`. `reason` says why the printed form is a misprint. Where the page divides or joins words, or leaves out or adds a word, `print` and `corpus` have different numbers of words; an empty `print` means the page leaves out the words `corpus` gives, and an empty `corpus` means the corpus leaves out words the page prints.",
  "source_urn": "dioscorides-pedanius.de-materia-medica",
  "what": "Words the corpus corrects where the printed edition has an evident misprint"
 }

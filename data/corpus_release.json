@@ -1,8 +1,8 @@
 {
  "corpus": {
-  "passages": 1910223,
-  "tokens": 65092548,
-  "tokens_lemmatized": 63012584,
+  "passages": 1907359,
+  "tokens": 64897293,
+  "tokens_lemmatized": 62817799,
   "works": 3940
  },
  "license": "CC-BY-SA-4.0 (aggregate); see LICENSE and CITATION.cff for the component licenses",
@@ -16,11 +16,11 @@
    "works": 235
   },
   "CC-BY-SA-4.0": {
-   "tokens": 34162810,
+   "tokens": 34162814,
    "works": 2417
   },
   "PD": {
-   "tokens": 25718503,
+   "tokens": 25523244,
    "works": 1263
   },
   "PD (Teubner 1912); Wikisource transcription CC BY-SA 4.0": {
@@ -61,17 +61,17 @@
   }
  },
  "pin": {
-  "corpus_sha256": "3dff4dbc1a4ab37c4a3ff94fb529bfc33959ea5d5e4ef3bf2194084ed1eda550",
+  "corpus_sha256": "5c6275776dd83d2a0babaec7eef32a493a2d0d607280dcdc919ac7d82e827ad3",
   "manifest": "data/public_export.json"
  },
  "quality": {
   "correction_status": {
    "auto-corrected": {
-    "tokens": 20084901,
+    "tokens": 20084571,
     "works": 890
    },
    "manual": {
-    "tokens": 5762340,
+    "tokens": 5567440,
     "works": 141
    },
    "mixed-unassessed": {
@@ -79,11 +79,11 @@
     "works": 4
    },
    "not-ocr": {
-    "tokens": 35878020,
+    "tokens": 35878024,
     "works": 2494
    },
    "raw-ocr": {
-    "tokens": 2562151,
+    "tokens": 2562122,
     "works": 411
    }
   },
@@ -92,23 +92,23 @@
   "raw_ocr": {
    "global_raw_bounds_status": "withheld-component-provenance-unassessed",
    "legacy_homogeneous_work_bucket": {
-    "ocr_tokens": 28409392,
+    "ocr_tokens": 28214133,
     "ocr_works": 1442,
-    "raw_share_of_corpus_tokens": 0.0394,
-    "raw_tokens": 2562151,
+    "raw_share_of_corpus_tokens": 0.0395,
+    "raw_tokens": 2562122,
     "raw_works": 411,
     "scope": "Catalog work-level classification for homogeneous OCR/digital works only; not a global raw-OCR upper bound."
    },
    "mixed_ocr_tokens": 552999,
    "mixed_works": 4,
-   "ocr_tokens": 28962391,
+   "ocr_tokens": 28767132,
    "ocr_works": 1446,
    "what": "Exact OCR component denominator, with legacy work classification retained separately. Component correction coverage is not inferred from a dominant edition or a local correction stamp."
   },
   "scope": "Correction quality varies by work. Unresolved readings remain excluded from lexical counts."
  },
- "release_date": "2026-12-04",
- "release_id": "corpus-2026-12-04",
+ "release_date": "2026-12-19",
+ "release_id": "corpus-2026-12-19",
  "sources": {
   "byzantine_vernacular": {
    "tokens": 189983,
@@ -135,7 +135,7 @@
    "works": 528
   },
   "first1k": {
-   "tokens": 21805336,
+   "tokens": 21805340,
    "works": 1039
   },
   "galenus_verbatim": {
@@ -155,7 +155,7 @@
    "works": 3
   },
   "ocr": {
-   "tokens": 24352720,
+   "tokens": 24157461,
    "works": 1245
   },
   "perseus": {
