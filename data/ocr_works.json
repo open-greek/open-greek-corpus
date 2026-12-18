@@ -4669,7 +4669,7 @@
   "source": "ocr",
   "license": "PD",
   "n_passages": 1985,
-  "n_tokens": 117991,
+  "n_tokens": 117990,
   "merge": "ROVER(Qwen3.6-27B,HathiTrust)",
   "date": "2026-07-08"
  },
@@ -4681,7 +4681,7 @@
   "source": "ocr",
   "license": "PD",
   "n_passages": 2206,
-  "n_tokens": 130962,
+  "n_tokens": 130960,
   "merge": "ROVER(Qwen3.6-27B,HathiTrust)",
   "date": "2026-07-08"
  },
@@ -5446,7 +5446,7 @@
   "pages": 319,
   "pages_skipped_collapsed": 0,
   "n_passages": 3138,
-  "n_tokens": 56535
+  "n_tokens": 56536
  },
  {
   "urn": "heraclitus-philosophy.testimonia",
@@ -6912,13 +6912,14 @@
   "urn": "proclus.in-platonis-timaeum-commentaria",
   "author": "",
   "title": "",
-  "edition": "qwen36-proclus_timaeus_v3",
+  "edition": "qwen36-proclus_timaeus_v1",
   "source": "ocr",
   "license": "PD",
-  "pages": 4,
+  "pages": 1345,
   "pages_skipped_collapsed": 0,
-  "n_passages": 16373,
-  "n_tokens": 548236
+  "n_passages": 13509,
+  "n_tokens": 354019,
+  "scope_note": "Diehl's Teubner edition (1903-1906) from four OCR runs: volume 1 from one; volumes 2 and 3 were read twice, and each scan page serves one reading, the other kept in data/corpus_secondary/; twelve pages of vols. 2-3 that neither reading holds serve the earlier pass that the 13 July 2026 ingest dropped. The choice and the preserved original rows are recorded in data/corpus_changes/proclus-in-timaeum-two-readings/changes.json, the restored pages in data/corpus_changes/proclus-in-timaeum-restored-pages/changes.json."
  },
  {
   "urn": "pseudo-zonaras.lexicon",

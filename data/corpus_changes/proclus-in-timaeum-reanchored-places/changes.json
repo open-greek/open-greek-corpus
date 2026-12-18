@@ -1,0 +1,1019 @@
+{
+ "basis": {
+  "breathing": "Two independent readings of the page image agreed on the form at this printed place (two blind readings, or the first blind reading and a machine reading, as the medial-breathing record counts them), on the row of the other reading that now stands in a secondary file of the work (`source`); the served token is aligned one for one with it, has the same two base tokens on each side (`context`) and the same base letters. The readings and the scan boxes are kept with the medial-breathing record, which is not published.",
+  "cyrillic": "The Cyrillic-letter record's rule: each Cyrillic letter stands for the Greek letter it transliterates or resembles, and where it may stand for more than one, the one word of the lemma table its letters allow decides (`class`, `reason`).",
+  "meant": "Every reading of the page image gives the served token as it stands (`read`); the medial-breathing record's two checks of the page call the printed word a misprint and mean the form settled on the row of the other reading that now stands in a secondary file of the work (`source`), which differs from it only in a mark. Where the print differs from the form meant only in a mark, that record lets the form meant stand and claims no printed form, and so does this one; `page` gives the page image and the box read on it. The served token is aligned with the place as for a breathing edit (`context`, the same base letters)."
+ },
+ "counts": {
+  "by_kind": {
+   "breathing": 31,
+   "cyrillic": 1,
+   "meant": 2
+  },
+  "edits": 34,
+  "pages": 27,
+  "rows": 28
+ },
+ "earlier_records": {
+  "data/corpus_changes/proclus-in-timaeum-restored-pages/changes.json": "The record of the restored pages. Its rows predate the Cyrillic-letter record; the one token of them with Cyrillic letters takes that record's rule here. It reads the served file through this record's peel.",
+  "data/corpus_changes/proclus-in-timaeum-two-readings/changes.json": "The record that serves each page of vols. 2-3 once. Its rows in the secondary files keep the earlier records' text; this record writes the settled forms on the served rows that carry the same printed words. It reads the served file through this record's peel."
+ },
+ "edits": [
+  {
+   "after": "τοὐλάχιστον",
+   "at": 36,
+   "before": "τοῦλάχιστον",
+   "context": {
+    "after": [
+     "δει",
+     "τα"
+    ],
+    "before": [
+     "αλλα",
+     "δυο"
+    ]
+   },
+   "kind": "breathing",
+   "locus": "proclus_timaeus_v2_0037.2",
+   "row": 5672,
+   "settled": "τοὐλάχιστον",
+   "source": {
+    "at": 47,
+    "locus": "proclus_timaeus_v2_0037.1",
+    "path": "data/corpus_secondary/proclus.in-platonis-timaeum-commentaria.single-column-reading.jsonl"
+   }
+  },
+  {
+   "after": "τριακονταὲξ",
+   "at": 1028,
+   "before": "τριακονταέξ",
+   "context": {
+    "after": [
+     "κατα",
+     "τον"
+    ],
+    "before": [
+     "μονον",
+     "ο"
+    ]
+   },
+   "kind": "breathing",
+   "locus": "proclus_timaeus_v2_0039.101",
+   "row": 5677,
+   "settled": "τριακονταὲξ",
+   "source": {
+    "at": 1038,
+    "locus": "proclus_timaeus_v2_0039.2",
+    "path": "data/corpus_secondary/proclus.in-platonis-timaeum-commentaria.first-reading.jsonl"
+   }
+  },
+  {
+   "after": "συνεχῆ",
+   "at": 1522,
+   "before": "συνεχῇ",
+   "context": {
+    "after": [
+     "προσ",
+     "τουσ"
+    ],
+    "before": [
+     "ποιησουσιν",
+     "αναλογιαν"
+    ]
+   },
+   "kind": "breathing",
+   "locus": "proclus_timaeus_v2_0039.101",
+   "row": 5677,
+   "settled": "συνεχῆ",
+   "source": {
+    "at": 1539,
+    "locus": "proclus_timaeus_v2_0039.2",
+    "path": "data/corpus_secondary/proclus.in-platonis-timaeum-commentaria.first-reading.jsonl"
+   }
+  },
+  {
+   "after": "προείληφεν",
+   "at": 461,
+   "before": "προεῖληφεν",
+   "context": {
+    "after": [
+     "ο",
+     "ιατροσ"
+    ],
+    "before": [
+     "ου",
+     "γαρ"
+    ]
+   },
+   "kind": "breathing",
+   "locus": "proclus_timaeus_v2_0058.101",
+   "row": 5768,
+   "settled": "προείληφεν",
+   "source": {
+    "at": 462,
+    "locus": "proclus_timaeus_v2_0058.2",
+    "path": "data/corpus_secondary/proclus.in-platonis-timaeum-commentaria.first-reading.jsonl"
+   }
+  },
+  {
+   "after": "προείληφεν",
+   "at": 533,
+   "before": "προεῖληφεν",
+   "context": {
+    "after": [
+     "ο",
+     "μηχανικοσ"
+    ],
+    "before": [
+     "ου",
+     "γαρ"
+    ]
+   },
+   "kind": "breathing",
+   "locus": "proclus_timaeus_v2_0058.101",
+   "row": 5768,
+   "settled": "προείληφεν",
+   "source": {
+    "at": 534,
+    "locus": "proclus_timaeus_v2_0058.2",
+    "path": "data/corpus_secondary/proclus.in-platonis-timaeum-commentaria.first-reading.jsonl"
+   }
+  },
+  {
+   "after": "ταὐτὸν",
+   "at": 228,
+   "before": "ταῦτόν",
+   "context": {
+    "after": [
+     "και",
+     "περι"
+    ],
+    "before": [
+     "απειρον",
+     "ειληφεναι"
+    ]
+   },
+   "kind": "breathing",
+   "locus": "proclus_timaeus_v2_0133.2",
+   "row": 6343,
+   "settled": "ταὐτὸν",
+   "source": {
+    "at": 228,
+    "locus": "proclus_timaeus_v2_0133.1",
+    "path": "data/corpus_secondary/proclus.in-platonis-timaeum-commentaria.single-column-reading.jsonl"
+   }
+  },
+  {
+   "after": "προϋπαρχούσας",
+   "at": 1084,
+   "before": "προϋπάρχουσας",
+   "context": {
+    "after": [
+     "αιτιασ",
+     "τα"
+    ],
+    "before": [
+     "εν",
+     "αυτω"
+    ]
+   },
+   "kind": "breathing",
+   "locus": "proclus_timaeus_v2_0165.101",
+   "row": 6540,
+   "settled": "προϋπαρχούσας",
+   "source": {
+    "at": 1084,
+    "locus": "proclus_timaeus_v2_0165.2",
+    "path": "data/corpus_secondary/proclus.in-platonis-timaeum-commentaria.first-reading.jsonl"
+   }
+  },
+  {
+   "after": "πολυειδής",
+   "at": 930,
+   "before": "πολυειδὴς",
+   "context": {
+    "after": [
+     "εστι",
+     "και"
+    ],
+    "before": [
+     "υφεστηκε",
+     "και"
+    ]
+   },
+   "kind": "breathing",
+   "locus": "proclus_timaeus_v2_0169.101",
+   "row": 6557,
+   "settled": "πολυειδής",
+   "source": {
+    "at": 940,
+    "locus": "proclus_timaeus_v2_0169.2",
+    "path": "data/corpus_secondary/proclus.in-platonis-timaeum-commentaria.first-reading.jsonl"
+   }
+  },
+  {
+   "after": "αὐτὴ ἓν",
+   "at": 1366,
+   "before": "αὐτὴ ἐν",
+   "context": {
+    "after": [
+     "απλωσ",
+     "αλλα"
+    ],
+    "before": [
+     "α",
+     "ουδε"
+    ]
+   },
+   "kind": "breathing",
+   "locus": "proclus_timaeus_v2_0172.101",
+   "row": 6567,
+   "settled": "αὐτὴ ἓν",
+   "source": {
+    "at": 1361,
+    "locus": "proclus_timaeus_v2_0172.2",
+    "path": "data/corpus_secondary/proclus.in-platonis-timaeum-commentaria.first-reading.jsonl"
+   }
+  },
+  {
+   "after": "ταὐτὸν",
+   "at": 1558,
+   "before": "ταυτὸν",
+   "context": {
+    "after": [
+     "και",
+     "το"
+    ],
+    "before": [
+     "κυκλω",
+     "το"
+    ]
+   },
+   "kind": "meant",
+   "locus": "proclus_timaeus_v2_0247.2",
+   "page": "p. 247 of the scan, scan https://archive.org/download/diehl-procli-diadochi-in-platonis-timaevm-commentaria-gr-lat-t.-2-1904/page/n246.jpg, box 712,1443,827,1492 (pixels of the page image: left, top, right, bottom)",
+   "read": "ταυτὸν",
+   "row": 7033,
+   "settled": "ταὐτὸν",
+   "source": {
+    "at": 1589,
+    "locus": "proclus_timaeus_v2_0247.1",
+    "path": "data/corpus_secondary/proclus.in-platonis-timaeum-commentaria.single-column-reading.jsonl"
+   }
+  },
+  {
+   "after": "ἀεί",
+   "at": 1042,
+   "before": "ἀεὶ",
+   "context": {
+    "after": [
+     "το",
+     "μεν"
+    ],
+    "before": [
+     "ακρα",
+     "μοναχωσ"
+    ]
+   },
+   "kind": "breathing",
+   "locus": "proclus_timaeus_v2_0301.102",
+   "row": 7369,
+   "settled": "ἀεί",
+   "source": {
+    "at": 1046,
+    "locus": "proclus_timaeus_v2_0301.3",
+    "path": "data/corpus_secondary/proclus.in-platonis-timaeum-commentaria.first-reading.jsonl"
+   }
+  },
+  {
+   "after": "προ-είληφε",
+   "at": 322,
+   "before": "προ-εἴληφε",
+   "context": {
+    "after": [
+     "και",
+     "τασ"
+    ],
+    "before": [
+     "τα",
+     "αισθητα"
+    ]
+   },
+   "kind": "breathing",
+   "locus": "proclus_timaeus_v2_0313.101",
+   "row": 7409,
+   "settled": "προείληφε",
+   "source": {
+    "at": 323,
+    "locus": "proclus_timaeus_v2_0313.2",
+    "path": "data/corpus_secondary/proclus.in-platonis-timaeum-commentaria.first-reading.jsonl"
+   }
+  },
+  {
+   "after": "ταὐτόν",
+   "at": 933,
+   "before": "ταυτόν",
+   "context": {
+    "after": [
+     "απλωσ",
+     "περι"
+    ],
+    "before": [
+     "περι",
+     "το"
+    ]
+   },
+   "kind": "meant",
+   "locus": "proclus_timaeus_v2_0315.101",
+   "page": "p. 315 of the scan, scan https://archive.org/download/diehl-procli-diadochi-in-platonis-timaevm-commentaria-gr-lat-t.-2-1904/page/n314.jpg, box 346,945,467,993 (pixels of the page image: left, top, right, bottom)",
+   "read": "ταυτόν",
+   "row": 7416,
+   "settled": "ταὐτόν",
+   "source": {
+    "at": 936,
+    "locus": "proclus_timaeus_v2_0315.2",
+    "path": "data/corpus_secondary/proclus.in-platonis-timaeum-commentaria.first-reading.jsonl"
+   }
+  },
+  {
+   "after": "ταὐτοῦ",
+   "at": 346,
+   "before": "ταυτοῦ",
+   "context": {
+    "after": [
+     "κυκλοσ",
+     "εμφαινη"
+    ],
+    "before": [
+     "και",
+     "ο"
+    ]
+   },
+   "kind": "breathing",
+   "locus": "proclus_timaeus_v2_0322.101",
+   "row": 7505,
+   "settled": "ταὐτοῦ",
+   "source": {
+    "at": 363,
+    "locus": "proclus_timaeus_v2_0322.1",
+    "path": "data/corpus_secondary/proclus.in-platonis-timaeum-commentaria.first-reading.jsonl"
+   }
+  },
+  {
+   "after": "ταὐτοῦ",
+   "at": 839,
+   "before": "ταυτοῦ",
+   "context": {
+    "after": [
+     "κυκλου",
+     "και"
+    ],
+    "before": [
+     "ευτροχον",
+     "του"
+    ]
+   },
+   "kind": "breathing",
+   "locus": "proclus_timaeus_v2_0322.101",
+   "row": 7505,
+   "settled": "ταὐτοῦ",
+   "source": {
+    "at": 857,
+    "locus": "proclus_timaeus_v2_0322.1",
+    "path": "data/corpus_secondary/proclus.in-platonis-timaeum-commentaria.first-reading.jsonl"
+   }
+  },
+  {
+   "after": "ταὐτοῦ",
+   "at": 1104,
+   "before": "ταυτοῦ",
+   "context": {
+    "after": [
+     "προσ",
+     "τοισ"
+    ],
+    "before": [
+     "κατα",
+     "την"
+    ]
+   },
+   "kind": "breathing",
+   "locus": "proclus_timaeus_v2_0322.101",
+   "row": 7505,
+   "settled": "ταὐτοῦ",
+   "source": {
+    "at": 1121,
+    "locus": "proclus_timaeus_v2_0322.1",
+    "path": "data/corpus_secondary/proclus.in-platonis-timaeum-commentaria.first-reading.jsonl"
+   }
+  },
+  {
+   "after": "ταὐτοῦ",
+   "at": 1386,
+   "before": "ταυτοῦ",
+   "context": {
+    "after": [
+     "κυκλον",
+     "πεδασθαι"
+    ],
+    "before": [
+     "τον",
+     "μεν"
+    ]
+   },
+   "kind": "breathing",
+   "locus": "proclus_timaeus_v2_0322.101",
+   "row": 7505,
+   "settled": "ταὐτοῦ",
+   "source": {
+    "at": 1404,
+    "locus": "proclus_timaeus_v2_0322.1",
+    "path": "data/corpus_secondary/proclus.in-platonis-timaeum-commentaria.first-reading.jsonl"
+   }
+  },
+  {
+   "after": "προείληπται",
+   "at": 874,
+   "before": "προεῖληπται",
+   "context": {
+    "after": [
+     "και",
+     "συνεληφται"
+    ],
+    "before": [
+     "τα",
+     "τελη"
+    ]
+   },
+   "kind": "breathing",
+   "locus": "proclus_timaeus_v3_0030.1",
+   "row": 7953,
+   "settled": "προείληπται",
+   "source": {
+    "at": 879,
+    "locus": "proclus_timaeus_v3_0030.1",
+    "path": "data/corpus_secondary/proclus.in-platonis-timaeum-commentaria.single-column-reading.jsonl"
+   }
+  },
+  {
+   "after": "προϋφεστὼς",
+   "at": 868,
+   "before": "προῦφεστὼς",
+   "context": {
+    "after": [
+     "ουτω",
+     "μετεχεται"
+    ],
+    "before": [
+     "καθ",
+     "αυτο"
+    ]
+   },
+   "kind": "breathing",
+   "locus": "proclus_timaeus_v3_0039.101",
+   "row": 7976,
+   "settled": "προϋφεστὼς",
+   "source": {
+    "at": 31,
+    "locus": "proclus_timaeus_v3_0039.17",
+    "path": "data/corpus_secondary/proclus.in-platonis-timaeum-commentaria.first-reading.jsonl"
+   }
+  },
+  {
+   "after": "προὔκειτο",
+   "at": 1417,
+   "before": "προῦκειτο",
+   "context": {
+    "after": [
+     "λεγειν",
+     "ουκ"
+    ],
+    "before": [
+     "των",
+     "φυσεων"
+    ]
+   },
+   "kind": "breathing",
+   "locus": "proclus_timaeus_v3_0061.102",
+   "row": 8106,
+   "settled": "προὔκειτο",
+   "source": {
+    "at": 1416,
+    "locus": "proclus_timaeus_v3_0061.3",
+    "path": "data/corpus_secondary/proclus.in-platonis-timaeum-commentaria.first-reading.jsonl"
+   }
+  },
+  {
+   "after": "ἀν-ισοταχὲς",
+   "at": 587,
+   "before": "ἄν-ισοταχὲς",
+   "context": {
+    "after": [
+     "η",
+     "ισοταχεσ"
+    ],
+    "before": [
+     "αυτουσ",
+     "το"
+    ]
+   },
+   "kind": "breathing",
+   "locus": "proclus_timaeus_v3_0080.101",
+   "row": 8226,
+   "settled": "ἀνισοταχὲς",
+   "source": {
+    "at": 583,
+    "locus": "proclus_timaeus_v3_0080.2",
+    "path": "data/corpus_secondary/proclus.in-platonis-timaeum-commentaria.first-reading.jsonl"
+   }
+  },
+  {
+   "after": "κἀκεῖνο",
+   "at": 198,
+   "before": "κάκεῖνο",
+   "context": {
+    "after": [
+     "δει",
+     "θεωρειν"
+    ],
+    "before": [
+     "και",
+     "μην"
+    ]
+   },
+   "kind": "breathing",
+   "locus": "proclus_timaeus_v3_0127.101",
+   "row": 8531,
+   "settled": "κἀκεῖνο",
+   "source": {
+    "at": 193,
+    "locus": "proclus_timaeus_v3_0127.2",
+    "path": "data/corpus_secondary/proclus.in-platonis-timaeum-commentaria.first-reading.jsonl"
+   }
+  },
+  {
+   "after": "κἀκεῖνα",
+   "at": 191,
+   "before": "κάκεινα",
+   "context": {
+    "after": [
+     "νοειν",
+     "συναπογεννωμενα"
+    ],
+    "before": [
+     "θειων",
+     "γενων"
+    ]
+   },
+   "kind": "breathing",
+   "locus": "proclus_timaeus_v3_0181.101",
+   "row": 8952,
+   "settled": "κἀκεῖνα",
+   "source": {
+    "at": 196,
+    "locus": "proclus_timaeus_v3_0181.2",
+    "path": "data/corpus_secondary/proclus.in-platonis-timaeum-commentaria.first-reading.jsonl"
+   }
+  },
+  {
+   "after": "ταὐτὸν",
+   "at": 1013,
+   "before": "ταῦτόν",
+   "context": {
+    "after": [
+     "δε",
+     "ειπειν"
+    ],
+    "before": [
+     "βαρβαρουσ",
+     "επιστρεφεσθαι"
+    ]
+   },
+   "kind": "breathing",
+   "locus": "proclus_timaeus_v3_0217.5",
+   "row": 9347,
+   "settled": "ταὐτὸν",
+   "source": {
+    "at": 1012,
+    "locus": "proclus_timaeus_v3_0217.3",
+    "path": "data/corpus_secondary/proclus.in-platonis-timaeum-commentaria.single-column-reading.jsonl"
+   }
+  },
+  {
+   "after": "κἀκεῖνο",
+   "at": 1383,
+   "before": "κακεῖνο",
+   "context": {
+    "after": [
+     "δε",
+     "ακριβωσ"
+    ],
+    "before": [
+     "δη",
+     "τοιουτον"
+    ]
+   },
+   "kind": "breathing",
+   "locus": "proclus_timaeus_v3_0241.101",
+   "row": 9560,
+   "settled": "κἀκεῖνο",
+   "source": {
+    "at": 1383,
+    "locus": "proclus_timaeus_v3_0241.2",
+    "path": "data/corpus_secondary/proclus.in-platonis-timaeum-commentaria.first-reading.jsonl"
+   }
+  },
+  {
+   "after": "περιείληφεν",
+   "at": 968,
+   "before": "περιεῖληφεν",
+   "context": {
+    "after": [
+     "απασασ",
+     "τασ"
+    ],
+    "before": [
+     "ρεασ",
+     "η"
+    ]
+   },
+   "kind": "breathing",
+   "locus": "proclus_timaeus_v3_0265.101",
+   "row": 9718,
+   "settled": "περιείληφεν",
+   "source": {
+    "at": 48,
+    "locus": "proclus_timaeus_v3_0265.16",
+    "path": "data/corpus_secondary/proclus.in-platonis-timaeum-commentaria.first-reading.jsonl"
+   }
+  },
+  {
+   "after": "αὐτοσύστατόν",
+   "at": 1065,
+   "before": "αὐτοσυστατὸν",
+   "context": {
+    "after": [
+     "πωσ",
+     "ειναι"
+    ],
+    "before": [
+     "των",
+     "οχηματων"
+    ]
+   },
+   "kind": "breathing",
+   "locus": "proclus_timaeus_v3_0283.101",
+   "row": 9818,
+   "settled": "αὐτοσύστατόν",
+   "source": {
+    "at": 34,
+    "locus": "proclus_timaeus_v3_0283.17",
+    "path": "data/corpus_secondary/proclus.in-platonis-timaeum-commentaria.first-reading.jsonl"
+   }
+  },
+  {
+   "after": "κἀκεῖνο",
+   "at": 727,
+   "before": "κάκεινο",
+   "context": {
+    "after": [
+     "γιγνωσκειν",
+     "αξιον"
+    ],
+    "before": [
+     "επι",
+     "τουτοισ"
+    ]
+   },
+   "kind": "breathing",
+   "locus": "proclus_timaeus_v3_0322.101",
+   "row": 10090,
+   "settled": "κἀκεῖνο",
+   "source": {
+    "at": 736,
+    "locus": "proclus_timaeus_v3_0322.2",
+    "path": "data/corpus_secondary/proclus.in-platonis-timaeum-commentaria.first-reading.jsonl"
+   }
+  },
+  {
+   "after": "προείρηκεν",
+   "at": 498,
+   "before": "προεῖρηκεν",
+   "context": {
+    "after": [
+     "ο",
+     "δηλοι"
+    ],
+    "before": [
+     "ψυχην",
+     "ωσ"
+    ]
+   },
+   "kind": "breathing",
+   "locus": "proclus_timaeus_v3_0338.101",
+   "row": 10235,
+   "settled": "προείρηκεν",
+   "source": {
+    "at": 501,
+    "locus": "proclus_timaeus_v3_0338.2",
+    "path": "data/corpus_secondary/proclus.in-platonis-timaeum-commentaria.first-reading.jsonl"
+   }
+  },
+  {
+   "after": "γόμφους’ οἳ",
+   "at": 344,
+   "before": "γόμφους’ οἱ",
+   "context": {
+    "after": [
+     "μεν",
+     "την"
+    ],
+    "before": [
+     "δε",
+     "πυκνουσ"
+    ]
+   },
+   "kind": "breathing",
+   "locus": "proclus_timaeus_v3_0339.101",
+   "row": 10237,
+   "settled": "γόμφους οἳ",
+   "source": {
+    "at": 31,
+    "locus": "proclus_timaeus_v3_0339.6",
+    "path": "data/corpus_secondary/proclus.in-platonis-timaeum-commentaria.first-reading.jsonl"
+   }
+  },
+  {
+   "after": "Ἅιδου",
+   "at": 74,
+   "before": "Αἰδοῦ",
+   "context": {
+    "after": [
+     "παλιν",
+     "ερχεται"
+    ],
+    "before": [
+     "ανοητοσ",
+     "εισ"
+    ]
+   },
+   "kind": "breathing",
+   "locus": "proclus_timaeus_v3_0368.102",
+   "row": 10422,
+   "settled": "Ἅιδου",
+   "source": {
+    "at": 578,
+    "locus": "proclus_timaeus_v3_0368.2",
+    "path": "data/corpus_secondary/proclus.in-platonis-timaeum-commentaria.first-reading.jsonl"
+   }
+  },
+  {
+   "after": "Ἅιδου",
+   "at": 541,
+   "before": "Αἰδοῦ",
+   "context": {
+    "after": [
+     "παλιν",
+     "ερχεται"
+    ],
+    "before": [
+     "φησιν",
+     "εισ"
+    ]
+   },
+   "kind": "breathing",
+   "locus": "proclus_timaeus_v3_0368.103",
+   "row": 10423,
+   "settled": "Ἅιδου",
+   "source": {
+    "at": 538,
+    "locus": "proclus_timaeus_v3_0368.3",
+    "path": "data/corpus_secondary/proclus.in-platonis-timaeum-commentaria.first-reading.jsonl"
+   }
+  },
+  {
+   "after": "Ἅιδου",
+   "at": 684,
+   "before": "Αἰδοῦ",
+   "context": {
+    "after": [
+     "το",
+     "σκοτεινον"
+    ],
+    "before": [
+     "το",
+     "εισ"
+    ]
+   },
+   "kind": "breathing",
+   "locus": "proclus_timaeus_v3_0368.103",
+   "row": 10423,
+   "settled": "Ἅιδου",
+   "source": {
+    "at": 679,
+    "locus": "proclus_timaeus_v3_0368.3",
+    "path": "data/corpus_secondary/proclus.in-platonis-timaeum-commentaria.first-reading.jsonl"
+   }
+  },
+  {
+   "after": "πιμελή",
+   "at": 0,
+   "before": "πимελή",
+   "class": "known form",
+   "kind": "cyrillic",
+   "locus": "proclus_timaeus_v3_0485.15",
+   "reason": "Of the words its Cyrillic letters allow, only πιμελή is in the lemma table (as it stands, or with a small initial or in small letters).",
+   "row": 12636
+  }
+ ],
+ "inputs": {
+  "data/corpus/proclus.in-platonis-timaeum-commentaria.jsonl": "1a8dfb119ae29525035cdf6598012d8cba97d02dd421cd91bdf905f968f96734"
+ },
+ "invariants": {
+  "edits_breathing": 31,
+  "edits_cyrillic": 1,
+  "edits_meant": 2,
+  "rows_stamped": 27,
+  "rows_unchanged": 13481
+ },
+ "issue": "https://github.com/open-greek/open-greek-corpus/issues/177",
+ "outputs": {
+  "data/corpus/proclus.in-platonis-timaeum-commentaria.jsonl": "394426a0e56f99dd50b256fe904d1505bd7529ed27bd13016bcd4de321cd5ad1"
+ },
+ "qualification": "The breathing and meant edits change only the marks of the words they name (breathings, accents, diaeresis, iota subscript): their letters, an OCR hyphen inside a word, and the punctuation and quotation marks around them stay. The Cyrillic edit changes only its Cyrillic letters. The breathing edits follow two agreeing readings of the page image and the meant edits the form two checks of it mean; they certify no other word of the row.",
+ "recorded_at": "2026-12-16T08:06:00+00:00",
+ "reversal": "python3 scripts/reanchor_proclus_timaeus_places.py undo restores the exact input (each edited row as it was); it refuses while a later change sits on the file. Derived indexes and reports are then rebuilt normally.",
+ "rows": [
+  {
+   "corrected_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2-fullpage\", \"locus\": \"proclus_timaeus_v2_0037.2\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"[τῷ]  ἄπλοῦν· εἰ δὲ μὴ ἕν, ἀλλὰ δύο τοὐλάχιστον, δεῖ τὰ ἐναντία ταῦτ’ εἶναι· γένεσις γὰρ ἐκ τῶν ἐναντίων ἐστίν. ἀναγκαῖον ἄρα τὰ δύο ταῦτα στοιχεῖα φύσιν ἐναντίαν ἔχειν πρὸς ἀλλήλα [καλῶς]. οὐκοῦν εἰ ἐναντία ἐστὶ, δεήσεται τινος δεσμοῦ καὶ μεσότητος· δύο γὰρ ἐναντία καλῶς συνίστασθαι τρίτου χωρὶς ἀδύνατον. δεσμὸν γὰρ ἐν μέσῳ δεῖ τινα γίγνεσθαι συναγωγὸν ἀμφοῖν· αὐτὰ μὲν γὰρ ἐναντία ὄντα τὴν πρὸς ἀλλήλα κοινωνίαν ἐκδιδράσκει, δεῖ δὲ ἄλλο τρίτον εἶναι τὸ συνάπτον αὐτὰ καὶ εἰς ἕνος συμπλήρωσιν ἄγον. ἀλλὰ τοῦτο τὸ μέσον δυοειδὲς ἀναγκαῖον ὑπάρχειν· εἰ μὲν γὰρ ἦν ἐπίπεδα τὰ στοιχεῖα τὰ συνδεόμενα, μιᾶς ἐδεῖτο μεσότητος· ἐπειδή δὲ στερεά, διὰ δύο συνάπτεται μέσων. ἀρχηγὸς γὰρ οὖσα τῶν στερεῶν ἡ δυάς, καὶ τῶν ἐν αὐτοῖς συνδέσμων εἵληχε τὴν πρωτουργὸν αἰτίαν· διὸ καὶ ὁ Τίμαιος ἁρμονίαν ἐκάλεσε τὴν τοιαύτην σύνδεσιν, ὡς συμμετρίαν ἐντιθεῖσαν τοῖς ἄχροις τῆς πρὸς ἀλλήλα κοινωνίας· καὶ ἡ ἐν τοῖς στερεοῖς δὲ ἀναλογία διὰ δυοῖν προάγεται μέσων· τῶν γὰρ στερεῶν ὁμοίων δύο ὄντων δύο μέσοι ἀνὰ λόγον ἐμπίπτουσιν. εἰ δὴ ταῦτα ὀρθῶς εἴρηται, τέτταρά  ἐστι τὰ πάντα στοιχεῖα καὶ οὔτε ἕν, ἵνα μὴ μεταβολὴν ἀνέλωμεν, οὔτε δύο ἐναντία τρίτου χωρὶς, ἵνα ὁ δεσμὸς ἢ τῶν πολεμουμένων ἀλλήλοις. οὐ γὰρ ἔσται κόσμος ἐκ δυοῖν τῶν ἀλλοτριωτάτων, ἀλλὰ καὶ εἰ τι τοιοῦτον ἐπινοήσεις, ῥάδιον ἔξει τὴν λύσιν. ἀλλὰ μὴν οὐδὲ μὴ ἐναντία δύο μόνον ἔσται· δράν γὰρ εἰς ἀλλήλα οὐ δυνήσεται. οὐδὲν γὰρ πάσχει λευκὸν ὑπὸ γραμμῆς, ἀλλ’ ὑπὸ τοῦ μέλανος, οὐδὲ θερμὸν ὑπὸ λευκότητος, ἀλλ’ ὑπὸ ψυχρότητος. πάλιν οὖν ῥητέον, ὅτι καθολικώτερον ἀπὸ τῶν γνωρίμων ἀναχθεῖσιν ἢ ἐν ἐστὶ τὸ στοιχεῖον ἢ οὐχ ἕν. εἰ μὲν δὴ ἕν τὸ τοῦ κόσμου στοιχεῖον, ἀνῃρηται ἡ ποικιλία τῶν φαινομένων, ἢ τῶν περιφορῶν ἀντίθεσις, ὁ τῆς γενέσεως πόλεμος, καὶ ἡ πάντα ἀλδία ἔσται ἢ πάντα φθαρτά· εἰ δὲ οὐχ ἕν, ἤτοι δύο ἢ πλείω. ἀλλ’ εἰ\", \"corrections\": [\"scan-reading-review\"]}",
+   "index": 5672,
+   "locus": "proclus_timaeus_v2_0037.2",
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2-fullpage\", \"locus\": \"proclus_timaeus_v2_0037.2\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"[τῷ]  ἄπλοῦν· εἰ δὲ μὴ ἕν, ἀλλὰ δύο τοῦλάχιστον, δεῖ τὰ ἐναντία ταῦτ’ εἶναι· γένεσις γὰρ ἐκ τῶν ἐναντίων ἐστίν. ἀναγκαῖον ἄρα τὰ δύο ταῦτα στοιχεῖα φύσιν ἐναντίαν ἔχειν πρὸς ἀλλήλα [καλῶς]. οὐκοῦν εἰ ἐναντία ἐστὶ, δεήσεται τινος δεσμοῦ καὶ μεσότητος· δύο γὰρ ἐναντία καλῶς συνίστασθαι τρίτου χωρὶς ἀδύνατον. δεσμὸν γὰρ ἐν μέσῳ δεῖ τινα γίγνεσθαι συναγωγὸν ἀμφοῖν· αὐτὰ μὲν γὰρ ἐναντία ὄντα τὴν πρὸς ἀλλήλα κοινωνίαν ἐκδιδράσκει, δεῖ δὲ ἄλλο τρίτον εἶναι τὸ συνάπτον αὐτὰ καὶ εἰς ἕνος συμπλήρωσιν ἄγον. ἀλλὰ τοῦτο τὸ μέσον δυοειδὲς ἀναγκαῖον ὑπάρχειν· εἰ μὲν γὰρ ἦν ἐπίπεδα τὰ στοιχεῖα τὰ συνδεόμενα, μιᾶς ἐδεῖτο μεσότητος· ἐπειδή δὲ στερεά, διὰ δύο συνάπτεται μέσων. ἀρχηγὸς γὰρ οὖσα τῶν στερεῶν ἡ δυάς, καὶ τῶν ἐν αὐτοῖς συνδέσμων εἵληχε τὴν πρωτουργὸν αἰτίαν· διὸ καὶ ὁ Τίμαιος ἁρμονίαν ἐκάλεσε τὴν τοιαύτην σύνδεσιν, ὡς συμμετρίαν ἐντιθεῖσαν τοῖς ἄχροις τῆς πρὸς ἀλλήλα κοινωνίας· καὶ ἡ ἐν τοῖς στερεοῖς δὲ ἀναλογία διὰ δυοῖν προάγεται μέσων· τῶν γὰρ στερεῶν ὁμοίων δύο ὄντων δύο μέσοι ἀνὰ λόγον ἐμπίπτουσιν. εἰ δὴ ταῦτα ὀρθῶς εἴρηται, τέτταρά  ἐστι τὰ πάντα στοιχεῖα καὶ οὔτε ἕν, ἵνα μὴ μεταβολὴν ἀνέλωμεν, οὔτε δύο ἐναντία τρίτου χωρὶς, ἵνα ὁ δεσμὸς ἢ τῶν πολεμουμένων ἀλλήλοις. οὐ γὰρ ἔσται κόσμος ἐκ δυοῖν τῶν ἀλλοτριωτάτων, ἀλλὰ καὶ εἰ τι τοιοῦτον ἐπινοήσεις, ῥάδιον ἔξει τὴν λύσιν. ἀλλὰ μὴν οὐδὲ μὴ ἐναντία δύο μόνον ἔσται· δράν γὰρ εἰς ἀλλήλα οὐ δυνήσεται. οὐδὲν γὰρ πάσχει λευκὸν ὑπὸ γραμμῆς, ἀλλ’ ὑπὸ τοῦ μέλανος, οὐδὲ θερμὸν ὑπὸ λευκότητος, ἀλλ’ ὑπὸ ψυχρότητος. πάλιν οὖν ῥητέον, ὅτι καθολικώτερον ἀπὸ τῶν γνωρίμων ἀναχθεῖσιν ἢ ἐν ἐστὶ τὸ στοιχεῖον ἢ οὐχ ἕν. εἰ μὲν δὴ ἕν τὸ τοῦ κόσμου στοιχεῖον, ἀνῃρηται ἡ ποικιλία τῶν φαινομένων, ἢ τῶν περιφορῶν ἀντίθεσις, ὁ τῆς γενέσεως πόλεμος, καὶ ἡ πάντα ἀλδία ἔσται ἢ πάντα φθαρτά· εἰ δὲ οὐχ ἕν, ἤτοι δύο ἢ πλείω. ἀλλ’ εἰ\"}"
+  },
+  {
+   "corrected_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"cts\": \"urn:cts:greekLit:tlg4036.tlg010\", \"edition\": \"qwen36-proclus_timaeus_v2-singlecol\", \"locus\": \"proclus_timaeus_v2_0039.101\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"ἡμῖν τρόπον· εἰ δὲ γε αἱ πλευραὶ καὶ αὐταὶ δέχοιντό τινα μέσον ἀνὰ λόγον ἀριθμόν, καὶ οἱ ἐξ αὐτῶν ἐπίπεδοι πλείους μιᾶς ἀναγκαίως ἐπιδέξονται μεσότητος. ἔστωσαν γάρ, εἰ βούλει, δύο τετράγωνοι ὁ τε ἑκκαίδεκα καὶ ὁ ὀγδοηκονταέν, καὶ τοῦ μὲν ἔστω πλευρὰ ἡ τετράς, τοῦ δὲ ἡ ἑννεάς. ἐπεὶ τοίνυν τῆς τετράδος καὶ τῆς ἑννεάδος μέση ἀνὰ λόγον ἑξὰς κατὰ τὸν ἡμιόλιον, ἀνάγκη καὶ μεταξὺ τῶν ἀπ’ αὐτῶν πλείους μιᾶς μεσότητος ἐμπίπτειν. ἡ μὲν γὰρ τετράς ἐπὶ τὴν ἑξάδα ποι-ήσει τὸν εἴκοσι καὶ τέσσαρα, ἡ δὲ ἑξὰς ἐφ’ ἑαυτὴν μὲν τὸν ἀπ’ αὐτῆς τετράγωνον, ἐπὶ δὲ τὴν ἑννάδα τὸν πεντηκοντατέσσαρα, καὶ ἔσται συνεχὴς ἀναλογία ἐν ὅροις τῷ ἑκκαίδεκα, τῷ εἰκοσιτέσσαρα, τῷ τριακονταέξ, τῷ πεντηκοντατέσσαρα, τῷ ὀγδοηκονταέν· πλείους ἄρα μεσότητες μιᾶς ἐφ’ ὧν αἱ πλευραὶ μέσον ἀνὰ λόγον ἔχουσι. διὸ μοι δοκεῖ καὶ πάνυ μετ’ ἀσφαλείας ὁ Πλάτων μὴ ὅτι μία πάντως ἡ μεσότης ἐπὶ τῶν ὁμοίων ἐπιπέδων εἰπεῖν, ἀλλ’ ὅτι μίαν ἐξαρκεῖν δυνατόν· καὶ γὰρ πλειόνων γιγνομένων ἀρκεῖ καὶ ἡ μία συνάπτειν· τὸν γοῦν ὀγδοήκοντα καὶ ἐν τῷ ἑκκαίδεκα συνάπτει καὶ μόνον ὁ τριακονταὲξ κατὰ τὸν διπλασιεπιτέταρτον λόγον. περὶ μὲν οὖν τῶν ὁμοίων ἐπιπέδων τοσαῦτα ῥητέον. μεταβαίνωμεν δὲ ἐπὶ τοὺς ὁμοίους ἤδη στερεοὺς καὶ κατίδωμεν τὰς ἐν τούτοις μεσότητας. ἔστωσαν δὴ οὖν κύβοι δύο πρώτον ὁ τε ὀκτὼ καὶ ὁ εἰκοσιεπτά, πλευρὰς ἔχοντες ὁ μὲν δυάδα, τριάδα δὲ ἕτερος. τούτων τοίν κύβοιν δύο μεσότητες ἔσονται πῶς, ὁ μὲν ἐκ τοῦ δις δύο τρις γενόμενος, ὁ δωδέκα καὶ διὰ τοῦτο ὧν δοκίς, ὁ δὲ ἐκ τοῦ τρις τρία δις, ὁ ὀκτωκαίδεκα καὶ διὰ τοῦτο πλινθίς, καὶ ποιήσουσιν ἀναλογίαν συνεχῆ πρὸς τοὺς εἰρημένους κύβους κατὰ τὸν ἡμιόλιον λόγον. καὶ ὁρᾷς, ὅπως ἑκάτερος τῶν μέσων δύο μὲν ἔχει πλευρὰς  ἀπὸ τοῦ παρακειμένου κύβου, τὴν δὲ λοιπὴν ἀπὸ ἑτέρου\", \"corrections\": [\"freq\", \"llm\", \"scan-reading-review\"]}",
+   "index": 5677,
+   "locus": "proclus_timaeus_v2_0039.101",
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"cts\": \"urn:cts:greekLit:tlg4036.tlg010\", \"edition\": \"qwen36-proclus_timaeus_v2-singlecol\", \"locus\": \"proclus_timaeus_v2_0039.101\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"ἡμῖν τρόπον· εἰ δὲ γε αἱ πλευραὶ καὶ αὐταὶ δέχοιντό τινα μέσον ἀνὰ λόγον ἀριθμόν, καὶ οἱ ἐξ αὐτῶν ἐπίπεδοι πλείους μιᾶς ἀναγκαίως ἐπιδέξονται μεσότητος. ἔστωσαν γάρ, εἰ βούλει, δύο τετράγωνοι ὁ τε ἑκκαίδεκα καὶ ὁ ὀγδοηκονταέν, καὶ τοῦ μὲν ἔστω πλευρὰ ἡ τετράς, τοῦ δὲ ἡ ἑννεάς. ἐπεὶ τοίνυν τῆς τετράδος καὶ τῆς ἑννεάδος μέση ἀνὰ λόγον ἑξὰς κατὰ τὸν ἡμιόλιον, ἀνάγκη καὶ μεταξὺ τῶν ἀπ’ αὐτῶν πλείους μιᾶς μεσότητος ἐμπίπτειν. ἡ μὲν γὰρ τετράς ἐπὶ τὴν ἑξάδα ποι-ήσει τὸν εἴκοσι καὶ τέσσαρα, ἡ δὲ ἑξὰς ἐφ’ ἑαυτὴν μὲν τὸν ἀπ’ αὐτῆς τετράγωνον, ἐπὶ δὲ τὴν ἑννάδα τὸν πεντηκοντατέσσαρα, καὶ ἔσται συνεχὴς ἀναλογία ἐν ὅροις τῷ ἑκκαίδεκα, τῷ εἰκοσιτέσσαρα, τῷ τριακονταέξ, τῷ πεντηκοντατέσσαρα, τῷ ὀγδοηκονταέν· πλείους ἄρα μεσότητες μιᾶς ἐφ’ ὧν αἱ πλευραὶ μέσον ἀνὰ λόγον ἔχουσι. διὸ μοι δοκεῖ καὶ πάνυ μετ’ ἀσφαλείας ὁ Πλάτων μὴ ὅτι μία πάντως ἡ μεσότης ἐπὶ τῶν ὁμοίων ἐπιπέδων εἰπεῖν, ἀλλ’ ὅτι μίαν ἐξαρκεῖν δυνατόν· καὶ γὰρ πλειόνων γιγνομένων ἀρκεῖ καὶ ἡ μία συνάπτειν· τὸν γοῦν ὀγδοήκοντα καὶ ἐν τῷ ἑκκαίδεκα συνάπτει καὶ μόνον ὁ τριακονταέξ κατὰ τὸν διπλασιεπιτέταρτον λόγον. περὶ μὲν οὖν τῶν ὁμοίων ἐπιπέδων τοσαῦτα ῥητέον. μεταβαίνωμεν δὲ ἐπὶ τοὺς ὁμοίους ἤδη στερεοὺς καὶ κατίδωμεν τὰς ἐν τούτοις μεσότητας. ἔστωσαν δὴ οὖν κύβοι δύο πρώτον ὁ τε ὀκτὼ καὶ ὁ εἰκοσιεπτά, πλευρὰς ἔχοντες ὁ μὲν δυάδα, τριάδα δὲ ἕτερος. τούτων τοίν κύβοιν δύο μεσότητες ἔσονται πῶς, ὁ μὲν ἐκ τοῦ δις δύο τρις γενόμενος, ὁ δωδέκα καὶ διὰ τοῦτο ὧν δοκίς, ὁ δὲ ἐκ τοῦ τρις τρία δις, ὁ ὀκτωκαίδεκα καὶ διὰ τοῦτο πλινθίς, καὶ ποιήσουσιν ἀναλογίαν συνεχῇ πρὸς τοὺς εἰρημένους κύβους κατὰ τὸν ἡμιόλιον λόγον. καὶ ὁρᾷς, ὅπως ἑκάτερος τῶν μέσων δύο μὲν ἔχει πλευρὰς  ἀπὸ τοῦ παρακειμένου κύβου, τὴν δὲ λοιπὴν ἀπὸ ἑτέρου\", \"corrections\": [\"freq\", \"llm\"]}"
+  },
+  {
+   "corrected_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"cts\": \"urn:cts:greekLit:tlg4036.tlg010\", \"edition\": \"qwen36-proclus_timaeus_v2-singlecol\", \"locus\": \"proclus_timaeus_v2_0058.101\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"κατὰ τὸν αὐτὸν δὴ λόγον καὶ ὁ κόσμος εἷς καὶ πολύς. ἄλλο γὰρ ὁ οὐρανὸς καὶ ἄλλο ἡ γένεσις· καὶ κοσμεῖται ἡ γένεσις ἐκ τοῦ οὐρανοῦ· καὶ ἔστι τὰ στοιχεῖα ταῦτα καὶ ἐν οὐρανῷ, ἀλλ’ οὐρανίως· καὶ γὰρ ἐν ψυχῇ ψυχικῶς, καὶ ἐν τῷ νῷ νοερῶς, καὶ ἐν τῷ δημιουργῷ δημιουργικῶς. καὶ πῶς γὰρ ἄλλως 5 ἔμελλε ταῖς ἐκεῖθεν ἀπορροίαις διακυβερνᾶσθαι μὴ καὶ ἐν ἐκείνοις ὄντα τρόπον ἕτερον; οὕτω καὶ ἐν ταῖς τέχναις ὁρᾶν 154 ἐξεστὶν οὖ τὸν ἰατρὸν ἐπιστατοῦντα τῷ τέκτονι· οὐ γὰρ προείληφεν ὁ ἰατρὸς τὰ τεκτονικά· οὔδὲ τὸν μηχανικὸν τῷ ὄψοποιῷ· οὐ γὰρ προείληφεν ὁ μηχανικὸς τὰ ὄψοποιικά· 10 τοῦ δὲ προειληφότος ἐστὶ τὴν ὅλην δύναμιν τὸ κυβερνᾶν αὐτήν· ἀλλὰ τῷ μὲν τέκτονι πάντως ὁ μηχανικός, τῷ δὲ ὄψοποιῷ δῆλον ὡς ὁ ἰατρός. εἰ τοίνυν καὶ ὁ οὐρανὸς κυβερνᾷ πᾶσαν τὴν γένεσιν, ἔσται καὶ ἐν αὐτῷ τὰ στοιχεῖα πρῶτως. οἱ δὲ Πυθαγόρειοι ἔλεγον ἐν τῷ οὐρανῷ θεω- 15 ρεῖσθαι τὰ στοιχεῖα διχῶς, ἄλλως μὲν πρὸ ἡλίου, ἄλλως δὲ μετὰ ἡλιον. γῆ μὲν γὰρ αἰθερίᾳ ἡ σελήνη· τοῦτο μὲν οὖν καὶ ὁ θεολόγος [Orph. frg. 81] εἴρηκε σαφῶς· μῆσατό τ’ ἄλλην γαῖαν ἀπείριτον, ἧν τε σελήνην ἀθάνατοι κλήξουσιν, ἐπιχθόνιοι δέ τε μῆνην, 20 ἧ πόλλ’ οὐρε’ ἔχει, πόλλ’ ἄστεα, πολλὰ μέλεθρα· ὕδωρ δέ, φασίν, αἰθέριον ὁ Ἑρμῆς, ἀὴρ δὲ ἡ Ἀφροδίτη, πῦρ δὲ ὁ Ἥλιος. πάλιν ὁ μὲν Ἄρης πῦρ οὐράνιον, ὁ δὲ Ζεὺς ἀὴρ οὐράνιος, ὁ δὲ Κρόνος ὕδωρ οὐράνιον, ἡ δὲ ἄπλανης οὐρανία γῆ. καὶ οὕτω μὲν διηρημένως λέγοντες 25 B φασιν, ἀκρότητας μὲν πανταχοῦ ποιοῦντες πῦρ καὶ γῆν, συνάπτοντες δὲ διὰ τῶν μέσων, διὰ μὲν Ἀφροδίτης καὶ Ἑρμοῦ τὰ αἰθέρια· συναγωγὸν γὰρ ἀμφότεροι δύναμιν ἔχουσι καὶ ἐνοποιοῦν· διὰ δὲ Κρόνου καὶ Διὸς τὰ οὐράνια· τὸ γὰρ συνοχικὸν τῶν ὅλων καὶ τὸ σύμμετρον ἐν ἅπασιν ἀπ’ αὐτῶν 30 παραγίνεται· καὶ ταῦτά φαμεν κατὰ τὴν παραδοθεῖσαν ὑπὸ πολλῶν ἱστορίαν. ἐπεὶ ὅτι γε οὐ Πλατωνικὸς ὁ τρόπος M P Q 5 δημιουργικῶ Q priore loco 19 μῆσατο δ’ Q ἄλλην γαῖαν Q: αἶαν δ’ ἄλλην γαῖαν M: αἶαν ἄλλην P; sed cf. infra 283 B 20 κλήξουσι M 21 ἧ M ἄστρα Q μέλαθρα P 22 ἧ om P (nisi erraui) 31 ταύτης P\", \"corrections\": [\"scan-reading-review\"]}",
+   "index": 5768,
+   "locus": "proclus_timaeus_v2_0058.101",
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"cts\": \"urn:cts:greekLit:tlg4036.tlg010\", \"edition\": \"qwen36-proclus_timaeus_v2-singlecol\", \"locus\": \"proclus_timaeus_v2_0058.101\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"κατὰ τὸν αὐτὸν δὴ λόγον καὶ ὁ κόσμος εἷς καὶ πολύς. ἄλλο γὰρ ὁ οὐρανὸς καὶ ἄλλο ἡ γένεσις· καὶ κοσμεῖται ἡ γένεσις ἐκ τοῦ οὐρανοῦ· καὶ ἔστι τὰ στοιχεῖα ταῦτα καὶ ἐν οὐρανῷ, ἀλλ’ οὐρανίως· καὶ γὰρ ἐν ψυχῇ ψυχικῶς, καὶ ἐν τῷ νῷ νοερῶς, καὶ ἐν τῷ δημιουργῷ δημιουργικῶς. καὶ πῶς γὰρ ἄλλως 5 ἔμελλε ταῖς ἐκεῖθεν ἀπορροίαις διακυβερνᾶσθαι μὴ καὶ ἐν ἐκείνοις ὄντα τρόπον ἕτερον; οὕτω καὶ ἐν ταῖς τέχναις ὁρᾶν 154 ἐξεστὶν οὖ τὸν ἰατρὸν ἐπιστατοῦντα τῷ τέκτονι· οὐ γὰρ προεῖληφεν ὁ ἰατρὸς τὰ τεκτονικά· οὔδὲ τὸν μηχανικὸν τῷ ὄψοποιῷ· οὐ γὰρ προεῖληφεν ὁ μηχανικὸς τὰ ὄψοποιικά· 10 τοῦ δὲ προειληφότος ἐστὶ τὴν ὅλην δύναμιν τὸ κυβερνᾶν αὐτήν· ἀλλὰ τῷ μὲν τέκτονι πάντως ὁ μηχανικός, τῷ δὲ ὄψοποιῷ δῆλον ὡς ὁ ἰατρός. εἰ τοίνυν καὶ ὁ οὐρανὸς κυβερνᾷ πᾶσαν τὴν γένεσιν, ἔσται καὶ ἐν αὐτῷ τὰ στοιχεῖα πρῶτως. οἱ δὲ Πυθαγόρειοι ἔλεγον ἐν τῷ οὐρανῷ θεω- 15 ρεῖσθαι τὰ στοιχεῖα διχῶς, ἄλλως μὲν πρὸ ἡλίου, ἄλλως δὲ μετὰ ἡλιον. γῆ μὲν γὰρ αἰθερίᾳ ἡ σελήνη· τοῦτο μὲν οὖν καὶ ὁ θεολόγος [Orph. frg. 81] εἴρηκε σαφῶς· μῆσατό τ’ ἄλλην γαῖαν ἀπείριτον, ἧν τε σελήνην ἀθάνατοι κλήξουσιν, ἐπιχθόνιοι δέ τε μῆνην, 20 ἧ πόλλ’ οὐρε’ ἔχει, πόλλ’ ἄστεα, πολλὰ μέλεθρα· ὕδωρ δέ, φασίν, αἰθέριον ὁ Ἑρμῆς, ἀὴρ δὲ ἡ Ἀφροδίτη, πῦρ δὲ ὁ Ἥλιος. πάλιν ὁ μὲν Ἄρης πῦρ οὐράνιον, ὁ δὲ Ζεὺς ἀὴρ οὐράνιος, ὁ δὲ Κρόνος ὕδωρ οὐράνιον, ἡ δὲ ἄπλανης οὐρανία γῆ. καὶ οὕτω μὲν διηρημένως λέγοντες 25 B φασιν, ἀκρότητας μὲν πανταχοῦ ποιοῦντες πῦρ καὶ γῆν, συνάπτοντες δὲ διὰ τῶν μέσων, διὰ μὲν Ἀφροδίτης καὶ Ἑρμοῦ τὰ αἰθέρια· συναγωγὸν γὰρ ἀμφότεροι δύναμιν ἔχουσι καὶ ἐνοποιοῦν· διὰ δὲ Κρόνου καὶ Διὸς τὰ οὐράνια· τὸ γὰρ συνοχικὸν τῶν ὅλων καὶ τὸ σύμμετρον ἐν ἅπασιν ἀπ’ αὐτῶν 30 παραγίνεται· καὶ ταῦτά φαμεν κατὰ τὴν παραδοθεῖσαν ὑπὸ πολλῶν ἱστορίαν. ἐπεὶ ὅτι γε οὐ Πλατωνικὸς ὁ τρόπος M P Q 5 δημιουργικῶ Q priore loco 19 μῆσατο δ’ Q ἄλλην γαῖαν Q: αἶαν δ’ ἄλλην γαῖαν M: αἶαν ἄλλην P; sed cf. infra 283 B 20 κλήξουσι M 21 ἧ M ἄστρα Q μέλαθρα P 22 ἧ om P (nisi erraui) 31 ταύτης P\"}"
+  },
+  {
+   "corrected_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2-fullpage\", \"locus\": \"proclus_timaeus_v2_0133.2\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"αυτῆς οὐκ ὄντος· αὐτὸ δὲ τοῦτο οὐκ ἀληθές, τὸ πρωτίστην εἶναι τῶν ὅλων τὴν ψυχὴν· ἀνάγκη γάρ, ὅπερ περὶ τοῦ σώματος φησιν Ἀριστοτέλης, πεπερασμένον ὄν ἀεὶ λαμβάνειν δύναμιν τοῦ κινεῖσθαι ἀεί, ἀλλ’ οὐχ ἅμα τὴν ἄπειρον εἰληφέναι, ταὐτὸν καὶ περὶ ψυχῆς λέγειν μὴ ἅμα πάντα ἐνεργοῦσης, ὡς τὴν ἄπειρον δύναμιν, ἀφ’ ἧς ἀεὶ ἐνεργεῖ, οὐχ ἅμα πᾶσαν ἔχει ἢ ἐνεργεῖ  πᾶσαν, ἔχουσα ἀεὶ μίαν ἐνέργειαν· πάσης γὰρ δυνάμεως ἐνέργεια μία μίας. ἀεὶ ἄρα λαμβάνει τὴν τοῦ ἐνεργεῖν ἀεὶ δύναμιν καὶ διὰ τοῦτο οὐκ ἀεὶ ὁσαύτως ἐνεργεῖ, ἀλλὰ ἄλλοτε ἄλλως. ὥστε συλλήβδην ἀληθές, ὅτι πᾶν τὸ κατὰ χρόνον ἐνεργοῦν δέχεται ἀεὶ τὴν τοῦ ἐνεργεῖν δύναμιν, ἀλλ’ οὐχ ἅμα δέδεκται ὅλην· καὶ ταύτῃ γενητὸν ἐστιν. ὅτι δὲ οὐ πρῶτον ἢ ψυχὴ δήλον· τὸ μὲν γὰρ πρῶτον πᾶσι πάρεστι, καὶ μετέχειν ἀνάγκη πάντα τῆς πάντων ἀρχῆς ἢ μὴ μετέχοντα παντάπασι ἀπολωλέναι· πᾶσι γὰρ ἢ οὐσία καὶ ἢ ὑπαρξὶς ἀπὸ τῆς πρωτίστης ἀρχῆς· ψυχὴ δὲ οὐ πᾶσι πάρεστιν, οὔδὲ πάντα μετέχειν D ἀνάγκη ψυχῆς, ἀλλὰ τὰ μὲν ἄψυχα, τὰ δὲ ἐμψυχὰ τῶν σωμάτων ἐστί. καὶ τὸ μὲν πρῶτον ἐν εἶναι δεῖ· πλήθος γὰρ ὄν ἔχει πρὸ αὐτοῦ τὸ ἐνοποιόν· οὐ γὰρ διεσπαρμένον ἔσται τὸ πλήθος· ἢ δὲ ψυχὴ πλήθός ἐστι. καὶ τὸ μὲν πρῶτον ἐπέκεινα πάσης οὐσίας, ἐπεὶ πᾶσα οὐσία πλήθος ἔχει μεθ’ ἑαυτῆς· ἑτερότης γὰρ ἐν αὐτῇ καὶ ταυτότης ζωὴ τε καὶ αἰώνιος ἐνέργεια· ἢ δὲ ψυχὴ οὐσία. καὶ τὸ μὲν πρῶτον πανταχοῦ γένος ἀκάκωτόν ἐστι, τὸ δὲ τῶν ψυχῶν κακῶνεσθαι πῇ πέφυκεν· καὶ ὅλως τοῦτο διὰ πολλῶν ἐπιδείκνυται λόγων. ἐπεὶ δὲ οὗτός ἐστιν ὁ τοῦ Πλάτωνος διὰ τὴν εἰρημένην αἰτίαν σκοπός, αὐτὴν ἡμῖν ἀναπτύσσει τὴν ψυχικὴν οὐσίαν, ὅπως ὑπέστη καὶ ἐκ ποίων στοιχείων καὶ κατὰ ποίους λόγους ἀναδιδάσκων· ὥσπερ γὰρ τὸ σῶμα τὸ ἡμέτερον ὅτι μέν ἐστιν ἐν αὐτῷ πρόσωπον καὶ χεῖρες καὶ μηροὶ καὶ πόδες\", \"corrections\": [\"scan-reading-review\"]}",
+   "index": 6343,
+   "locus": "proclus_timaeus_v2_0133.2",
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2-fullpage\", \"locus\": \"proclus_timaeus_v2_0133.2\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"αυτῆς οὐκ ὄντος· αὐτὸ δὲ τοῦτο οὐκ ἀληθές, τὸ πρωτίστην εἶναι τῶν ὅλων τὴν ψυχὴν· ἀνάγκη γάρ, ὅπερ περὶ τοῦ σώματος φησιν Ἀριστοτέλης, πεπερασμένον ὄν ἀεὶ λαμβάνειν δύναμιν τοῦ κινεῖσθαι ἀεί, ἀλλ’ οὐχ ἅμα τὴν ἄπειρον εἰληφέναι, ταῦτόν καὶ περὶ ψυχῆς λέγειν μὴ ἅμα πάντα ἐνεργοῦσης, ὡς τὴν ἄπειρον δύναμιν, ἀφ’ ἧς ἀεὶ ἐνεργεῖ, οὐχ ἅμα πᾶσαν ἔχει ἢ ἐνεργεῖ  πᾶσαν, ἔχουσα ἀεὶ μίαν ἐνέργειαν· πάσης γὰρ δυνάμεως ἐνέργεια μία μίας. ἀεὶ ἄρα λαμβάνει τὴν τοῦ ἐνεργεῖν ἀεὶ δύναμιν καὶ διὰ τοῦτο οὐκ ἀεὶ ὁσαύτως ἐνεργεῖ, ἀλλὰ ἄλλοτε ἄλλως. ὥστε συλλήβδην ἀληθές, ὅτι πᾶν τὸ κατὰ χρόνον ἐνεργοῦν δέχεται ἀεὶ τὴν τοῦ ἐνεργεῖν δύναμιν, ἀλλ’ οὐχ ἅμα δέδεκται ὅλην· καὶ ταύτῃ γενητὸν ἐστιν. ὅτι δὲ οὐ πρῶτον ἢ ψυχὴ δήλον· τὸ μὲν γὰρ πρῶτον πᾶσι πάρεστι, καὶ μετέχειν ἀνάγκη πάντα τῆς πάντων ἀρχῆς ἢ μὴ μετέχοντα παντάπασι ἀπολωλέναι· πᾶσι γὰρ ἢ οὐσία καὶ ἢ ὑπαρξὶς ἀπὸ τῆς πρωτίστης ἀρχῆς· ψυχὴ δὲ οὐ πᾶσι πάρεστιν, οὔδὲ πάντα μετέχειν D ἀνάγκη ψυχῆς, ἀλλὰ τὰ μὲν ἄψυχα, τὰ δὲ ἐμψυχὰ τῶν σωμάτων ἐστί. καὶ τὸ μὲν πρῶτον ἐν εἶναι δεῖ· πλήθος γὰρ ὄν ἔχει πρὸ αὐτοῦ τὸ ἐνοποιόν· οὐ γὰρ διεσπαρμένον ἔσται τὸ πλήθος· ἢ δὲ ψυχὴ πλήθός ἐστι. καὶ τὸ μὲν πρῶτον ἐπέκεινα πάσης οὐσίας, ἐπεὶ πᾶσα οὐσία πλήθος ἔχει μεθ’ ἑαυτῆς· ἑτερότης γὰρ ἐν αὐτῇ καὶ ταυτότης ζωὴ τε καὶ αἰώνιος ἐνέργεια· ἢ δὲ ψυχὴ οὐσία. καὶ τὸ μὲν πρῶτον πανταχοῦ γένος ἀκάκωτόν ἐστι, τὸ δὲ τῶν ψυχῶν κακῶνεσθαι πῇ πέφυκεν· καὶ ὅλως τοῦτο διὰ πολλῶν ἐπιδείκνυται λόγων. ἐπεὶ δὲ οὗτός ἐστιν ὁ τοῦ Πλάτωνος διὰ τὴν εἰρημένην αἰτίαν σκοπός, αὐτὴν ἡμῖν ἀναπτύσσει τὴν ψυχικὴν οὐσίαν, ὅπως ὑπέστη καὶ ἐκ ποίων στοιχείων καὶ κατὰ ποίους λόγους ἀναδιδάσκων· ὥσπερ γὰρ τὸ σῶμα τὸ ἡμέτερον ὅτι μέν ἐστιν ἐν αὐτῷ πρόσωπον καὶ χεῖρες καὶ μηροὶ καὶ πόδες\"}"
+  },
+  {
+   "corrected_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"cts\": \"urn:cts:greekLit:tlg4036.tlg010\", \"edition\": \"qwen36-proclus_timaeus_v2-singlecol\", \"locus\": \"proclus_timaeus_v2_0165.101\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"καὶ ἡ ἑτερότης ἐκ τούτων, ἀπειροειδὴς οὖσα μειζόνως, ὡς ἡ οὐσία κατ’ ἄμφω ὁμοίως πρόεισι, δῆλον, ὅτι τὴν μὲν τοῦ ἀμεροῦς ταυτότητα καὶ ἑτερότητα μᾶλλον ἐν τῷ πέρατι θήσομεν, τὴν δὲ τῶν μέσων ὁμοίως ἐκ τούτων, τὴν δὲ τῶν μεριστῶν μᾶλλον ἐκ τῶν ἀπείρων, ὡς καὶ τὴν ἑτερότητα τὸ B ἀπειρον τὴν πρώτην σμικρὸν παραλλάττουσαν ἔχειν τοῦ πέρας, καὶ τὴν ταυτότητα σμικρῶς ἐλασσομένην τὸ πέρας. διὸ καὶ τρία λαβὼν αὐτὰ ὄντα εἶπεν, ὡς διωρισμένα ἀλλήλων. καὶ ἐπειδή καὶ τὰ ἐν αὐτῷ πρὸς ἀπογέννησιν ἄλλων ἠπείγετο, διὰ τοῦτο καὶ ἐκ τούτων ἄλλα ὑφίστησιν. εἰ μὲν οὖν ὄντα ἀκούοιμεν τὰ πρὸ τῆς γενέσεως τῶν μέσων, κατ’ αἰτίαν αὐτὰ εἶναι ἐν αὐτῷ φήσομεν (ἦν γὰρ καὶ ἐν αὐτῷ ταῦτα πρὸ τῶν ἀπ’ αὐτοῦ γεννηθέντων)· εἰ δὲ τὰ μέσα νοοῖμεν ὄντα, τὰ ὑποστάντα νοήσομεν (ὄντα γὰρ ἐστὶν ἤδη, διότι παρῆκται πρὸ τῆς μίξεως ἕκαστον χωρὶς ὑπ’ αὐτοῦ, καὶ γέγονεν οὐσία καὶ ταυτότης ἤδη καὶ ἑτερότης, ἑκάστη καθ’ ἑαυτήν). μήποτε δὲ τὸ τρία λαβὼν αὐτὰ ὄντα καὶ ἀπλούστερον ἐξηγητέον, ὅτι λαβὼν αὐτὰ κατὰ τὸν ἀριθμὸν τρία ὄντα· τοσαῦτα γὰρ ἐκ τῶν τριῶν ἀπετέλεσε τῶν ἄκρων νῦν ὑποστάντα παρ’ αὐτοῦ κατὰ τὰς ἐν αὐτῷ προϋπαρχούσας αἰτίας, τὰ μὲν γένη ταῦτα κατὰ τὸ ὅν τὸ δημιουργικὸν παράγων, πᾶσι δὲ ἰδέαν περιτιθεὶς κατὰ τὴν ἕνωσιν τὴν ἐν αὐτῷ καὶ τὴν θεότητα τὴν τοῦ πλήθους C ἐνοποιῶν. καὶ ὅρας, ὅτι καὶ ἕκαστον τῶν τριῶν εἶδος ἦν καὶ τὸ ἐκ τῶν τριῶν μία ἰδέα. δεῖ ἄρα λέγειν εἶδος εἴδων τὴν ψυχὴν καὶ μηδὲν σύνθετον ὅλως καὶ σωματικὸν ἐπ’ αὐτῆς νοεῖν. ἔστι τοίνυν ἡ τριάς αὐτῇ προσήκουσα τῇ οὐσίᾳ τῆς ψυχῆς· δέδεικται γὰρ καὶ πρότερον [p. 125 ss], ὅτι τριαδικὴ ἐστι· καὶ γὰρ τὴν ὅλην ψυχὴν διαιροῦμεν εἰς οὐσίαν, δύναμιν, ἐνέργειαν, καὶ τὴν οὐσίαν εἰς ὑπαρξιν καὶ ἁρμονίαν καὶ εἶδος, καὶ τὴν ὑπαρξιν εἰς τὴν ἰδίως καλουμένην οὐσίαν, ταυτόν, ἕτερον· καὶ οὐ δεῖ θαυμάζειν, εἰ\", \"corrections\": [\"scan-reading-review\"]}",
+   "index": 6540,
+   "locus": "proclus_timaeus_v2_0165.101",
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"cts\": \"urn:cts:greekLit:tlg4036.tlg010\", \"edition\": \"qwen36-proclus_timaeus_v2-singlecol\", \"locus\": \"proclus_timaeus_v2_0165.101\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"καὶ ἡ ἑτερότης ἐκ τούτων, ἀπειροειδὴς οὖσα μειζόνως, ὡς ἡ οὐσία κατ’ ἄμφω ὁμοίως πρόεισι, δῆλον, ὅτι τὴν μὲν τοῦ ἀμεροῦς ταυτότητα καὶ ἑτερότητα μᾶλλον ἐν τῷ πέρατι θήσομεν, τὴν δὲ τῶν μέσων ὁμοίως ἐκ τούτων, τὴν δὲ τῶν μεριστῶν μᾶλλον ἐκ τῶν ἀπείρων, ὡς καὶ τὴν ἑτερότητα τὸ B ἀπειρον τὴν πρώτην σμικρὸν παραλλάττουσαν ἔχειν τοῦ πέρας, καὶ τὴν ταυτότητα σμικρῶς ἐλασσομένην τὸ πέρας. διὸ καὶ τρία λαβὼν αὐτὰ ὄντα εἶπεν, ὡς διωρισμένα ἀλλήλων. καὶ ἐπειδή καὶ τὰ ἐν αὐτῷ πρὸς ἀπογέννησιν ἄλλων ἠπείγετο, διὰ τοῦτο καὶ ἐκ τούτων ἄλλα ὑφίστησιν. εἰ μὲν οὖν ὄντα ἀκούοιμεν τὰ πρὸ τῆς γενέσεως τῶν μέσων, κατ’ αἰτίαν αὐτὰ εἶναι ἐν αὐτῷ φήσομεν (ἦν γὰρ καὶ ἐν αὐτῷ ταῦτα πρὸ τῶν ἀπ’ αὐτοῦ γεννηθέντων)· εἰ δὲ τὰ μέσα νοοῖμεν ὄντα, τὰ ὑποστάντα νοήσομεν (ὄντα γὰρ ἐστὶν ἤδη, διότι παρῆκται πρὸ τῆς μίξεως ἕκαστον χωρὶς ὑπ’ αὐτοῦ, καὶ γέγονεν οὐσία καὶ ταυτότης ἤδη καὶ ἑτερότης, ἑκάστη καθ’ ἑαυτήν). μήποτε δὲ τὸ τρία λαβὼν αὐτὰ ὄντα καὶ ἀπλούστερον ἐξηγητέον, ὅτι λαβὼν αὐτὰ κατὰ τὸν ἀριθμὸν τρία ὄντα· τοσαῦτα γὰρ ἐκ τῶν τριῶν ἀπετέλεσε τῶν ἄκρων νῦν ὑποστάντα παρ’ αὐτοῦ κατὰ τὰς ἐν αὐτῷ προϋπάρχουσας αἰτίας, τὰ μὲν γένη ταῦτα κατὰ τὸ ὅν τὸ δημιουργικὸν παράγων, πᾶσι δὲ ἰδέαν περιτιθεὶς κατὰ τὴν ἕνωσιν τὴν ἐν αὐτῷ καὶ τὴν θεότητα τὴν τοῦ πλήθους C ἐνοποιῶν. καὶ ὅρας, ὅτι καὶ ἕκαστον τῶν τριῶν εἶδος ἦν καὶ τὸ ἐκ τῶν τριῶν μία ἰδέα. δεῖ ἄρα λέγειν εἶδος εἴδων τὴν ψυχὴν καὶ μηδὲν σύνθετον ὅλως καὶ σωματικὸν ἐπ’ αὐτῆς νοεῖν. ἔστι τοίνυν ἡ τριάς αὐτῇ προσήκουσα τῇ οὐσίᾳ τῆς ψυχῆς· δέδεικται γὰρ καὶ πρότερον [p. 125 ss], ὅτι τριαδικὴ ἐστι· καὶ γὰρ τὴν ὅλην ψυχὴν διαιροῦμεν εἰς οὐσίαν, δύναμιν, ἐνέργειαν, καὶ τὴν οὐσίαν εἰς ὑπαρξιν καὶ ἁρμονίαν καὶ εἶδος, καὶ τὴν ὑπαρξιν εἰς τὴν ἰδίως καλουμένην οὐσίαν, ταυτόν, ἕτερον· καὶ οὐ δεῖ θαυμάζειν, εἰ\"}"
+  },
+  {
+   "corrected_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"cts\": \"urn:cts:greekLit:tlg4036.tlg010\", \"edition\": \"qwen36-proclus_timaeus_v2-singlecol\", \"locus\": \"proclus_timaeus_v2_0169.101\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"αἰσθησις γνωριστικαί τινές εἰσι δυνάμεις, βούλεται δὲ τὴν ἐν ταῖς οὐσίαις αὐτῶν, ἀλλ’ οὐ τὴν ἐν ταῖς δυνάμεσι παραδοῦναι μεσότητα. διὰ τί δὲ οὐκ εἶπεν αὐτὴν μέσην ἰδέας τε καὶ τῶν εἰδοπεποιημένων; ὅτι μὴ τὸ εἶδος αὐτῶν νῦν προὔκειτο διδάξαι ποῖόν ἐστιν, ἀλλὰ τὴν οὐσίαν· οὐκ ἔστι δὲ ταὐτὸν οὐσίαν λέγειν τινὸς καὶ εἴδους· τὸ γὰρ εἶδος τοιᾶνδε οὐσίαν παρίστησι. διὰ τί δὲ οὐκ ἔθετο μέσην αὐτὴν τῶν νοητῶν καὶ τῶν αἰσθητῶν ἀριθμῶν; διότι τὴν ἁρμονίαν ἐν τοῖς ἐφεξῆς ἀποδώσει λόγοις, καθ’ ἣν τὴν μεσότητα κατέχει τῶν τε χωριστῶν ἀριθμῶν καὶ τῆς ἁρμονίας τῆς χωριστῆς καὶ τῶν αἰσθητῶν ἀριθμῶν καὶ τῆς ἁρμονίας τῆς ἄχωρίστου τῶν ὑποκειμένων· οὔτε γὰρ ἡ αὐτοαρμονία ἐστιν ἡ ψυχὴ οὔτε ἡ ἐν τοῖς ἡρμοσμένοις κατὰ τὴν Πλάτωνος διάνοιαν, ἀλλ’ ἡ μὲν αὐτοαρμονία μονοειδὴς ἐστι καὶ χωριστὴ καὶ ἀφ’ ὅλων ἐξηρημένη τῶν ὁπωσοῦν ἡρμοσμένων, αὐτὸ τοῦτο μόνον ὃ λέγεται ἁρμονία οὖσα, ἡ δὲ ἐν τοῖς ἡρμοσμένοις ἄλλων ἐστὶ καὶ ἐν ἄλλοις ὑφέστηκε, καὶ πολυειδής ἐστι καὶ ὑπ’ ἄλλων κινεῖσθαι πέφυκε, μέση δὲ ἁμφοῖν ἐστιν ἡ ἁρμονία τῆς ψυχῆς· αὕτη γὰρ ἐστὶ τὸ πρῶτον ἡρμοσμένον, διὸ καὶ ἄλλοις μεταδίδωσι τῆς ἁρμονίας· τὸ γὰρ καὶ ἄλλῳ μεταδιδόναι τινὸς δυνάμενον ἢ αὐτὸ ἐστὶ τὸ εἶδος ἢ πρῶτως αὐτοῦ μετέσχηκεν. ὑφειμένη οὖν τῆς νοητῆς ἁρμονίας καὶ τῶν ἀριθμῶν ὑφεῖται τῶν νοητῶν, καὶ ὑπερέχουσα τῆς αἰσθητῆς ἁρμονίας ὑπερέχει καὶ τῶν αἰσθητῶν ἀριθμῶν. καὶ εἰ δεῖ περὶ ἑκατέρου τούτων συντόμως εἰπεῖν, τετραχῶς ἑκάτερον αὐτῶν ἐστιν· καὶ γὰρ ἀριθμὸς πρῶτιστος μὲν ὁ θεῖος, δεύτερος δὲ ὁ οὐσιώδης, καὶ τρίτος δὲ ὁ ψυχικός, ἔσχατος δὲ ὁ φυσικός, ὁ μὲν ἐνοειδὴς, ὁ δὲ ἄκίνητος, ὁ δὲ αὐτοκίνητος, ὁ δὲ ἑτεροκίνητος· καὶ ἡ ἁρμονία πρώτη μὲν ἡ ἐν θεοῖς, δευτέρα δὲ ἡ ἐν τοῖς ὄντως οὖσι, τρίτη δὲ ἡ ἐν ταῖς ψυχαῖς, ἔσχατη δὲ ἡ ἐν τοῖς ἡρμοσμένοις ὑπ’ ἄλλων. εἰ μὲν οὖν τῷ Πλάτωνι νῦν προκείμενον ἦν περὶ τῆς ἁρμονίας εἰπεῖν τῆς ψυχικῆς, εἶπεν\", \"corrections\": [\"llm\", \"scan-reading-review\"]}",
+   "index": 6557,
+   "locus": "proclus_timaeus_v2_0169.101",
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"cts\": \"urn:cts:greekLit:tlg4036.tlg010\", \"edition\": \"qwen36-proclus_timaeus_v2-singlecol\", \"locus\": \"proclus_timaeus_v2_0169.101\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"αἰσθησις γνωριστικαί τινές εἰσι δυνάμεις, βούλεται δὲ τὴν ἐν ταῖς οὐσίαις αὐτῶν, ἀλλ’ οὐ τὴν ἐν ταῖς δυνάμεσι παραδοῦναι μεσότητα. διὰ τί δὲ οὐκ εἶπεν αὐτὴν μέσην ἰδέας τε καὶ τῶν εἰδοπεποιημένων; ὅτι μὴ τὸ εἶδος αὐτῶν νῦν προὔκειτο διδάξαι ποῖόν ἐστιν, ἀλλὰ τὴν οὐσίαν· οὐκ ἔστι δὲ ταὐτὸν οὐσίαν λέγειν τινὸς καὶ εἴδους· τὸ γὰρ εἶδος τοιᾶνδε οὐσίαν παρίστησι. διὰ τί δὲ οὐκ ἔθετο μέσην αὐτὴν τῶν νοητῶν καὶ τῶν αἰσθητῶν ἀριθμῶν; διότι τὴν ἁρμονίαν ἐν τοῖς ἐφεξῆς ἀποδώσει λόγοις, καθ’ ἣν τὴν μεσότητα κατέχει τῶν τε χωριστῶν ἀριθμῶν καὶ τῆς ἁρμονίας τῆς χωριστῆς καὶ τῶν αἰσθητῶν ἀριθμῶν καὶ τῆς ἁρμονίας τῆς ἄχωρίστου τῶν ὑποκειμένων· οὔτε γὰρ ἡ αὐτοαρμονία ἐστιν ἡ ψυχὴ οὔτε ἡ ἐν τοῖς ἡρμοσμένοις κατὰ τὴν Πλάτωνος διάνοιαν, ἀλλ’ ἡ μὲν αὐτοαρμονία μονοειδὴς ἐστι καὶ χωριστὴ καὶ ἀφ’ ὅλων ἐξηρημένη τῶν ὁπωσοῦν ἡρμοσμένων, αὐτὸ τοῦτο μόνον ὃ λέγεται ἁρμονία οὖσα, ἡ δὲ ἐν τοῖς ἡρμοσμένοις ἄλλων ἐστὶ καὶ ἐν ἄλλοις ὑφέστηκε, καὶ πολυειδὴς ἐστι καὶ ὑπ’ ἄλλων κινεῖσθαι πέφυκε, μέση δὲ ἁμφοῖν ἐστιν ἡ ἁρμονία τῆς ψυχῆς· αὕτη γὰρ ἐστὶ τὸ πρῶτον ἡρμοσμένον, διὸ καὶ ἄλλοις μεταδίδωσι τῆς ἁρμονίας· τὸ γὰρ καὶ ἄλλῳ μεταδιδόναι τινὸς δυνάμενον ἢ αὐτὸ ἐστὶ τὸ εἶδος ἢ πρῶτως αὐτοῦ μετέσχηκεν. ὑφειμένη οὖν τῆς νοητῆς ἁρμονίας καὶ τῶν ἀριθμῶν ὑφεῖται τῶν νοητῶν, καὶ ὑπερέχουσα τῆς αἰσθητῆς ἁρμονίας ὑπερέχει καὶ τῶν αἰσθητῶν ἀριθμῶν. καὶ εἰ δεῖ περὶ ἑκατέρου τούτων συντόμως εἰπεῖν, τετραχῶς ἑκάτερον αὐτῶν ἐστιν· καὶ γὰρ ἀριθμὸς πρῶτιστος μὲν ὁ θεῖος, δεύτερος δὲ ὁ οὐσιώδης, καὶ τρίτος δὲ ὁ ψυχικός, ἔσχατος δὲ ὁ φυσικός, ὁ μὲν ἐνοειδὴς, ὁ δὲ ἄκίνητος, ὁ δὲ αὐτοκίνητος, ὁ δὲ ἑτεροκίνητος· καὶ ἡ ἁρμονία πρώτη μὲν ἡ ἐν θεοῖς, δευτέρα δὲ ἡ ἐν τοῖς ὄντως οὖσι, τρίτη δὲ ἡ ἐν ταῖς ψυχαῖς, ἔσχατη δὲ ἡ ἐν τοῖς ἡρμοσμένοις ὑπ’ ἄλλων. εἰ μὲν οὖν τῷ Πλάτωνι νῦν προκείμενον ἦν περὶ τῆς ἁρμονίας εἰπεῖν τῆς ψυχικῆς, εἶπεν\", \"corrections\": [\"llm\"]}"
+  },
+  {
+   "corrected_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"cts\": \"urn:cts:greekLit:tlg4036.tlg010\", \"edition\": \"qwen36-proclus_timaeus_v2-singlecol\", \"locus\": \"proclus_timaeus_v2_0172.101\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"πλήθη τὰ ἐν τῇ ψυχῇ δηλοῦσιν αἱ μοῖραι, διάκρισιν συνεισ-άγουσαι τῆς μιᾶς οὐσίας, αἱ δὲ συναγωγοὶ τῶν ἁρμονικῶν λόγων δυνάμεις τὰς κατ’ οὐσίαν αὐτῶν συνδέσεις. καὶ εἰ με δεῖ τοῦμόν φάναι, διὰ τούτων γίνεται δῆλον, ὅπως ἡ οὐσία τῆς ψυχῆς μέση τῆς τε ἄμεροῦς ἐστὶ καὶ τῆς με-ριστῆς· οὔτε γὰρ μία ἐστὶν ὡς ἡ τοῦ νοῦ· μία γὰρ ἐν ἐκείνῳ οὐσία, μία ζωή, μία νόησις, καθόσον εἷς ἐστι νοῦς· οὔτε εἰς ἄπειρον διαιρετή, καθάπερ ἡ τῆς μεριστῆς περὶ τοῖς σώμασιν· ἄλλου γὰρ αὕτη οὖσα συνδιαιρεῖται τοῖς τοῦ ἐν ᾧ ἐστι πλήθεσιν, ἀπειρουμένη καὶ αὐτὴ μετ’ ἐκείνων· ἡ δὲ τῆς ψυχῆς οὐ μία μὲν διὰ τὰ πλήθη τῶν μερῶν, ὡρισμένη δὲ κατ’ ἀριθμόν· ἣν γὰρ ὑπέστησε μίαν μοῖραν ὁ Θεός, μίαν δεῖ μένειν ἀδιαίρετον, καὶ τὸ ὅλον πλήθος τῶν μορίων ἐκ τοιαύτης ἀρξάμενον τὴν ἀπειρίαν ἀναίνεσθαι τῶν διαιρέσεων. ὥστε καὶ μία ἡ οὐσία τῆς ψυχῆς καὶ οὐ μία μέν, ἐν ὅροις δὲ ὑφεστῶσα κατ’ ἀριθμὸν ὡρισμένοις καὶ ἐστώσιν, ἵνα καὶ ταύτῃ δεικνύηται ἀριθμὸς οὖσα ἡ ψυχή, τὴν οἷον δίζαν τῶν ἑαυτῆς μερῶν ἀδιαίρετον ἔχουσα καὶ ὄντως μίαν. εἰ δὲ ταῦτα ἀληθῆ, δῆλον ὅτι ὅσος ἂν ὁ ἀριθμὸς ληφθῇ τῶν μοιρῶν εἰς ταὐτὸν συλλογισθείς, τοσοῦτον ἔσται καὶ τῶν μονάδων τὸ πλήθος, ἐξ ὧν ἡ ψυχή· καὶ ἔσται ἐκάστη τῶν μονάδων οὔτε μαθηματική (ἄνούσιοι γὰρ αἱ τοιαῦται μονάδες) οὔτε φυσική (ἐν ὑποκειμένοις γὰρ αἱ τοι-αῦται μονάδες), ἀλλὰ οὐσία μὲν αὐτὴ καθ’ ἑαυτὴν οὖσα ἄσωματος, οὖσα δὲ ἐκ τῶν μέσων γενῶν, δι’ ἃ οὐδὲ αὐτὴ ἓν ἀπλῶς, ἀλλὰ μετέχουσα τινος ἑνός, ἔτι δὲ ἀδιαίρετος εἰς ὅμοια καὶ ταύτῃ τοῦ ἐν σώμασιν ἑνὸς διαφέρουσα, ὁ διαι-ρεῖται εἰς ὅμοια ἐπ’ ἄπειρον. εἰ δὲ μονὰς ἐκάστη τοιαύτη καὶ ὁ σύμπας αὐτῆς ἀριθμὸς ἐκ μονάδων ἔσται τοιούτων οὐσιωδῶν, ὧν ἐκάστη ἀδιαίρετος εἰς ἄλλας μονάδας, καὶ διὰ\", \"corrections\": [\"scan-reading-review\"]}",
+   "index": 6567,
+   "locus": "proclus_timaeus_v2_0172.101",
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"cts\": \"urn:cts:greekLit:tlg4036.tlg010\", \"edition\": \"qwen36-proclus_timaeus_v2-singlecol\", \"locus\": \"proclus_timaeus_v2_0172.101\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"πλήθη τὰ ἐν τῇ ψυχῇ δηλοῦσιν αἱ μοῖραι, διάκρισιν συνεισ-άγουσαι τῆς μιᾶς οὐσίας, αἱ δὲ συναγωγοὶ τῶν ἁρμονικῶν λόγων δυνάμεις τὰς κατ’ οὐσίαν αὐτῶν συνδέσεις. καὶ εἰ με δεῖ τοῦμόν φάναι, διὰ τούτων γίνεται δῆλον, ὅπως ἡ οὐσία τῆς ψυχῆς μέση τῆς τε ἄμεροῦς ἐστὶ καὶ τῆς με-ριστῆς· οὔτε γὰρ μία ἐστὶν ὡς ἡ τοῦ νοῦ· μία γὰρ ἐν ἐκείνῳ οὐσία, μία ζωή, μία νόησις, καθόσον εἷς ἐστι νοῦς· οὔτε εἰς ἄπειρον διαιρετή, καθάπερ ἡ τῆς μεριστῆς περὶ τοῖς σώμασιν· ἄλλου γὰρ αὕτη οὖσα συνδιαιρεῖται τοῖς τοῦ ἐν ᾧ ἐστι πλήθεσιν, ἀπειρουμένη καὶ αὐτὴ μετ’ ἐκείνων· ἡ δὲ τῆς ψυχῆς οὐ μία μὲν διὰ τὰ πλήθη τῶν μερῶν, ὡρισμένη δὲ κατ’ ἀριθμόν· ἣν γὰρ ὑπέστησε μίαν μοῖραν ὁ Θεός, μίαν δεῖ μένειν ἀδιαίρετον, καὶ τὸ ὅλον πλήθος τῶν μορίων ἐκ τοιαύτης ἀρξάμενον τὴν ἀπειρίαν ἀναίνεσθαι τῶν διαιρέσεων. ὥστε καὶ μία ἡ οὐσία τῆς ψυχῆς καὶ οὐ μία μέν, ἐν ὅροις δὲ ὑφεστῶσα κατ’ ἀριθμὸν ὡρισμένοις καὶ ἐστώσιν, ἵνα καὶ ταύτῃ δεικνύηται ἀριθμὸς οὖσα ἡ ψυχή, τὴν οἷον δίζαν τῶν ἑαυτῆς μερῶν ἀδιαίρετον ἔχουσα καὶ ὄντως μίαν. εἰ δὲ ταῦτα ἀληθῆ, δῆλον ὅτι ὅσος ἂν ὁ ἀριθμὸς ληφθῇ τῶν μοιρῶν εἰς ταὐτὸν συλλογισθείς, τοσοῦτον ἔσται καὶ τῶν μονάδων τὸ πλήθος, ἐξ ὧν ἡ ψυχή· καὶ ἔσται ἐκάστη τῶν μονάδων οὔτε μαθηματική (ἄνούσιοι γὰρ αἱ τοιαῦται μονάδες) οὔτε φυσική (ἐν ὑποκειμένοις γὰρ αἱ τοι-αῦται μονάδες), ἀλλὰ οὐσία μὲν αὐτὴ καθ’ ἑαυτὴν οὖσα ἄσωματος, οὖσα δὲ ἐκ τῶν μέσων γενῶν, δι’ ἃ οὐδὲ αὐτὴ ἐν ἀπλῶς, ἀλλὰ μετέχουσα τινος ἑνός, ἔτι δὲ ἀδιαίρετος εἰς ὅμοια καὶ ταύτῃ τοῦ ἐν σώμασιν ἑνὸς διαφέρουσα, ὁ διαι-ρεῖται εἰς ὅμοια ἐπ’ ἄπειρον. εἰ δὲ μονὰς ἐκάστη τοιαύτη καὶ ὁ σύμπας αὐτῆς ἀριθμὸς ἐκ μονάδων ἔσται τοιούτων οὐσιωδῶν, ὧν ἐκάστη ἀδιαίρετος εἰς ἄλλας μονάδας, καὶ διὰ\"}"
+  },
+  {
+   "corrected_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2-fullpage\", \"locus\": \"proclus_timaeus_v2_0247.2\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"κινούμενοι, κατ’ οὐσίαν μὲν ἀκίνητοι, κατ’ ἐνέργειαν δὲ ζωικὴν κινούμενοι, μᾶλλον δὲ ὁμοῦ τὸ συναμφότερον ἔχοντες· αὐτοκίνητοι γάρ εἰσι· τὸ δὲ αὐτοκίνητον ὁμοῦ κινεῖται καὶ ἀκίνητόν ἐστιν· ἑαυτὸ γὰρ κινεῖ· τὸ δὲ κινεῖν ἀκίνητον δυνάμεώς ἐστι. πάσας ἄρα τὰς ἐπιστήμας οὐσιωδῶς ἡ ψυχὴ προεῖληφε· τὴν μὲν γεωμετρίαν κατὰ τὴν ὁλότητα, κατὰ τὸ σχῆμα, κατὰ τὰς γραμμὰς· τὴν δὲ ἀριθμητικὴν κατὰ τὸ πλῆθος καὶ τὰς οὐσιώδεις ἐν αὐτῇ μονάδας, ὡς ἐδείξαμεν ἐμπροσθεν· τὴν δὲ ἁρμονικὴν κατὰ τοὺς λόγους τῶν ἀριθμῶν· τὴν δὲ σφαιρικὴν κατὰ τὰς διττὰς περιφοράς· καὶ ὡς ἀληθῶς σύνδεσμος τῶν μαθημάτων οὗτός ἐστιν, οὐσιώδης, αὐτοκίνητος, νοερὸς, ἡνωμένος, ἀμόρφως καὶ καθαρώς τὰ πάντα περιέχων, ἀσχηματίστως μὲν τὰ σχήματα, ἡνωμένως δὲ τὰ διωρισμένα, ἀδιαστάτως δὲ τὰ διαστατά· ταῦτα γὰρ προσῆκει τῇ οὐσίᾳ τῆς ψυχῆς καὶ δεῖ πάντα ἐν αὐτῇ τοῦτον τὸν τρόπον θεωρεῖν. καὶ μὴν καὶ ἐκεῖνο λαμβάνειν ἐκ τῶν κειμένων δεῖ· τὸ πάντα τὰ δεύτερα τοῖς πρὸ αὐτῶν ἀναλογεῖν καὶ πανταχοῦ προηγεῖσθαι τοῦ πλήθους τὸ ἕν· ὡς γὰρ ἡ τῆς ὑπάρξεως θεωρία τὴν ἀρχὴν ἀπὸ τῆς οὐσίας ἐποιεῖτο καὶ ἡ τῆς ἁρμονίας τὴν ἀρχὴν ἀπὸ τῆς μιᾶς μοίρας, οὕτω καὶ ἡ περὶ τοῦ σχήματος διδασκαλία τὸ ἕν μήκος προτίθησι τοῖν δυοῖν, καὶ ὡς ἀπὸ τῆς οὐσίας ταυτότης καὶ ἑτερότης, οὕτως ἀπὸ μονάδος τριπλάσιος καὶ διπλάσιος λόγος, ἀπὸ τοῦ ἑνὸς μήκους ὁ τε ταυτοῦ κύκλος καὶ ὁ θάτερος, καὶ ὡς τὰ ἡγοῦμενα πρὸς τὰ ἡγοῦμενα, οὕτω τὰ ἐπομένα πρὸς τὰ ἐπόμενα, καὶ πάντα ἀλλήλοις ὁμόλογα, ἡ οὐσία, ἡ ἁρμονία, τὸ εἶδος, καὶ πανταχοῦ μὲν πάντα διὰ τὸ ὁμόχρουν καὶ ὁμοιομερὲς τῆς ψυχικῆς ζωῆς, μᾶλλον μὴν ἐν  τῷ ταυτοῦ κύκλῳ τὸ ταὐτὸν καὶ τὸ τριπλάσιον, ἐν δὲ τῷ θάτερῳ τὸ θάτερον καὶ τὸ διπλάσιον, καὶ οἱ λόγοι πανταχοῦ μὲν πάντες, ἀλλὰ τρόπον ἕτερον ἐν τε τοῖς πρωτίστοις καὶ ἐν τοῖς δευτέροις, οὗ μὲν νοερῶς καὶ ὀλικῶς\", \"corrections\": [\"scan-reading-review\"]}",
+   "index": 7033,
+   "locus": "proclus_timaeus_v2_0247.2",
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2-fullpage\", \"locus\": \"proclus_timaeus_v2_0247.2\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"κινούμενοι, κατ’ οὐσίαν μὲν ἀκίνητοι, κατ’ ἐνέργειαν δὲ ζωικὴν κινούμενοι, μᾶλλον δὲ ὁμοῦ τὸ συναμφότερον ἔχοντες· αὐτοκίνητοι γάρ εἰσι· τὸ δὲ αὐτοκίνητον ὁμοῦ κινεῖται καὶ ἀκίνητόν ἐστιν· ἑαυτὸ γὰρ κινεῖ· τὸ δὲ κινεῖν ἀκίνητον δυνάμεώς ἐστι. πάσας ἄρα τὰς ἐπιστήμας οὐσιωδῶς ἡ ψυχὴ προεῖληφε· τὴν μὲν γεωμετρίαν κατὰ τὴν ὁλότητα, κατὰ τὸ σχῆμα, κατὰ τὰς γραμμὰς· τὴν δὲ ἀριθμητικὴν κατὰ τὸ πλῆθος καὶ τὰς οὐσιώδεις ἐν αὐτῇ μονάδας, ὡς ἐδείξαμεν ἐμπροσθεν· τὴν δὲ ἁρμονικὴν κατὰ τοὺς λόγους τῶν ἀριθμῶν· τὴν δὲ σφαιρικὴν κατὰ τὰς διττὰς περιφοράς· καὶ ὡς ἀληθῶς σύνδεσμος τῶν μαθημάτων οὗτός ἐστιν, οὐσιώδης, αὐτοκίνητος, νοερὸς, ἡνωμένος, ἀμόρφως καὶ καθαρώς τὰ πάντα περιέχων, ἀσχηματίστως μὲν τὰ σχήματα, ἡνωμένως δὲ τὰ διωρισμένα, ἀδιαστάτως δὲ τὰ διαστατά· ταῦτα γὰρ προσῆκει τῇ οὐσίᾳ τῆς ψυχῆς καὶ δεῖ πάντα ἐν αὐτῇ τοῦτον τὸν τρόπον θεωρεῖν. καὶ μὴν καὶ ἐκεῖνο λαμβάνειν ἐκ τῶν κειμένων δεῖ· τὸ πάντα τὰ δεύτερα τοῖς πρὸ αὐτῶν ἀναλογεῖν καὶ πανταχοῦ προηγεῖσθαι τοῦ πλήθους τὸ ἕν· ὡς γὰρ ἡ τῆς ὑπάρξεως θεωρία τὴν ἀρχὴν ἀπὸ τῆς οὐσίας ἐποιεῖτο καὶ ἡ τῆς ἁρμονίας τὴν ἀρχὴν ἀπὸ τῆς μιᾶς μοίρας, οὕτω καὶ ἡ περὶ τοῦ σχήματος διδασκαλία τὸ ἕν μήκος προτίθησι τοῖν δυοῖν, καὶ ὡς ἀπὸ τῆς οὐσίας ταυτότης καὶ ἑτερότης, οὕτως ἀπὸ μονάδος τριπλάσιος καὶ διπλάσιος λόγος, ἀπὸ τοῦ ἑνὸς μήκους ὁ τε ταυτοῦ κύκλος καὶ ὁ θάτερος, καὶ ὡς τὰ ἡγοῦμενα πρὸς τὰ ἡγοῦμενα, οὕτω τὰ ἐπομένα πρὸς τὰ ἐπόμενα, καὶ πάντα ἀλλήλοις ὁμόλογα, ἡ οὐσία, ἡ ἁρμονία, τὸ εἶδος, καὶ πανταχοῦ μὲν πάντα διὰ τὸ ὁμόχρουν καὶ ὁμοιομερὲς τῆς ψυχικῆς ζωῆς, μᾶλλον μὴν ἐν  τῷ ταυτοῦ κύκλῳ τὸ ταυτὸν καὶ τὸ τριπλάσιον, ἐν δὲ τῷ θάτερῳ τὸ θάτερον καὶ τὸ διπλάσιον, καὶ οἱ λόγοι πανταχοῦ μὲν πάντες, ἀλλὰ τρόπον ἕτερον ἐν τε τοῖς πρωτίστοις καὶ ἐν τοῖς δευτέροις, οὗ μὲν νοερῶς καὶ ὀλικῶς\"}"
+  },
+  {
+   "corrected_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"cts\": \"urn:cts:greekLit:tlg4036.tlg010\", \"edition\": \"qwen36-proclus_timaeus_v2-singlecol\", \"locus\": \"proclus_timaeus_v2_0301.102\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"Ἐπειδὴ πάντα ὅσα τῷ σώματι πρότερον, ταῦτα καὶ τῇ ψυχῇ δέδωκεν ὕστερον, τὴν οὐσίαν, τὴν ἁρμονίαν, τὸ σχῆμα, τὰς δυνάμεις, τὴν κίνησιν, καὶ συνῆψεν ἀμφότερα πρὸς ἑνὸς ζῷου συμπλήρωσιν, ἵνα μὴ σαυτὸν λάθῃς ὑπονοήσας τὴν ὁμοίαν ἀξίαν εἶναι τοῦ τε σώματος καὶ τῆς ψυχῆς ταῖς ὁμωνυμίαις ἠπατημένος, τῆς διαφορᾶς αὐτῶν ὑπομυνησκεῖ συντόμως ὁ Πλάτων καὶ οὐ παρέργως ἐμβέβληκε τὸν λόγον τοῦτον, ὅτι τὸ μὲν σῶμα ὁρατὸν ἐστιν, ἡ δὲ ψυχὴ ἀόρατος, καὶ τὸ μὲν σῶμα δείκνυσιν ὅν δοξαστόν, εἴπερ αἰσθητὸν ἐστι καὶ γενητόν, τὴν δὲ ψυχὴν ἀγέννητον μὲν ὡς πρὸς τὸ σῶμα, γενητὸν δὲ ὡς πρὸς τὸν νοῦν· ἐστὶ γὰρ καὶ τῶν ἀεὶ ὄντων ἅμα καὶ τῶν γενομένων, ἔσχατη δὲ τῶν ἀεὶ ὄντων· ἤδη γὰρ ἐν αὐτῇ χώραν ἔσχεν ὁ χρόνος. καὶ τὸ μὲν πρῶτως ἀεὶ ὂν ἀμφοτέρως ἐστὶν αἰώνιον, κατὰ τε τὴν οὐσίαν καὶ τὴν ἐνέργειαν (οὐδὲ γὰρ ἄλλην ἔχει τὴν ἐνέργειαν παρὰ τὴν οὐσίαν), τὸ δὲ γενητὸν ἀμφοτέρως ἐστὶ γενητόν, ἀεὶ τε γιγνόμενον καὶ ἀεὶ ἐνεργοῦν ὡς ἐν γενέσει ὂν κατὰ χρόνον. ἡ ψυχὴ δὲ ἐστὶ μὲν πῆ αἰῶνος μετέχουσα, πῆ δὲ καὶ γενέσεως, ἐνεργεῖ δὲ χρονικῶς. καὶ τὰ μὲν ἄκρα μοναχῶς ἀεί, τὸ μὲν αἰωνίως, τὸ δὲ κατὰ χρόνον, τὸ δὲ μέσον διχῶς, ἅτε ἀμφιπρόσωπον ὂν καὶ ταύτῃ καὶ ἀμφίστομον, οὐ μόνον κατὰ τὸ μεριστὸν καὶ ἀμέριστον καὶ κατὰ τοὺς δύο κύκλους, ἀλλὰ καὶ κατὰ τὸ ἀεὶ ὂν καὶ γενητόν. διὸ καὶ τῶν ἀεὶ ὄντων καὶ ἀρίστη τῶν γεννηθέντων ὑπὸ τοῦ ἀρίστου γενομένη. καὶ ὁρᾷς πάλιν τὸ πρὸς τὸ σῶμα διάφορον αὐτῆς· τὸ μὲν γὰρ κάλλιστον τῶν γεγονότων ἐπεκάλεσε πρότερον, τὴν δὲ ἀρίστην τῶν γενομένων νῦν· κοινὸν δὲ ἀμφοτέρων τὸ ὑπὸ τοῦ ἀρίστου γεγενηέναι. ἀλλ’ ἡ μὲν ὡς ἔγγιον τοῦ ποιήσαντος ἀρίστη καὶ αὐτὴ ἐστι, τὸ δὲ ὡς πορρωτέρω κάλλιστον μὲν, οὐκ ἄριστον δέ· δεύτερον γὰρ τοῦ\", \"corrections\": [\"scan-reading-review\"]}",
+   "index": 7369,
+   "locus": "proclus_timaeus_v2_0301.102",
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"cts\": \"urn:cts:greekLit:tlg4036.tlg010\", \"edition\": \"qwen36-proclus_timaeus_v2-singlecol\", \"locus\": \"proclus_timaeus_v2_0301.102\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"Ἐπειδὴ πάντα ὅσα τῷ σώματι πρότερον, ταῦτα καὶ τῇ ψυχῇ δέδωκεν ὕστερον, τὴν οὐσίαν, τὴν ἁρμονίαν, τὸ σχῆμα, τὰς δυνάμεις, τὴν κίνησιν, καὶ συνῆψεν ἀμφότερα πρὸς ἑνὸς ζῷου συμπλήρωσιν, ἵνα μὴ σαυτὸν λάθῃς ὑπονοήσας τὴν ὁμοίαν ἀξίαν εἶναι τοῦ τε σώματος καὶ τῆς ψυχῆς ταῖς ὁμωνυμίαις ἠπατημένος, τῆς διαφορᾶς αὐτῶν ὑπομυνησκεῖ συντόμως ὁ Πλάτων καὶ οὐ παρέργως ἐμβέβληκε τὸν λόγον τοῦτον, ὅτι τὸ μὲν σῶμα ὁρατὸν ἐστιν, ἡ δὲ ψυχὴ ἀόρατος, καὶ τὸ μὲν σῶμα δείκνυσιν ὅν δοξαστόν, εἴπερ αἰσθητὸν ἐστι καὶ γενητόν, τὴν δὲ ψυχὴν ἀγέννητον μὲν ὡς πρὸς τὸ σῶμα, γενητὸν δὲ ὡς πρὸς τὸν νοῦν· ἐστὶ γὰρ καὶ τῶν ἀεὶ ὄντων ἅμα καὶ τῶν γενομένων, ἔσχατη δὲ τῶν ἀεὶ ὄντων· ἤδη γὰρ ἐν αὐτῇ χώραν ἔσχεν ὁ χρόνος. καὶ τὸ μὲν πρῶτως ἀεὶ ὂν ἀμφοτέρως ἐστὶν αἰώνιον, κατὰ τε τὴν οὐσίαν καὶ τὴν ἐνέργειαν (οὐδὲ γὰρ ἄλλην ἔχει τὴν ἐνέργειαν παρὰ τὴν οὐσίαν), τὸ δὲ γενητὸν ἀμφοτέρως ἐστὶ γενητόν, ἀεὶ τε γιγνόμενον καὶ ἀεὶ ἐνεργοῦν ὡς ἐν γενέσει ὂν κατὰ χρόνον. ἡ ψυχὴ δὲ ἐστὶ μὲν πῆ αἰῶνος μετέχουσα, πῆ δὲ καὶ γενέσεως, ἐνεργεῖ δὲ χρονικῶς. καὶ τὰ μὲν ἄκρα μοναχῶς ἀεὶ, τὸ μὲν αἰωνίως, τὸ δὲ κατὰ χρόνον, τὸ δὲ μέσον διχῶς, ἅτε ἀμφιπρόσωπον ὂν καὶ ταύτῃ καὶ ἀμφίστομον, οὐ μόνον κατὰ τὸ μεριστὸν καὶ ἀμέριστον καὶ κατὰ τοὺς δύο κύκλους, ἀλλὰ καὶ κατὰ τὸ ἀεὶ ὂν καὶ γενητόν. διὸ καὶ τῶν ἀεὶ ὄντων καὶ ἀρίστη τῶν γεννηθέντων ὑπὸ τοῦ ἀρίστου γενομένη. καὶ ὁρᾷς πάλιν τὸ πρὸς τὸ σῶμα διάφορον αὐτῆς· τὸ μὲν γὰρ κάλλιστον τῶν γεγονότων ἐπεκάλεσε πρότερον, τὴν δὲ ἀρίστην τῶν γενομένων νῦν· κοινὸν δὲ ἀμφοτέρων τὸ ὑπὸ τοῦ ἀρίστου γεγενηέναι. ἀλλ’ ἡ μὲν ὡς ἔγγιον τοῦ ποιήσαντος ἀρίστη καὶ αὐτὴ ἐστι, τὸ δὲ ὡς πορρωτέρω κάλλιστον μὲν, οὐκ ἄριστον δέ· δεύτερον γὰρ τοῦ\"}"
+  },
+  {
+   "corrected_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"cts\": \"urn:cts:greekLit:tlg4036.tlg010\", \"edition\": \"qwen36-proclus_timaeus_v2-singlecol\", \"locus\": \"proclus_timaeus_v2_0313.101\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"πρὸς ἕκαστον καὶ τῶν ὄντων ἕκαστον πρὸς ἕκαστον πῶς ἔχει κατὰ τὸ εἶναι ἢ κατὰ τὸ ποιεῖν ἢ κατὰ τὸ πάσχειν μάλιστα· ἄλλο γὰρ ὑπ’ ἄλλου πάσχει μᾶλλον, καὶ ἄλλο εἰς ἄλλο ποιεῖ μᾶλλον καὶ τῶν ὄντων καὶ τῶν γιγνομένων. ἃ δὴ πάντα ἡ ψυχὴ λέγει νοοῦσα τὰ μὲν διὰ τοῦ ταύτου κύκλου, τὰ δὲ διὰ τοῦ ἑτέρου· πάντα γὰρ καὶ τὰ αἰσθητὰ προ-είληφε καὶ τὰς ποιήσεις αὐτῶν καὶ τὰς πείσεις· ἐπεὶ γὰρ ἕν ἐστι ζῷον τὸ πᾶν, ἑαυτῷ συμπαθὲς ἐστιν, ὥστε τὰ γιγνό-μενα πάντα μέρη τῆς τοῦ παντὸς ἐστι ζωῆς, ὥσπερ δράμα-τος ἑνός, οἷον εἰ τις τραγωδίας ποιητὴς δράμα ποιήσας, ἐν ᾧ καὶ θεῶν ἐπιφοιτήσεις καὴ ἡρώων φωνὰς καὶ ἄλλων προσώπων *** ἔφηκε τοῖς βουλομένοις τῶν ὑποκριτῶν ἢ τῶν ἡρωϊκῶν προστῆναι ῥήσεων ἢ ἄλλων τινῶν, αὐτὸς ὁ πάντων τῶν λεγομένων περιέχων τὴν μίαν αἰτίαν, τοιούτον δεῖ νοεῖν καὶ ἐπὶ τῆς ὅλης ψυχῆς, ὅτι δὴ πᾶσαν ὑποστήσασα τὴν τοῦ κόσμου ζωὴν μίαν οὖσαν καὶ ποικίλην, οἷον ζῷον πολυ-κέφαλον κατὰ πάσας φθεγγόμενον τὰς κεφαλὰς καὶ πῆ μὲν Ἑλληνικήν, πῆ δὲ βάρβαρον φωνὴν ἀφιέν, πάντων περιέχει τῶν γιγνομένων τὰς αἰτίας, τὰ μὲν καθ’ ἕκαστα τοῖς καθό-λου, τὰ δὲ συμβεβηκότα ταῖς οὐσίαις, τὰ δὲ μέρη τοῖς ὅλοις γιγνώσκουσα, πάντα δὲ κατὰ τὸ ἕν αὐτῇ θεῖον ἀπλῶς· θεὸς γὰρ ἢ θεὸς καὶ τὰ μερικὰ γιγνώσκει καὶ τὰ παρὰ φύσιν καὶ πάντα ἀπλῶς, κἂν αὐτὴν εἴπης τὴν ὅλην· πᾶν γὰρ ὅ,τι περ ἂν λάβῃς, ἕν ἐστι καθ’ ἕκ τοῦ ἑνός. θεῖα οὖν ἡ πάντων ἀπλῶς καὶ αὐτόθεν γνώσις.\", \"corrections\": [\"scan-reading-review\"]}",
+   "index": 7409,
+   "locus": "proclus_timaeus_v2_0313.101",
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"cts\": \"urn:cts:greekLit:tlg4036.tlg010\", \"edition\": \"qwen36-proclus_timaeus_v2-singlecol\", \"locus\": \"proclus_timaeus_v2_0313.101\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"πρὸς ἕκαστον καὶ τῶν ὄντων ἕκαστον πρὸς ἕκαστον πῶς ἔχει κατὰ τὸ εἶναι ἢ κατὰ τὸ ποιεῖν ἢ κατὰ τὸ πάσχειν μάλιστα· ἄλλο γὰρ ὑπ’ ἄλλου πάσχει μᾶλλον, καὶ ἄλλο εἰς ἄλλο ποιεῖ μᾶλλον καὶ τῶν ὄντων καὶ τῶν γιγνομένων. ἃ δὴ πάντα ἡ ψυχὴ λέγει νοοῦσα τὰ μὲν διὰ τοῦ ταύτου κύκλου, τὰ δὲ διὰ τοῦ ἑτέρου· πάντα γὰρ καὶ τὰ αἰσθητὰ προ-εἴληφε καὶ τὰς ποιήσεις αὐτῶν καὶ τὰς πείσεις· ἐπεὶ γὰρ ἕν ἐστι ζῷον τὸ πᾶν, ἑαυτῷ συμπαθὲς ἐστιν, ὥστε τὰ γιγνό-μενα πάντα μέρη τῆς τοῦ παντὸς ἐστι ζωῆς, ὥσπερ δράμα-τος ἑνός, οἷον εἰ τις τραγωδίας ποιητὴς δράμα ποιήσας, ἐν ᾧ καὶ θεῶν ἐπιφοιτήσεις καὴ ἡρώων φωνὰς καὶ ἄλλων προσώπων *** ἔφηκε τοῖς βουλομένοις τῶν ὑποκριτῶν ἢ τῶν ἡρωϊκῶν προστῆναι ῥήσεων ἢ ἄλλων τινῶν, αὐτὸς ὁ πάντων τῶν λεγομένων περιέχων τὴν μίαν αἰτίαν, τοιούτον δεῖ νοεῖν καὶ ἐπὶ τῆς ὅλης ψυχῆς, ὅτι δὴ πᾶσαν ὑποστήσασα τὴν τοῦ κόσμου ζωὴν μίαν οὖσαν καὶ ποικίλην, οἷον ζῷον πολυ-κέφαλον κατὰ πάσας φθεγγόμενον τὰς κεφαλὰς καὶ πῆ μὲν Ἑλληνικήν, πῆ δὲ βάρβαρον φωνὴν ἀφιέν, πάντων περιέχει τῶν γιγνομένων τὰς αἰτίας, τὰ μὲν καθ’ ἕκαστα τοῖς καθό-λου, τὰ δὲ συμβεβηκότα ταῖς οὐσίαις, τὰ δὲ μέρη τοῖς ὅλοις γιγνώσκουσα, πάντα δὲ κατὰ τὸ ἕν αὐτῇ θεῖον ἀπλῶς· θεὸς γὰρ ἢ θεὸς καὶ τὰ μερικὰ γιγνώσκει καὶ τὰ παρὰ φύσιν καὶ πάντα ἀπλῶς, κἂν αὐτὴν εἴπης τὴν ὅλην· πᾶν γὰρ ὅ,τι περ ἂν λάβῃς, ἕν ἐστι καθ’ ἕκ τοῦ ἑνός. θεῖα οὖν ἡ πάντων ἀπλῶς καὶ αὐτόθεν γνώσις.\"}"
+  },
+  {
+   "corrected_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"cts\": \"urn:cts:greekLit:tlg4036.tlg010\", \"edition\": \"qwen36-proclus_timaeus_v2-singlecol\", \"locus\": \"proclus_timaeus_v2_0315.101\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"οὕτω γὰρ καὶ ὁ ψυχικὸς λόγος ἐν τῇ ψυχῇ φερόμενος, ὡς καὶ ἑαυτὸν καὶ ἐκείνην πᾶσαν κινεῖν, περὶ τε τὴν ἑτερότητα καὶ τὴν ταυτότητα, τὰς τε νοητὰς καὶ τὰς αἰσθητάς, ποτὲ μὲν δόξας καὶ πίστεως ἀποτελεῖ, ποτὲ δὲ νοῦν καὶ ἐπιστήμην, γιγνόμενος μὲν ἀληθὴς καὶ οὐκ ὢν, καθάπερ αὐτὸς ὁ νοῦς (ἐκεῖνος γὰρ ἦν ὡς ἀληθής), κατὰ ταὐτὸν δὲ ἀληθής, ἢ ὡς ἅμα γιγνώσκων ἅμφω, τὰ τε ὄντα καὶ τὰ γιγνόμενα, ἢ ὡς ἀεὶ τοιοῦτος ὢν καὶ οὐ ποτέ, καθάπερ ὁ τῶν μερικῶν ψυχῶν λόγος· οὗτος γὰρ οὐκ ἀεὶ ὡσαύτως ἀληθής, πλάνης καὶ ἀγνοίας ἀναπιμπλάμενος κατὰ τὴν γένεσιν· ἢ γιγνόμενος μὲν ἀληθής, ὡς μεταβατικὸς ἐν ταῖς γνώσεσι ταῖς διτταῖς, κατὰ ταὐτὸν δὲ ἀληθής, ὡς ὅλον ἀεὶ τὸ εἶδος περιλαμβάνων ἕκαστον γνωστοῦ καὶ μὴ κατὰ τὸν ἡμέτερον λόγον ἀνελίττων καὶ τῶν εἰδῶν ἕκαστον, ἀλλὰ πᾶν ὅπερ ὁρᾷ, θεώμενος ἅμα ὅλον· ἡμεῖς γὰρ ἄλλῳ καὶ ἄλλῳ τοῦ αὐτοῦ προσπίπτοντες οὐ κατὰ ταὐτὸν ὁρῶμεν, ἀλλὰ κατὰ μέρος ἕκαστον· ἢ καὶ κατὰ ταὐτὸν περὶ τε τὸ ἕτερον καὶ περὶ τὸ ταὐτόν, ἀπλῶς περὶ τὸ νοητὸν καὶ περὶ τὸ αἰσθητὸν ὡσαύτως ἀληθὴς γιγνόμενος, ὡς ἅμα ἅμφω γιγνώσκων, ἢ ταὐτὸν καὶ ἢ ἕτερον, ὅπως ὁρᾷ καὶ λέγει ἕτερον ἐκ ἑτέρου τὴν πρόοδον ἔχειν. τὸ οὖν κατὰ ταὐτὸν εἶναι δηλωτικὸν τοῦ κατὰ μίαν ἐπίβολην ἀμφοτέρων εἶναι τὸν λόγον τοῦτον γνωριστικόν, τοῦ τε ὡς ἕτερου καὶ τοῦ ὡς ταυτοῦ· τούτων γὰρ ἔχων ὁμοῦ τὴν μεταβατικὴν γνώσιν γιγνόμενός ἐστιν ἀληθὴς οὗτος ὁ λόγος, οὗ ἢ μὲν ἐνέργεια τὸ λέγειν * * * καὶ τοῦ ἐν τῷ αἰσθητῷ μέντοι ὄντος ταυτοῦ καὶ ἑτέρου· τούτου γὰρ ἔργον ἐστὶν ἰδεῖν καὶ ὅτῳ τὰ νοητὰ διέστηκε τῶν αἰσθητῶν· δεῖ γὰρ ἐν τι εἶναι τὸ γνωστικὸν ἀμφοῖν, ἵνα λέγῃ τὰ μὲν ἄλλα, τὰ δὲ ἄλλα εἶναι τὰ νοητὰ τῶν αἰσθητῶν. ἐν δὲ τῷ ὑπ’ αὐτοῦ κινουμένῳ φερόμενός ἐστιν ὡς προϊὼν εἰς τοὺς διττοὺς κύκλους καὶ κινῶν ἑαυτὸν τε καὶ ἐκείνους· ἢ γὰρ φορὰ τὴν πρό-\", \"corrections\": [\"scan-reading-review\"]}",
+   "index": 7416,
+   "locus": "proclus_timaeus_v2_0315.101",
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"cts\": \"urn:cts:greekLit:tlg4036.tlg010\", \"edition\": \"qwen36-proclus_timaeus_v2-singlecol\", \"locus\": \"proclus_timaeus_v2_0315.101\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"οὕτω γὰρ καὶ ὁ ψυχικὸς λόγος ἐν τῇ ψυχῇ φερόμενος, ὡς καὶ ἑαυτὸν καὶ ἐκείνην πᾶσαν κινεῖν, περὶ τε τὴν ἑτερότητα καὶ τὴν ταυτότητα, τὰς τε νοητὰς καὶ τὰς αἰσθητάς, ποτὲ μὲν δόξας καὶ πίστεως ἀποτελεῖ, ποτὲ δὲ νοῦν καὶ ἐπιστήμην, γιγνόμενος μὲν ἀληθὴς καὶ οὐκ ὢν, καθάπερ αὐτὸς ὁ νοῦς (ἐκεῖνος γὰρ ἦν ὡς ἀληθής), κατὰ ταὐτὸν δὲ ἀληθής, ἢ ὡς ἅμα γιγνώσκων ἅμφω, τὰ τε ὄντα καὶ τὰ γιγνόμενα, ἢ ὡς ἀεὶ τοιοῦτος ὢν καὶ οὐ ποτέ, καθάπερ ὁ τῶν μερικῶν ψυχῶν λόγος· οὗτος γὰρ οὐκ ἀεὶ ὡσαύτως ἀληθής, πλάνης καὶ ἀγνοίας ἀναπιμπλάμενος κατὰ τὴν γένεσιν· ἢ γιγνόμενος μὲν ἀληθής, ὡς μεταβατικὸς ἐν ταῖς γνώσεσι ταῖς διτταῖς, κατὰ ταὐτὸν δὲ ἀληθής, ὡς ὅλον ἀεὶ τὸ εἶδος περιλαμβάνων ἕκαστον γνωστοῦ καὶ μὴ κατὰ τὸν ἡμέτερον λόγον ἀνελίττων καὶ τῶν εἰδῶν ἕκαστον, ἀλλὰ πᾶν ὅπερ ὁρᾷ, θεώμενος ἅμα ὅλον· ἡμεῖς γὰρ ἄλλῳ καὶ ἄλλῳ τοῦ αὐτοῦ προσπίπτοντες οὐ κατὰ ταὐτὸν ὁρῶμεν, ἀλλὰ κατὰ μέρος ἕκαστον· ἢ καὶ κατὰ ταὐτὸν περὶ τε τὸ ἕτερον καὶ περὶ τὸ ταυτόν, ἀπλῶς περὶ τὸ νοητὸν καὶ περὶ τὸ αἰσθητὸν ὡσαύτως ἀληθὴς γιγνόμενος, ὡς ἅμα ἅμφω γιγνώσκων, ἢ ταὐτὸν καὶ ἢ ἕτερον, ὅπως ὁρᾷ καὶ λέγει ἕτερον ἐκ ἑτέρου τὴν πρόοδον ἔχειν. τὸ οὖν κατὰ ταὐτὸν εἶναι δηλωτικὸν τοῦ κατὰ μίαν ἐπίβολην ἀμφοτέρων εἶναι τὸν λόγον τοῦτον γνωριστικόν, τοῦ τε ὡς ἕτερου καὶ τοῦ ὡς ταυτοῦ· τούτων γὰρ ἔχων ὁμοῦ τὴν μεταβατικὴν γνώσιν γιγνόμενός ἐστιν ἀληθὴς οὗτος ὁ λόγος, οὗ ἢ μὲν ἐνέργεια τὸ λέγειν * * * καὶ τοῦ ἐν τῷ αἰσθητῷ μέντοι ὄντος ταυτοῦ καὶ ἑτέρου· τούτου γὰρ ἔργον ἐστὶν ἰδεῖν καὶ ὅτῳ τὰ νοητὰ διέστηκε τῶν αἰσθητῶν· δεῖ γὰρ ἐν τι εἶναι τὸ γνωστικὸν ἀμφοῖν, ἵνα λέγῃ τὰ μὲν ἄλλα, τὰ δὲ ἄλλα εἶναι τὰ νοητὰ τῶν αἰσθητῶν. ἐν δὲ τῷ ὑπ’ αὐτοῦ κινουμένῳ φερόμενός ἐστιν ὡς προϊὼν εἰς τοὺς διττοὺς κύκλους καὶ κινῶν ἑαυτὸν τε καὶ ἐκείνους· ἢ γὰρ φορὰ τὴν πρό-\"}"
+  },
+  {
+   "corrected_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"cts\": \"urn:cts:greekLit:tlg4036.tlg010\", \"edition\": \"qwen36-proclus_timaeus_v2-singlecol\", \"locus\": \"proclus_timaeus_v2_0322.101\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"ἀποτελεῖσθαι γὰρ αὐτὸν εἶπεν εὐτρόχως ἐκείνου κινου-μένου περὶ τὸ τῷ λογισμῷ ληπτόν — οὐκ ἂν εἴη πρεσβύ-τερος τῆς ψυχῆς, ἀλλ’ ἕξις τις αὐτῆς, ὡς καὶ ἐπιστήμη· διὸ καὶ ἐγγίνεσθαι φησιν αὐτὸν ὥσπερ καὶ τὴν ἐπιστήμην ἐν αὐτῇ καὶ τὴν δόξαν καὶ τὴν πίστιν. ἐκ δὴ τούτων 5 ἀπάντων ἔν ἐκεῖνο συγκεφαλαιωτέον, ὅτι ἦνιξ’ ἂν ὁ λόγος περὶ τὸ νοητὸν ἢ καὶ ὁ ταὐτοῦ κύκλος ἐμφαίνῃ διὰ τῆς ἑαυτοῦ νοερᾶς ἐνεργείας τὴν τῶν ὄντων φύσιν τῷ λόγῳ, νοῦς καὶ ἐπιστήμη φύεται ἐν τῇ ψυχῇ, καὶ ταῦτα ἐξ B ἀνάγκης· συνυπάρχει γὰρ ταῖς τοιαῖσδε ἐνεργείαις ἡ 10 τελειότης ἢ προσήκουσα αὐταῖς. τί οὖν; φαίης ἂν· ποτὲ μὲν γίνεται πρὸς τοῖς νοητοῖς λόγος, ποτὲ δὲ πρὸς τοῖς αἰσθητοῖς; οὐδαμῶς ἐπὶ γε τῆς ὅλης ψυχῆς τοῦτο φήσομεν, ἀλλ’ ἀεὶ ἄνω καὶ ἀεὶ πρὸς τοῖς νοητοῖς καὶ τὸ ἐκεῖ μένειν καὶ προσιδρῦσθαι, καὶ τῶν αἰσθητῶν ἀδαμάστως προνοεῖ, 15 καὶ διὰ τὸ εὐτρόχον τοῦ ταὐτοῦ κύκλου καὶ ὀρθότης δια-μένει τοῦ θάτερου. τὸ δὲ ὅταν καὶ τὸ γίγνηται καὶ τὰ τοιαῦτα δυνάμεων δηλοῖ διαφορὰς· οὐ γὰρ κατὰ πάσας τὰς δυνάμεις πανταχοῦ παραπλησίως ἐστὶ (τοῦτο γὰρ ἴδιον τῶν θείων νοητῶν διὰ τὴν ἀπλότητα τῆς οὐσίας), ἀλλὰ μᾶλλον 20 μὲν κατὰ τὴν ταὐτοῦ πρὸς τοῖς νοητοῖς, μᾶλλον δὲ κατὰ τὴν θάτερον πρὸς τοῖς αἰσθητοῖς ἐστι. δεῖ δὲ μηδ’ ἐκεῖνα παριδεῖν, ὅτι τὸν μὲν θάτερον κύκλον εἶπεν ὀρθὸν ἰόντα γιγνώσκειν τὰ αἰσθητά, τὸν δὲ ταυτοῦ εὐτρόχον ἰόντα <τὰ νοητά>, πρὸς τὰ τῆς μερικῆς ἀποβλέπων, ἧς πεσοῦσης ἔρει 25 [43D] τὸν μὲν ταὐτοῦ κύκλον πεδάσθαι, τὸν δὲ θάτερον διαστρέφεσθαι· τούτοις γὰρ ἀντέθηκε, τῇ μὲν διαστροφῇ τὴν ὀρθότητα, τῇ δὲ πέδη τὴν εὐτρόχον κίνησιν τὸ εὐλύ-τον σημαίνουσαν, ὡς ἡ ὀρθότης ἐκεῖ τὴν ἀδιάστροφον ὑπὸ C τῶν κάτω φορᾶν καὶ τὴν ἀνέλεγκτον κρίσιν· ὥστε οἰκείως 30 ἑκάτερον ὕμνησε τῶν κύκλων.\", \"corrections\": [\"scan-reading-review\"]}",
+   "index": 7505,
+   "locus": "proclus_timaeus_v2_0322.101",
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"cts\": \"urn:cts:greekLit:tlg4036.tlg010\", \"edition\": \"qwen36-proclus_timaeus_v2-singlecol\", \"locus\": \"proclus_timaeus_v2_0322.101\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"ἀποτελεῖσθαι γὰρ αὐτὸν εἶπεν εὐτρόχως ἐκείνου κινου-μένου περὶ τὸ τῷ λογισμῷ ληπτόν — οὐκ ἂν εἴη πρεσβύ-τερος τῆς ψυχῆς, ἀλλ’ ἕξις τις αὐτῆς, ὡς καὶ ἐπιστήμη· διὸ καὶ ἐγγίνεσθαι φησιν αὐτὸν ὥσπερ καὶ τὴν ἐπιστήμην ἐν αὐτῇ καὶ τὴν δόξαν καὶ τὴν πίστιν. ἐκ δὴ τούτων 5 ἀπάντων ἔν ἐκεῖνο συγκεφαλαιωτέον, ὅτι ἦνιξ’ ἂν ὁ λόγος περὶ τὸ νοητὸν ἢ καὶ ὁ ταυτοῦ κύκλος ἐμφαίνῃ διὰ τῆς ἑαυτοῦ νοερᾶς ἐνεργείας τὴν τῶν ὄντων φύσιν τῷ λόγῳ, νοῦς καὶ ἐπιστήμη φύεται ἐν τῇ ψυχῇ, καὶ ταῦτα ἐξ B ἀνάγκης· συνυπάρχει γὰρ ταῖς τοιαῖσδε ἐνεργείαις ἡ 10 τελειότης ἢ προσήκουσα αὐταῖς. τί οὖν; φαίης ἂν· ποτὲ μὲν γίνεται πρὸς τοῖς νοητοῖς λόγος, ποτὲ δὲ πρὸς τοῖς αἰσθητοῖς; οὐδαμῶς ἐπὶ γε τῆς ὅλης ψυχῆς τοῦτο φήσομεν, ἀλλ’ ἀεὶ ἄνω καὶ ἀεὶ πρὸς τοῖς νοητοῖς καὶ τὸ ἐκεῖ μένειν καὶ προσιδρῦσθαι, καὶ τῶν αἰσθητῶν ἀδαμάστως προνοεῖ, 15 καὶ διὰ τὸ εὐτρόχον τοῦ ταυτοῦ κύκλου καὶ ὀρθότης δια-μένει τοῦ θάτερου. τὸ δὲ ὅταν καὶ τὸ γίγνηται καὶ τὰ τοιαῦτα δυνάμεων δηλοῖ διαφορὰς· οὐ γὰρ κατὰ πάσας τὰς δυνάμεις πανταχοῦ παραπλησίως ἐστὶ (τοῦτο γὰρ ἴδιον τῶν θείων νοητῶν διὰ τὴν ἀπλότητα τῆς οὐσίας), ἀλλὰ μᾶλλον 20 μὲν κατὰ τὴν ταυτοῦ πρὸς τοῖς νοητοῖς, μᾶλλον δὲ κατὰ τὴν θάτερον πρὸς τοῖς αἰσθητοῖς ἐστι. δεῖ δὲ μηδ’ ἐκεῖνα παριδεῖν, ὅτι τὸν μὲν θάτερον κύκλον εἶπεν ὀρθὸν ἰόντα γιγνώσκειν τὰ αἰσθητά, τὸν δὲ ταυτοῦ εὐτρόχον ἰόντα <τὰ νοητά>, πρὸς τὰ τῆς μερικῆς ἀποβλέπων, ἧς πεσοῦσης ἔρει 25 [43D] τὸν μὲν ταυτοῦ κύκλον πεδάσθαι, τὸν δὲ θάτερον διαστρέφεσθαι· τούτοις γὰρ ἀντέθηκε, τῇ μὲν διαστροφῇ τὴν ὀρθότητα, τῇ δὲ πέδη τὴν εὐτρόχον κίνησιν τὸ εὐλύ-τον σημαίνουσαν, ὡς ἡ ὀρθότης ἐκεῖ τὴν ἀδιάστροφον ὑπὸ C τῶν κάτω φορᾶν καὶ τὴν ἀνέλεγκτον κρίσιν· ὥστε οἰκείως 30 ἑκάτερον ὕμνησε τῶν κύκλων.\"}"
+  },
+  {
+   "corrected_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v3-fullpage\", \"locus\": \"proclus_timaeus_v3_0030.1\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"B αἰῶν τῆς ἐν τῷ εἶναι διαμονῆς. καὶ τοῦτο ἔδει μᾶλλον τὸν Στρατῶνα λέγειν, ἀλλ’ οὐχὶ τὴν διαμονὴν ὁρᾶσθαι τῶν ὄντων τὸ ὄν, ὡς ἐκεῖνος ἐν τῷ Περὶ Τοῦ Ὄντος βιβλίῳ γέγραφε, τὸ ἴδιον τοῦ αἰῶνος μετάγων ἐπὶ τὸ ὄν· οὐδὲ γὰρ ἐν τοῖς γενητοῖς ταὐτόν ἐστι τὸ γίνεσθαι τῷ διαμένειν γιγνόμενον, ἀλλὰ τῆς μὲν γενέσεως ἴδιον τὸ ἄλλο καὶ ἄλλο δεῖκνύναι τὸ ἔχον, τοῦ δὲ διαμένειν τὴν γένεσιν ὁ χρόνος, ἐν ᾧ ἡ γένεσις· καὶ ὅπερ ἐπὶ ταύτης ὁ χρόνος, τοῦτο ἐπὶ τῆς οὐσίας ὁ αἰών. ἀλλὰ περὶ μὲν τοῦ μεγίστου τοῦ μεῖναντος ἐν τῷ ἐνὶ τῶν θεῶν αἰῶνος ἄχρι τοσοῦτου παραγεγυμνώσθω. Διὰ τί δὲ ἐτύγχανεν οὕσα αἰώνιος ἡ τοῦ ζῴου φύσις, ἀλλ’ οὐχὶ ‘τυγχάνει’, καίπερ τῷ αἰῶνι τοῦ νῦν ὁμειωμένου μᾶλλον ἢ τοῦ παρεληλυθότος; ἐχρήσατο μὲν οὖν καὶ ἐν ἄλλοις [29 E] τούτῳ τῷ εἴδει τῆς ἀπαγγελίας, ἀγαθὸς ἢν εἰπὼν περὶ τοῦ ἀγαθοῦ ὄντος ἀεί, σημαίνων, ὅτι οὐκ ἀπὸ χρόνου τοῦτο, ἀλλ’ ἀεὶ ἦν, καὶ ὅτι τὰ τέλη προείληπται καὶ συνελήφται ταῖς ἀρχαῖς πρὸ πάσης παρατάξεως ἐπὶ τῶν θείων. νυνὶ δὲ καὶ πλεῖονα καιρὸν ἔχει τὸ ἐτύγχανεν·\", \"corrections\": [\"scan-reading-review\"]}",
+   "index": 7953,
+   "locus": "proclus_timaeus_v3_0030.1",
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v3-fullpage\", \"locus\": \"proclus_timaeus_v3_0030.1\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"B αἰῶν τῆς ἐν τῷ εἶναι διαμονῆς. καὶ τοῦτο ἔδει μᾶλλον τὸν Στρατῶνα λέγειν, ἀλλ’ οὐχὶ τὴν διαμονὴν ὁρᾶσθαι τῶν ὄντων τὸ ὄν, ὡς ἐκεῖνος ἐν τῷ Περὶ Τοῦ Ὄντος βιβλίῳ γέγραφε, τὸ ἴδιον τοῦ αἰῶνος μετάγων ἐπὶ τὸ ὄν· οὐδὲ γὰρ ἐν τοῖς γενητοῖς ταὐτόν ἐστι τὸ γίνεσθαι τῷ διαμένειν γιγνόμενον, ἀλλὰ τῆς μὲν γενέσεως ἴδιον τὸ ἄλλο καὶ ἄλλο δεῖκνύναι τὸ ἔχον, τοῦ δὲ διαμένειν τὴν γένεσιν ὁ χρόνος, ἐν ᾧ ἡ γένεσις· καὶ ὅπερ ἐπὶ ταύτης ὁ χρόνος, τοῦτο ἐπὶ τῆς οὐσίας ὁ αἰών. ἀλλὰ περὶ μὲν τοῦ μεγίστου τοῦ μεῖναντος ἐν τῷ ἐνὶ τῶν θεῶν αἰῶνος ἄχρι τοσοῦτου παραγεγυμνώσθω. Διὰ τί δὲ ἐτύγχανεν οὕσα αἰώνιος ἡ τοῦ ζῴου φύσις, ἀλλ’ οὐχὶ ‘τυγχάνει’, καίπερ τῷ αἰῶνι τοῦ νῦν ὁμειωμένου μᾶλλον ἢ τοῦ παρεληλυθότος; ἐχρήσατο μὲν οὖν καὶ ἐν ἄλλοις [29 E] τούτῳ τῷ εἴδει τῆς ἀπαγγελίας, ἀγαθὸς ἢν εἰπὼν περὶ τοῦ ἀγαθοῦ ὄντος ἀεί, σημαίνων, ὅτι οὐκ ἀπὸ χρόνου τοῦτο, ἀλλ’ ἀεὶ ἦν, καὶ ὅτι τὰ τέλη προεῖληπται καὶ συνελήφται ταῖς ἀρχαῖς πρὸ πάσης παρατάξεως ἐπὶ τῶν θείων. νυνὶ δὲ καὶ πλεῖονα καιρὸν ἔχει τὸ ἐτύγχανεν·\"}"
+  },
+  {
+   "corrected_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"cts\": \"urn:cts:greekLit:tlg4036.tlg010\", \"edition\": \"qwen36-proclus_timaeus_v3-singlecol\", \"locus\": \"proclus_timaeus_v3_0039.101\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"[καὶ] ξῆν, ὅτι συντέταχται τοῖς ὅλοις καὶ συμπάθῃ πρὸς τὸ πᾶν ἐστιν, ἀλλὰ καὶ ἰδίως καθ’ αὐτὰ χρόνου μετέχει τινὸς καὶ ταύτῃ, ἡ ἄψυχά ἐστιν, ἀεὶ ἀπολλύμενα μέχρι τελέας φθορᾶς· οὐ γὰρ ἐστὶν ὅπου μὴ πάρῃσιν ὁ χρόνος. καὶ εἴποι δ’ ἂν ὁ μὲν οἰκοδόμος, πόσον χρόνον ἀντίσχοι ἂν ὁ τοῖχος, ὁ δ’ ὑφάντης περὶ χιτῶνος ἢ ὅλως ἐσθῆτος, ὁμοίως καὶ ἕκαστος τῶν τεχνιτῶν περὶ τῆς ἑαυτοῦ δημιουργίας, εἰ καὶ μὴ οὕτως ἀφωρισμένως, ὡς περὶ τῆς φυσικῆς ποιήσεως ἐστὶν εἰπεῖν, ὁ δὲ μάντις περὶ πάντων, ἅτε καὶ τὴν ἐκ τοῦ παντὸς ἀπονενεμημένην τοῖς πράγμασι διάστασιν χρονικὴν δυνάμενος θεωρεῖν. πρὸς τούτοις δέ, ἐπειδή καὶ ψυχικαὶ καὶ σωματικαὶ μεταβολαὶ καὶ κινήσεις καὶ ἡρεμίαι καὶ ὅλως πάντα τὰ ὡς ἂν ἀντικείμενα τῶν ἐγκοσμίων πραγμάτων μετρεῖται τῷ χρόνῳ, δεῖ πάντων αὐτὸν ἐξηρῆσθαι τούτων· τὸ γὰρ ὑπὸ πλειόνων καὶ τούτων ἀνομοίων <όντων> μετεχόμενον ἐν καὶ ταὐτὸν ὃν ἀεὶ καθ’ αὐτὸ προϋφεστὼς οὕτω μετέχεται ὑπ’ ἐκείνων, καὶ ἔτι μᾶλλον ἐν πᾶσιν ὅν πανταχοῦ ἐστιν ἀμερίστως, ὡς τὸ νῦν πανταχοῦ ἐστιν ἐν ὃν κατ’ ἀριθμὸν ἀμερὲς καὶ οὐδενὸς ἴδιον τῶν εἶναι κατ’ αὐτὸ λεγομένων. ὁ καὶ Ἀριστοτέλης [phys. Θ 10. 266ᵃ 10 ss] ἰδὼν ἔδειξεν εἶναι τι ἄσωματον καὶ ἀμερὲς ἐν πανταχοῦ ταὐτὸν ὃν, τὸ νῦν τοῦτο λαβὼν. ἔτι δὴ μὴ ὃν μὲν οὐσία, ἀλλὰ συμβεβηκός, οὐκ ἂν οὕτω δημιουργικὴν ἐπεδείκνυτο δύναμιν, ὡς τὰ μὲν αἰδίως γιγνόμενα ποιεῖν, τὰ δὲ χρονιώτερα, τὰ δὲ τούτων μὲν βραχυπορώτερα, τῶν δὲ ἀσθενεστέρων φύσεων μακροπορώτερα, πᾶσι δὲ τὸ πρόσφορον καὶ οἰκεῖον ἀπονέμειν μέτρον τῆς ἐν τοῖς οὕσι διαμονῆς. εἰ δ’ ἐστὶν οὐσία δημιουργική, οὔτ’ ἂν ἡ ὅλη ψυχὴ εἴη οὔτ’ ἂν ψυχῆς μόριον· ἄλλη γὰρ ἔννοια ψυχῆς καὶ ἄλλη χρόνου, καὶ ἑτέρων καὶ οὐ τῶν αὐτῶν ἕκαστερον αἴτιον· ψυχὴ μὲν γὰρ ζωῆς μεταδίδωσι καὶ κινεῖ τὰ πάντα (διὸ καὶ ὁ κόσμος, ὡς ἐπλησίασε τῇ ψυχῇ, ζωῆς ἐπληρώθη καὶ μετέσχε κινήσεως), χρόνος δέ\", \"corrections\": [\"scan-reading-review\"]}",
+   "index": 7976,
+   "locus": "proclus_timaeus_v3_0039.101",
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"cts\": \"urn:cts:greekLit:tlg4036.tlg010\", \"edition\": \"qwen36-proclus_timaeus_v3-singlecol\", \"locus\": \"proclus_timaeus_v3_0039.101\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"[καὶ] ξῆν, ὅτι συντέταχται τοῖς ὅλοις καὶ συμπάθῃ πρὸς τὸ πᾶν ἐστιν, ἀλλὰ καὶ ἰδίως καθ’ αὐτὰ χρόνου μετέχει τινὸς καὶ ταύτῃ, ἡ ἄψυχά ἐστιν, ἀεὶ ἀπολλύμενα μέχρι τελέας φθορᾶς· οὐ γὰρ ἐστὶν ὅπου μὴ πάρῃσιν ὁ χρόνος. καὶ εἴποι δ’ ἂν ὁ μὲν οἰκοδόμος, πόσον χρόνον ἀντίσχοι ἂν ὁ τοῖχος, ὁ δ’ ὑφάντης περὶ χιτῶνος ἢ ὅλως ἐσθῆτος, ὁμοίως καὶ ἕκαστος τῶν τεχνιτῶν περὶ τῆς ἑαυτοῦ δημιουργίας, εἰ καὶ μὴ οὕτως ἀφωρισμένως, ὡς περὶ τῆς φυσικῆς ποιήσεως ἐστὶν εἰπεῖν, ὁ δὲ μάντις περὶ πάντων, ἅτε καὶ τὴν ἐκ τοῦ παντὸς ἀπονενεμημένην τοῖς πράγμασι διάστασιν χρονικὴν δυνάμενος θεωρεῖν. πρὸς τούτοις δέ, ἐπειδή καὶ ψυχικαὶ καὶ σωματικαὶ μεταβολαὶ καὶ κινήσεις καὶ ἡρεμίαι καὶ ὅλως πάντα τὰ ὡς ἂν ἀντικείμενα τῶν ἐγκοσμίων πραγμάτων μετρεῖται τῷ χρόνῳ, δεῖ πάντων αὐτὸν ἐξηρῆσθαι τούτων· τὸ γὰρ ὑπὸ πλειόνων καὶ τούτων ἀνομοίων <όντων> μετεχόμενον ἐν καὶ ταὐτὸν ὃν ἀεὶ καθ’ αὐτὸ προῦφεστὼς οὕτω μετέχεται ὑπ’ ἐκείνων, καὶ ἔτι μᾶλλον ἐν πᾶσιν ὅν πανταχοῦ ἐστιν ἀμερίστως, ὡς τὸ νῦν πανταχοῦ ἐστιν ἐν ὃν κατ’ ἀριθμὸν ἀμερὲς καὶ οὐδενὸς ἴδιον τῶν εἶναι κατ’ αὐτὸ λεγομένων. ὁ καὶ Ἀριστοτέλης [phys. Θ 10. 266ᵃ 10 ss] ἰδὼν ἔδειξεν εἶναι τι ἄσωματον καὶ ἀμερὲς ἐν πανταχοῦ ταὐτὸν ὃν, τὸ νῦν τοῦτο λαβὼν. ἔτι δὴ μὴ ὃν μὲν οὐσία, ἀλλὰ συμβεβηκός, οὐκ ἂν οὕτω δημιουργικὴν ἐπεδείκνυτο δύναμιν, ὡς τὰ μὲν αἰδίως γιγνόμενα ποιεῖν, τὰ δὲ χρονιώτερα, τὰ δὲ τούτων μὲν βραχυπορώτερα, τῶν δὲ ἀσθενεστέρων φύσεων μακροπορώτερα, πᾶσι δὲ τὸ πρόσφορον καὶ οἰκεῖον ἀπονέμειν μέτρον τῆς ἐν τοῖς οὕσι διαμονῆς. εἰ δ’ ἐστὶν οὐσία δημιουργική, οὔτ’ ἂν ἡ ὅλη ψυχὴ εἴη οὔτ’ ἂν ψυχῆς μόριον· ἄλλη γὰρ ἔννοια ψυχῆς καὶ ἄλλη χρόνου, καὶ ἑτέρων καὶ οὐ τῶν αὐτῶν ἕκαστερον αἴτιον· ψυχὴ μὲν γὰρ ζωῆς μεταδίδωσι καὶ κινεῖ τὰ πάντα (διὸ καὶ ὁ κόσμος, ὡς ἐπλησίασε τῇ ψυχῇ, ζωῆς ἐπληρώθη καὶ μετέσχε κινήσεως), χρόνος δέ\"}"
+  },
+  {
+   "corrected_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"cts\": \"urn:cts:greekLit:tlg4036.tlg010\", \"edition\": \"qwen36-proclus_timaeus_v3-singlecol\", \"locus\": \"proclus_timaeus_v3_0061.102\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"Τρία ταῦτα προσῆκει, φησί, διὰ χρόνον τῇ γενέσει, ἕν μὲν ‘τὸ ἦν καὶ τὸ ἔσται’, δεύτερον δὲ ‘τὸ νεώτερον γίγνεσθαι καὶ πρεσβύτερον’, τρίτον ‘τὸ γίγνεσθαι ποτε ἢ νῦν γεγενέσθαι ἢ εἰσαῦθις ἔσεσθαι’. ὧν τὸ μὲν πρῶτον φησιν ὁ Θεῖος Ἰάμβλιχος δράν τὸν χρόνον εἰς τὴν γένεσιν ὡς ἀπὸ τοῦ ὄντος προελθόντα, τὸ δὲ δεύτερον ὡς ἀπὸ ζωῆς ὁρμώμενον, τὸ δὲ τρίτον ὡς τῆς νοερᾶς τάξεως ἐξηρτημένον. τούτων δὲ λίαν ἐμφρόνως εἰρημένων πρῶτον ἐπίστησον αὐτός, εἰ ὡς τρία χρῆ θεωρεῖν αὐτὰ μᾶλλον, ἀλλὰ μὴ ὡς δύο τῷ ‘γενέσθαι ποτὲ’ προσυπακούοντας τὸ ‘πρεσβύτερον ἢ νεώτερον’ καὶ τῷ ‘γεγενέσθαι νῦν’ καὶ τῷ ‘εἰσαῦθις ἔσεσθαι’, ἵνα μὴ μόνον κατὰ τὸ γίγνεσθαι, ἀλλὰ καὶ κατὰ πάντα μόρια τοῦ χρόνου καὶ τῆς γενέσεως πλημμελῆς ἢ προσάπτειν τι τοιοῦτο τοῖς θεοῖς. ἔπειτα δὲ εἰς τὴν ἀρχὴν ἀναδραμὼν τοῦ λόγου παντὸς ἐπίστησον, εἰ μόνὰ τὰ δύο λέγοιμεν ἂν ὀρθῶς ἐπὶ τῆς γενέσεως (λέγω δὲ τὸ ‘ἦν’ καὶ τὸ ‘ἔσται’) ἢ καὶ τὸ ὡσανεὶ μέσον αὐτῶν τὸ ‘ἔστιν’, ὅπερ οὐκ ὀνόμασται νῦν, ἐπείπερ προσῆκον τὸ αἰώνιον ἔστι τοῖς νοητοῖς, ἵνα μὴ πάλιν ἡ ὁμωνυμία ταραχὴν ἐμποιήσῃ τῷ λόγῳ. καὶ μὴν πρόδηλόν ἐστι πᾶσιν, ὡς ἐκάστη μὲν εἰκὼν μετέχει πη τοῦ παραδείγματος, διαφερόντως δὲ ὁ σύμπας κόσμος τοῦ νοητοῦ· ὥστε εἰ ἐκεῖ τὸ ὄντως ὄν, εἴη ἂν ἀμηνέπη κἀνταῦθα τὸ ὄν. οὐ συνηρίθμηται δὲ τῷ ‘ἦν καὶ ἔσται’ τὸ ‘ἔστι’, διότι τε μὴ τὸ κυρίως ἔστιν ἐνταῦθα καὶ διότι καὶ τὸ δευτέρως ἀπὸ τοῦ νοητοῦ, ὥστ’ ἐκεῖνῳ μᾶλλον ἂν προσῆκοι, καὶ ὅτι τὰ ἴδια ἐκατέρας τῶν φύσεων προὔκειτο λέγειν, οὐκ εἰ’ τινος ἢ ἑτέρα παρὰ τῆς ἑτέρας μετείληφε. καίτοι καὶ τὸ ‘ἦν’ καὶ τὸ ‘ἔσται’, καὶ εἰ τῷ μὴ ὄντι μᾶλλον χαρακτηρίζεται τὸ μὲν τῷ μηκέτι, τὸ δὲ τῷ μηδέπω, ἀλλ’ οὖν μετέχει\", \"corrections\": [\"scan-reading-review\"]}",
+   "index": 8106,
+   "locus": "proclus_timaeus_v3_0061.102",
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"cts\": \"urn:cts:greekLit:tlg4036.tlg010\", \"edition\": \"qwen36-proclus_timaeus_v3-singlecol\", \"locus\": \"proclus_timaeus_v3_0061.102\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"Τρία ταῦτα προσῆκει, φησί, διὰ χρόνον τῇ γενέσει, ἕν μὲν ‘τὸ ἦν καὶ τὸ ἔσται’, δεύτερον δὲ ‘τὸ νεώτερον γίγνεσθαι καὶ πρεσβύτερον’, τρίτον ‘τὸ γίγνεσθαι ποτε ἢ νῦν γεγενέσθαι ἢ εἰσαῦθις ἔσεσθαι’. ὧν τὸ μὲν πρῶτον φησιν ὁ Θεῖος Ἰάμβλιχος δράν τὸν χρόνον εἰς τὴν γένεσιν ὡς ἀπὸ τοῦ ὄντος προελθόντα, τὸ δὲ δεύτερον ὡς ἀπὸ ζωῆς ὁρμώμενον, τὸ δὲ τρίτον ὡς τῆς νοερᾶς τάξεως ἐξηρτημένον. τούτων δὲ λίαν ἐμφρόνως εἰρημένων πρῶτον ἐπίστησον αὐτός, εἰ ὡς τρία χρῆ θεωρεῖν αὐτὰ μᾶλλον, ἀλλὰ μὴ ὡς δύο τῷ ‘γενέσθαι ποτὲ’ προσυπακούοντας τὸ ‘πρεσβύτερον ἢ νεώτερον’ καὶ τῷ ‘γεγενέσθαι νῦν’ καὶ τῷ ‘εἰσαῦθις ἔσεσθαι’, ἵνα μὴ μόνον κατὰ τὸ γίγνεσθαι, ἀλλὰ καὶ κατὰ πάντα μόρια τοῦ χρόνου καὶ τῆς γενέσεως πλημμελῆς ἢ προσάπτειν τι τοιοῦτο τοῖς θεοῖς. ἔπειτα δὲ εἰς τὴν ἀρχὴν ἀναδραμὼν τοῦ λόγου παντὸς ἐπίστησον, εἰ μόνὰ τὰ δύο λέγοιμεν ἂν ὀρθῶς ἐπὶ τῆς γενέσεως (λέγω δὲ τὸ ‘ἦν’ καὶ τὸ ‘ἔσται’) ἢ καὶ τὸ ὡσανεὶ μέσον αὐτῶν τὸ ‘ἔστιν’, ὅπερ οὐκ ὀνόμασται νῦν, ἐπείπερ προσῆκον τὸ αἰώνιον ἔστι τοῖς νοητοῖς, ἵνα μὴ πάλιν ἡ ὁμωνυμία ταραχὴν ἐμποιήσῃ τῷ λόγῳ. καὶ μὴν πρόδηλόν ἐστι πᾶσιν, ὡς ἐκάστη μὲν εἰκὼν μετέχει πη τοῦ παραδείγματος, διαφερόντως δὲ ὁ σύμπας κόσμος τοῦ νοητοῦ· ὥστε εἰ ἐκεῖ τὸ ὄντως ὄν, εἴη ἂν ἀμηνέπη κἀνταῦθα τὸ ὄν. οὐ συνηρίθμηται δὲ τῷ ‘ἦν καὶ ἔσται’ τὸ ‘ἔστι’, διότι τε μὴ τὸ κυρίως ἔστιν ἐνταῦθα καὶ διότι καὶ τὸ δευτέρως ἀπὸ τοῦ νοητοῦ, ὥστ’ ἐκεῖνῳ μᾶλλον ἂν προσῆκοι, καὶ ὅτι τὰ ἴδια ἐκατέρας τῶν φύσεων προῦκειτο λέγειν, οὐκ εἰ’ τινος ἢ ἑτέρα παρὰ τῆς ἑτέρας μετείληφε. καίτοι καὶ τὸ ‘ἦν’ καὶ τὸ ‘ἔσται’, καὶ εἰ τῷ μὴ ὄντι μᾶλλον χαρακτηρίζεται τὸ μὲν τῷ μηκέτι, τὸ δὲ τῷ μηδέπω, ἀλλ’ οὖν μετέχει\"}"
+  },
+  {
+   "corrected_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"cts\": \"urn:cts:greekLit:tlg4036.tlg010\", \"edition\": \"qwen36-proclus_timaeus_v3-singlecol\", \"locus\": \"proclus_timaeus_v3_0080.101\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"φασίν, ὅτι δὴ συνάπτουσιν οἱ ἐπίκυκλοι τῶν τριῶν τούτων ἀστέρων, καὶ ἐπὶ μιᾶς αὐτῶν ἐστὶν εὐθείας τὰ κέντρα· ὥσπερ οὖν μιᾶς εὐθείας κινουμένης ἡ ἀποκατάστασις μία, οὕτω καὶ οἱ τούτων ἐπίκυκλοι ποιοῦνται τὴν αὐτὴν ἀπο-κατάστασιν, καὶ αὐτῶν δὲ τῶν ἐπικύκλων οἱ μὲν ἄκροι  ἐλάττους εἰσίν, ὁ δὲ μέσος μείζων, ὥστε τὰς ὁμαλὰς αὐτῶν κινήσεις κατὰ λόγον ἀναφέρεσθαι τὸν αὐτὸν καὶ τὰς ἀνω-μάλους. οἱ δὲ ἀπὸ τοῦ Πλάτωνος ἐξηγηταὶ τὴν αἰτίαν ζητήσαντες ἐπὶ τὰς ζωὰς αὐτῶν ἀνῆγαγον τὴν τῆς ἰσότητος καὶ ἀνισότητος τῶν δρόμων ἀρχήν, ὥσπερ δὴ φασὶ Πορ-φυρίος τε καὶ Θεόδωρος· ἔστι γὰρ κατ’ αὐτοὺς τὸ ἀν-ισοταχὲς ἢ ἰσοταχὲς παρὰ τὸ αὐτόθεν ἢ διὰ πλειόνων φέ-ρεσθαι τοὺς νοῦς ἐπὶ τὴν οὐσίαν, καὶ παρὰ τὸ εἰς τὸ αὐτὸ καταστρέφειν, εἰ καὶ δι’ ἄλλων μέσων, ἢ καὶ εἰς ἄλλο καὶ ἄλλο· ἥλιος μὲν γὰρ οὐσία ὢν ἐπὶ νοῦν ὁδεύει διὰ ζωῆς, ’Αφροδίτη δὲ νοῦς μὲν, ἀλλὰ διὰ ζωῆς ἐπὶ νοῦν, ’Ερμῆς δὲ ζωή μὲν, διὰ δὲ <οὐσίας> εἰς νοῦν· εἰ καὶ ὁ νοῦς οὗτος, ἐφ’ ὃν ἡ καταστροφὴ τοῖς τρισίν, ὅπου μὲν ἐστὶν οὐσιώδης, ὅπου δὲ νοερός, ὅπου δὲ ζωτικός· διὸ καὶ ἀνισοταχῶς κινου-μένοι καὶ ἀλλήλων ἀπολείπεσθαι καὶ προηγεῖσθαι δοκοῦντες εἰς ταὐτὸν καταλήγουσι. Κρόνος δὲ καὶ Ζεὺς καὶ \\\"Ἄρης δύναιντο μὲν ἂν καὶ διαφόρων εἶναι τμημάτων καὶ διὰ τοῦτο οὐκ ἰσοταχεῖς· εἰ δὲ καὶ τοῦ αὐτοῦ εἶεν, ἀλλὰ τῷ μὴ πρὸς <τὸ> αὐτὸ καταστρέφειν ἢ μὴ διὰ τῶν ἴσων μεσοτήτων οὐκ ἰσοταχεῖς· οἷον εἰ Κρόνος μὲν αὐτόθεν οὐσία ὢν ἐπὶ  τὴν οὐσίαν ἴοι, Ζεὺς δὲ διὰ νοῦ μόνον, \\\"Ἄρης δὲ διὰ νοῦ καὶ ζωῆς, ἔσται ὁ μὲν ἀμέσως ἐν τῇ οὐσίᾳ, ὁ δὲ διὰ μιᾶς μεσοτήτος, ὁ δὲ διὰ δυεῖν, καὶ οὕτως οὐκ ἰσοταχεῖς· ἔστι γὰρ τῶν πλανωμένων ἡ μὲν πρώτη τριάς ἐπὶ οὐσίαν, ἡ δὲ δευτέρα ἐπὶ νοῦν ἀναγομένη, σελήνη δὲ ἐπὶ ζωήν, πᾶσαν τὴν γένεσιν ἐν ἑαυτῇ περιέχουσα καὶ προιοῦσα μέχρι τῶν\", \"corrections\": [\"scan-reading-review\"]}",
+   "index": 8226,
+   "locus": "proclus_timaeus_v3_0080.101",
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"cts\": \"urn:cts:greekLit:tlg4036.tlg010\", \"edition\": \"qwen36-proclus_timaeus_v3-singlecol\", \"locus\": \"proclus_timaeus_v3_0080.101\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"φασίν, ὅτι δὴ συνάπτουσιν οἱ ἐπίκυκλοι τῶν τριῶν τούτων ἀστέρων, καὶ ἐπὶ μιᾶς αὐτῶν ἐστὶν εὐθείας τὰ κέντρα· ὥσπερ οὖν μιᾶς εὐθείας κινουμένης ἡ ἀποκατάστασις μία, οὕτω καὶ οἱ τούτων ἐπίκυκλοι ποιοῦνται τὴν αὐτὴν ἀπο-κατάστασιν, καὶ αὐτῶν δὲ τῶν ἐπικύκλων οἱ μὲν ἄκροι  ἐλάττους εἰσίν, ὁ δὲ μέσος μείζων, ὥστε τὰς ὁμαλὰς αὐτῶν κινήσεις κατὰ λόγον ἀναφέρεσθαι τὸν αὐτὸν καὶ τὰς ἀνω-μάλους. οἱ δὲ ἀπὸ τοῦ Πλάτωνος ἐξηγηταὶ τὴν αἰτίαν ζητήσαντες ἐπὶ τὰς ζωὰς αὐτῶν ἀνῆγαγον τὴν τῆς ἰσότητος καὶ ἀνισότητος τῶν δρόμων ἀρχήν, ὥσπερ δὴ φασὶ Πορ-φυρίος τε καὶ Θεόδωρος· ἔστι γὰρ κατ’ αὐτοὺς τὸ ἄν-ισοταχὲς ἢ ἰσοταχὲς παρὰ τὸ αὐτόθεν ἢ διὰ πλειόνων φέ-ρεσθαι τοὺς νοῦς ἐπὶ τὴν οὐσίαν, καὶ παρὰ τὸ εἰς τὸ αὐτὸ καταστρέφειν, εἰ καὶ δι’ ἄλλων μέσων, ἢ καὶ εἰς ἄλλο καὶ ἄλλο· ἥλιος μὲν γὰρ οὐσία ὢν ἐπὶ νοῦν ὁδεύει διὰ ζωῆς, ’Αφροδίτη δὲ νοῦς μὲν, ἀλλὰ διὰ ζωῆς ἐπὶ νοῦν, ’Ερμῆς δὲ ζωή μὲν, διὰ δὲ <οὐσίας> εἰς νοῦν· εἰ καὶ ὁ νοῦς οὗτος, ἐφ’ ὃν ἡ καταστροφὴ τοῖς τρισίν, ὅπου μὲν ἐστὶν οὐσιώδης, ὅπου δὲ νοερός, ὅπου δὲ ζωτικός· διὸ καὶ ἀνισοταχῶς κινου-μένοι καὶ ἀλλήλων ἀπολείπεσθαι καὶ προηγεῖσθαι δοκοῦντες εἰς ταὐτὸν καταλήγουσι. Κρόνος δὲ καὶ Ζεὺς καὶ \\\"Ἄρης δύναιντο μὲν ἂν καὶ διαφόρων εἶναι τμημάτων καὶ διὰ τοῦτο οὐκ ἰσοταχεῖς· εἰ δὲ καὶ τοῦ αὐτοῦ εἶεν, ἀλλὰ τῷ μὴ πρὸς <τὸ> αὐτὸ καταστρέφειν ἢ μὴ διὰ τῶν ἴσων μεσοτήτων οὐκ ἰσοταχεῖς· οἷον εἰ Κρόνος μὲν αὐτόθεν οὐσία ὢν ἐπὶ  τὴν οὐσίαν ἴοι, Ζεὺς δὲ διὰ νοῦ μόνον, \\\"Ἄρης δὲ διὰ νοῦ καὶ ζωῆς, ἔσται ὁ μὲν ἀμέσως ἐν τῇ οὐσίᾳ, ὁ δὲ διὰ μιᾶς μεσοτήτος, ὁ δὲ διὰ δυεῖν, καὶ οὕτως οὐκ ἰσοταχεῖς· ἔστι γὰρ τῶν πλανωμένων ἡ μὲν πρώτη τριάς ἐπὶ οὐσίαν, ἡ δὲ δευτέρα ἐπὶ νοῦν ἀναγομένη, σελήνη δὲ ἐπὶ ζωήν, πᾶσαν τὴν γένεσιν ἐν ἑαυτῇ περιέχουσα καὶ προιοῦσα μέχρι τῶν\"}"
+  },
+  {
+   "corrected_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"cts\": \"urn:cts:greekLit:tlg4036.tlg010\", \"edition\": \"qwen36-proclus_timaeus_v3-singlecol\", \"locus\": \"proclus_timaeus_v3_0127.101\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"δύο δυνάδας· τὸ μὲν γὰρ ‘οὐράνιον’ καὶ τὸ ‘πηγνὸν’ γένος προσσηγόρευσε, τὸ δὲ ‘ἔνυδρον’ καὶ τὸ ‘πεζόν’ εἶδος, ὡς B ὑφειμένην ἔχοντων τούτων πρὸς ἐκεῖνα τάξιν, ὥσπερ καὶ τὸ εἶδος τοῦ γένους. καὶ μὴν κἀκεῖνο δεῖ θεωρεῖν, ὅτι τὴν τοῦ πυρὸς παρῆκε χώραν ἐν τούτοις, διότι τὸ θεῖον γένος τὴν ἀκρότητα περιέχει τοῦ πυρὸς κατὰ τὴν ἑαυτοῦ σύστασιν· καὶ γὰρ μόνον τὸ πῦρ τῶν ὑπὸ σελήνην σωμάτων οὐδέποτε ἐστιν, ἀλλὰ κατὰ μόνην μεταβολὴν ὑφῆσθηκεν, ἀεὶ τροφῆς δεόμενον τοῦ ἀέρος καὶ τοῦ ὕδατος, ὄντων μετὰ τὴν γένεσιν, καὶ μόνον οὐκ ἔχει τόπον οἰκεῖον· ἐστὶ γὰρ ὡς πυρὶ τόπος οἰκεῖος ὁ ἄνω· οὔτε δὲ ἐκεῖ ἐστιν (ἢ γὰρ ἂν ἐωρᾶτο φύσει ὁρατὸν ὢν), οὔτε ἀφικνεῖται ἐκεῖσε, σβεννύμενον ὑπὸ τοῦ πέριξ ἀέρος ὄντος ἀνομοίου. εἰ οὖν δεῖ καὶ ὁλότητα εἶναι πυρὸς καὶ εἶναι πον αὐτό, εἶδος ἔχον, ἀλλὰ μὴ ἐν τῷ γίνεσθαι μόνον ὑφεστώς, οὐκ ἔστι δὲ τὸ ὑπὸ σελήνην πῦρ τοιοῦτον, μόνως ἂν εἴη πῦρ ἐν τῷ οὐρανῷ καὶ μόνον οἷόν ἐστι καὶ τὸν οἰκεῖον τόπον ἀεὶ κατέχον· ἢ γὰρ ἐπὶ τὸ ἄνω κίνησις οὐκ ἔστι τοῦ κατὰ φύσιν ἔχοντος πυρός, ἀλλὰ μόνως τοῦ παρὰ φύσιν. οὕτω δὲ καὶ ὁ ἱερὸς λόγος ὁ παρὰ Χαλδαίοις [or. chald. 33²] συνάπτει τοῖς μηναίοις καναχισμοῖς τὰ ἀέρια, τῷ πυρὶ τὸ οὐράνιον ἀπονέμων κατὰ τὴν C τῶν στοιχείων εἰς τὸν κόσμον διαίρεσιν· τὸ γὰρ ἐν τῇ γενέσει πῦρ ἀπόρροιά τίς ἐστι τοῦ οὐρανίου πυρὸς καὶ ἐστιν ἐν τοῖς κοιλάμασι τῶν ἄλλων στοιχείων, αὕτη δὲ καθ’ αὐτὴν σφαῖρα πυρὸς οὐκ ἐστιν, ἀλλὰ τοῦ ἀέρος τὰ ἄκρα τὴν καθαρότητα μιμεῖται τοῦ ἄνω πυρός. καὶ ταῦτα λέγομεν πῦρ ὑποσέληνον καὶ πυρὸς τόπον τὸν ὑπὸ τῷ οὐρανῷ· καὶ γὰρ ἐστιν ὁμοιότατον ἐκεῖνο πρὸς τὸ οὐράνιον βάθος, ὥσπερ τὸ πέρας τοῦ ἀέρος πρὸς τὸ ὕδωρ, παχὺ καὶ ὀμιχλώδες ὄν. οὕτω δὲ διανοηθεὶς καὶ ὁ Ἀριστοτέλης [de mund. 2. 392ᵃ 5ss], ὡς ἔοικεν, ἡξίωσε τὸ μὲν ἔνταῦθα πῦρ οὕτω καλεῖν, τὸ δὲ ὑπὸ τὸν οὐρανὸν εὐθὺς, ὃ δὴ καὶ συμπεριφέρεσθαι λέγει\", \"corrections\": [\"scan-reading-review\"]}",
+   "index": 8531,
+   "locus": "proclus_timaeus_v3_0127.101",
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"cts\": \"urn:cts:greekLit:tlg4036.tlg010\", \"edition\": \"qwen36-proclus_timaeus_v3-singlecol\", \"locus\": \"proclus_timaeus_v3_0127.101\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"δύο δυνάδας· τὸ μὲν γὰρ ‘οὐράνιον’ καὶ τὸ ‘πηγνὸν’ γένος προσσηγόρευσε, τὸ δὲ ‘ἔνυδρον’ καὶ τὸ ‘πεζόν’ εἶδος, ὡς B ὑφειμένην ἔχοντων τούτων πρὸς ἐκεῖνα τάξιν, ὥσπερ καὶ τὸ εἶδος τοῦ γένους. καὶ μὴν κάκεῖνο δεῖ θεωρεῖν, ὅτι τὴν τοῦ πυρὸς παρῆκε χώραν ἐν τούτοις, διότι τὸ θεῖον γένος τὴν ἀκρότητα περιέχει τοῦ πυρὸς κατὰ τὴν ἑαυτοῦ σύστασιν· καὶ γὰρ μόνον τὸ πῦρ τῶν ὑπὸ σελήνην σωμάτων οὐδέποτε ἐστιν, ἀλλὰ κατὰ μόνην μεταβολὴν ὑφῆσθηκεν, ἀεὶ τροφῆς δεόμενον τοῦ ἀέρος καὶ τοῦ ὕδατος, ὄντων μετὰ τὴν γένεσιν, καὶ μόνον οὐκ ἔχει τόπον οἰκεῖον· ἐστὶ γὰρ ὡς πυρὶ τόπος οἰκεῖος ὁ ἄνω· οὔτε δὲ ἐκεῖ ἐστιν (ἢ γὰρ ἂν ἐωρᾶτο φύσει ὁρατὸν ὢν), οὔτε ἀφικνεῖται ἐκεῖσε, σβεννύμενον ὑπὸ τοῦ πέριξ ἀέρος ὄντος ἀνομοίου. εἰ οὖν δεῖ καὶ ὁλότητα εἶναι πυρὸς καὶ εἶναι πον αὐτό, εἶδος ἔχον, ἀλλὰ μὴ ἐν τῷ γίνεσθαι μόνον ὑφεστώς, οὐκ ἔστι δὲ τὸ ὑπὸ σελήνην πῦρ τοιοῦτον, μόνως ἂν εἴη πῦρ ἐν τῷ οὐρανῷ καὶ μόνον οἷόν ἐστι καὶ τὸν οἰκεῖον τόπον ἀεὶ κατέχον· ἢ γὰρ ἐπὶ τὸ ἄνω κίνησις οὐκ ἔστι τοῦ κατὰ φύσιν ἔχοντος πυρός, ἀλλὰ μόνως τοῦ παρὰ φύσιν. οὕτω δὲ καὶ ὁ ἱερὸς λόγος ὁ παρὰ Χαλδαίοις [or. chald. 33²] συνάπτει τοῖς μηναίοις καναχισμοῖς τὰ ἀέρια, τῷ πυρὶ τὸ οὐράνιον ἀπονέμων κατὰ τὴν C τῶν στοιχείων εἰς τὸν κόσμον διαίρεσιν· τὸ γὰρ ἐν τῇ γενέσει πῦρ ἀπόρροιά τίς ἐστι τοῦ οὐρανίου πυρὸς καὶ ἐστιν ἐν τοῖς κοιλάμασι τῶν ἄλλων στοιχείων, αὕτη δὲ καθ’ αὐτὴν σφαῖρα πυρὸς οὐκ ἐστιν, ἀλλὰ τοῦ ἀέρος τὰ ἄκρα τὴν καθαρότητα μιμεῖται τοῦ ἄνω πυρός. καὶ ταῦτα λέγομεν πῦρ ὑποσέληνον καὶ πυρὸς τόπον τὸν ὑπὸ τῷ οὐρανῷ· καὶ γὰρ ἐστιν ὁμοιότατον ἐκεῖνο πρὸς τὸ οὐράνιον βάθος, ὥσπερ τὸ πέρας τοῦ ἀέρος πρὸς τὸ ὕδωρ, παχὺ καὶ ὀμιχλώδες ὄν. οὕτω δὲ διανοηθεὶς καὶ ὁ Ἀριστοτέλης [de mund. 2. 392ᵃ 5ss], ὡς ἔοικεν, ἡξίωσε τὸ μὲν ἔνταῦθα πῦρ οὕτω καλεῖν, τὸ δὲ ὑπὸ τὸν οὐρανὸν εὐθὺς, ὃ δὴ καὶ συμπεριφέρεσθαι λέγει\"}"
+  },
+  {
+   "corrected_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"cts\": \"urn:cts:greekLit:tlg4036.tlg010\", \"edition\": \"qwen36-proclus_timaeus_v3-singlecol\", \"locus\": \"proclus_timaeus_v3_0181.101\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"θεοῖς], εἰ μὴ διώρισε ν[ῦν μὲν ἐν το]ῦτοις τὰ κρεῖττονα [... τῶν χειρόν]ων ἐν ἄλλοις ὑπὸ τῶν Πλάτωνος διώρισται λόγων. καὶ ἐ[πεὶδ]ὴ δεῖ τὸν ὅλον κόσμον τέλεον εἶναι, δεῖ μετὰ τῶν θείων γενῶν κἀκεῖνα νοεῖν συναπογεννώμενα πρὸ τῶν ἡμετέρων ψυχῶν, ἃς ὑποστήσει μικρὸν ὕστερον· πᾶν γὰρ τὸ δαιμόνιον τὴν μεταξὺ χώραν ἀναπληροῖ θεῶν τε καὶ ἀνθρώπων. διότι δὴ παντελῆς ἀπόστασίς ἐστι τῶν τε ἡμετέρων καὶ τῶν θείων πραγμάτων (τὰ μὲν γὰρ αἰώνιά ἐστι, τὰ δὲ ἐπίκηρα καὶ θνητά, καὶ τὰ μὲν ἄγαπᾶ τοῦ κατ’ ἐνέργειαν ἀπολαύοντα νοῦ μερικῶς, τὰ δὲ καὶ αὐτοῖς ἐπιβέβηκε τοῖς ὅλοις νοῦς), διὰ δὴ τοῦτο καὶ τριάς ἐστιν ἡ συνάπτουσα τὰ ἡμέτερα τοῖς θεοῖς, ἀνὰ λόγον προελθοῦσα ταῖς τρισὶν ἀρχικαῖς αἰτίαις, εἰ καὶ πᾶσαν δαιμόνιον αὐτὸς εἴωθε καλεῖν· τὸ μὲν γὰρ ἀγγελικὸν πρὸς τὸ νοητὸν τὸ πρῶτως ἐκφανὲν ἀπὸ τῆς ἀρρήτου καὶ ἀποκεκρυμμένης τῶν ὄντων πηγῆς ἀναλογίαν ἀποσώζει, διὸ καὶ αὐτὸ τοὺς θεοὺς ἐκφαίνει καὶ τὸ κρύφιον αὐτῶν ἐξαγγέλλει. τὸ δὲ δαιμόνιον πρὸς τὴν ζωὴν τὴν ἄπειρον, διὸ πανταχοῦ πρόεισι κατὰ πολλάς τάξεις καὶ πολυειδὲς ἐστι καὶ πολύμορφον. τὸ δὲ B ἡρωικὸν κατὰ τὸν νοῦν καὶ τὴν ἐπιστροφὴν, διὸ καὶ αὐτὸ καθάρεσέως ἐστιν ἕφορον καὶ ζωῆς μεγαλουργοῦ καὶ ὑψηλῆς χορηγόν. ἔτι δὲ τὸ μὲν ἀγγελικὸν κατὰ τὴν νοερὰν τοῦ δημιουργοῦ προέρχεται ζωήν, διὸ καὶ αὐτὸ νοερὸν ἐστι κατὰ τὴν οὐσίαν καὶ ἐρμηνεύει καὶ διαπορθμεύει τὸν θεῖον νοῦν εἰς τὰ δεύτερα. τὸ δὲ δαιμόνιον κατὰ τὴν δημιουργικὴν τῶν ὅλων πρόνοιαν καὶ τὴν φύσιν κατευθύνει καὶ τὴν τάξιν ὀρθῶς συμπληροῖ τοῦ παντὸς κόσμου. τὸ δὲ ἡρωικὸν κατὰ τὴν ἐπιστρεπτικὴν αὐ τούτων πάντων προμήθειαν, διὸ καὶ τοῦτο τὸ γένος ὑψηλὸν ἐστι καὶ ἀναγωγὸν τῶν ψυχῶν καὶ ἁδρότητος αἴτιον. τοιαῦτα δὲ ὄντα τὰ τριπλᾷ ταῦτα γένη\", \"corrections\": [\"freq\", \"scan-reading-review\"]}",
+   "index": 8952,
+   "locus": "proclus_timaeus_v3_0181.101",
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"cts\": \"urn:cts:greekLit:tlg4036.tlg010\", \"edition\": \"qwen36-proclus_timaeus_v3-singlecol\", \"locus\": \"proclus_timaeus_v3_0181.101\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"θεοῖς], εἰ μὴ διώρισε ν[ῦν μὲν ἐν το]ῦτοις τὰ κρεῖττονα [... τῶν χειρόν]ων ἐν ἄλλοις ὑπὸ τῶν Πλάτωνος διώρισται λόγων. καὶ ἐ[πεὶδ]ὴ δεῖ τὸν ὅλον κόσμον τέλεον εἶναι, δεῖ μετὰ τῶν θείων γενῶν κάκεινα νοεῖν συναπογεννώμενα πρὸ τῶν ἡμετέρων ψυχῶν, ἃς ὑποστήσει μικρὸν ὕστερον· πᾶν γὰρ τὸ δαιμόνιον τὴν μεταξὺ χώραν ἀναπληροῖ θεῶν τε καὶ ἀνθρώπων. διότι δὴ παντελῆς ἀπόστασίς ἐστι τῶν τε ἡμετέρων καὶ τῶν θείων πραγμάτων (τὰ μὲν γὰρ αἰώνιά ἐστι, τὰ δὲ ἐπίκηρα καὶ θνητά, καὶ τὰ μὲν ἄγαπᾶ τοῦ κατ’ ἐνέργειαν ἀπολαύοντα νοῦ μερικῶς, τὰ δὲ καὶ αὐτοῖς ἐπιβέβηκε τοῖς ὅλοις νοῦς), διὰ δὴ τοῦτο καὶ τριάς ἐστιν ἡ συνάπτουσα τὰ ἡμέτερα τοῖς θεοῖς, ἀνὰ λόγον προελθοῦσα ταῖς τρισὶν ἀρχικαῖς αἰτίαις, εἰ καὶ πᾶσαν δαιμόνιον αὐτὸς εἴωθε καλεῖν· τὸ μὲν γὰρ ἀγγελικὸν πρὸς τὸ νοητὸν τὸ πρῶτως ἐκφανὲν ἀπὸ τῆς ἀρρήτου καὶ ἀποκεκρυμμένης τῶν ὄντων πηγῆς ἀναλογίαν ἀποσώζει, διὸ καὶ αὐτὸ τοὺς θεοὺς ἐκφαίνει καὶ τὸ κρύφιον αὐτῶν ἐξαγγέλλει. τὸ δὲ δαιμόνιον πρὸς τὴν ζωὴν τὴν ἄπειρον, διὸ πανταχοῦ πρόεισι κατὰ πολλάς τάξεις καὶ πολυειδὲς ἐστι καὶ πολύμορφον. τὸ δὲ B ἡρωικὸν κατὰ τὸν νοῦν καὶ τὴν ἐπιστροφὴν, διὸ καὶ αὐτὸ καθάρεσέως ἐστιν ἕφορον καὶ ζωῆς μεγαλουργοῦ καὶ ὑψηλῆς χορηγόν. ἔτι δὲ τὸ μὲν ἀγγελικὸν κατὰ τὴν νοερὰν τοῦ δημιουργοῦ προέρχεται ζωήν, διὸ καὶ αὐτὸ νοερὸν ἐστι κατὰ τὴν οὐσίαν καὶ ἐρμηνεύει καὶ διαπορθμεύει τὸν θεῖον νοῦν εἰς τὰ δεύτερα. τὸ δὲ δαιμόνιον κατὰ τὴν δημιουργικὴν τῶν ὅλων πρόνοιαν καὶ τὴν φύσιν κατευθύνει καὶ τὴν τάξιν ὀρθῶς συμπληροῖ τοῦ παντὸς κόσμου. τὸ δὲ ἡρωικὸν κατὰ τὴν ἐπιστρεπτικὴν αὐ τούτων πάντων προμήθειαν, διὸ καὶ τοῦτο τὸ γένος ὑψηλὸν ἐστι καὶ ἀναγωγὸν τῶν ψυχῶν καὶ ἁδρότητος αἴτιον. τοιαῦτα δὲ ὄντα τὰ τριπλᾷ ταῦτα γένη\", \"corrections\": [\"freq\"]}"
+  },
+  {
+   "corrected_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v3-fullpage\", \"locus\": \"proclus_timaeus_v3_0217.5\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"πάντη δὲ αὐτὴ φοιτήσασα συνάγει τὸν θεῖον ἀριθμὸν καὶ ἐπιστρέφει πρὸς τὴν μονάδα τὴν δημιουργικήν· ἐπειδή γὰρ οἱ θεοὶ καὶ χωριστοὶ τῶν ἐγκοσμίων εἰσὶ καὶ προνοοῦσιν ἀπάντων διαιωνίας καὶ ὁμοῦ κατ’ ἄκρον τε ὑπεροχὴν ἐξήρην- F ται καὶ πάντη διατελνοῦσι τὴν ἑαυτῶν προμηθειαν (οὔτε γὰρ τὸ ἄμικτον αὐτῶν ἀπρονοήτόν ἐστιν οὔτε τὸ προνοητικὸν συμμιγὲς πρὸς τὴν ὕλην· διὰ μὲν γὰρ δυνάμεως ὑπερολὴν οὐκ ἀναπίμπλανται τῶν διοικούμενων, διὰ δὲ ἀγαθοειδῆ βούλησιν πάντα ἑαυτοῖς παραπλήσια ποιοῦσιν, ἐν τῷ μένειν προῦντες καὶ τῷ πάντων κεχωρίσθαι πᾶσιν ὁμοίως παρόντες), ἐπεὶ δ’ οὖν ταῦτα τοῦτον ἔχει τὸν τρόπον καὶ δέχονται τὴν τε ἀμιγῆ καθαρότητα καὶ τὴν προνοητικὴν ἐπιστασίαν παρὰ τοῦ πατρὸς αὐτῶν οἱ τὸν κόσμον κατευθύνοντες 301 θεοὶ καὶ οἱ τούτων ὁπαδοὶ δαίμονες, ὅτε μὲν ἀμέσως αὐτοὺς ἐπιστρέφει πρὸς ἑαυτὸν ὁ πατήρ, τὸ χωριστὸν αὐτοῖς ἐπιλάμπει καὶ τὸ ἀμιγὲς καὶ ἄχραντον εἶδος τῆς ζωῆς (ὅθεν, οἶμαι, καὶ προστάττει κεχωρίσθαι πάντων καὶ ἐν τῷ Ὀλύμπῳ μένειν ἐξηρημένους καὶ μήτε Ἕλληνας μήτε βαρβάρους ἐπιστρέφεσθαι, ταὐτὸν δὲ εἰπεῖν, τῶν διττῶν στοιχείων τῶν ἐγκοσμίων ὑπερανέχειν, ἐν τῇ νήσῃ τῇ ἄχραντῳ μένοντας ἀτρέπτως), ὅτε δὲ διὰ τῆς Θέμιδος, εἰς τὴν πρόνοιαν αὐτῶν τρέπει τῶν δευτέρων καὶ κατευθύνειν παρακελεύεται τὸν κοσμικὸν πόλεμον καὶ ἄλλους ἐπ’ ἄλλας ἀνεγείρει ποιήσεις· τῆς οὖν Θέμιδος μάλιστα δεόνται τῆς συνεχούσης ἐν ἑαυτῇ τοὺς θείους δεσμούς, καθ’ οὓς ἡ πρόνοια συνυφαίνειται τῶν ὅλων. Ὅμηρος μὲν οὖν τοιαῦτα ἅπτα διατίθησιν ἐνθέως, διττὰς δημηγορίας ἐπὶ διταῖς ἐνεργείαις τοῦ Διὸς παραδιδούς. Πλάτων δὲ διὰ τῆς μιᾶς ταύτης δημηγορίας\", \"corrections\": [\"scan-reading-review\"]}",
+   "index": 9347,
+   "locus": "proclus_timaeus_v3_0217.5",
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v3-fullpage\", \"locus\": \"proclus_timaeus_v3_0217.5\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"πάντη δὲ αὐτὴ φοιτήσασα συνάγει τὸν θεῖον ἀριθμὸν καὶ ἐπιστρέφει πρὸς τὴν μονάδα τὴν δημιουργικήν· ἐπειδή γὰρ οἱ θεοὶ καὶ χωριστοὶ τῶν ἐγκοσμίων εἰσὶ καὶ προνοοῦσιν ἀπάντων διαιωνίας καὶ ὁμοῦ κατ’ ἄκρον τε ὑπεροχὴν ἐξήρην- F ται καὶ πάντη διατελνοῦσι τὴν ἑαυτῶν προμηθειαν (οὔτε γὰρ τὸ ἄμικτον αὐτῶν ἀπρονοήτόν ἐστιν οὔτε τὸ προνοητικὸν συμμιγὲς πρὸς τὴν ὕλην· διὰ μὲν γὰρ δυνάμεως ὑπερολὴν οὐκ ἀναπίμπλανται τῶν διοικούμενων, διὰ δὲ ἀγαθοειδῆ βούλησιν πάντα ἑαυτοῖς παραπλήσια ποιοῦσιν, ἐν τῷ μένειν προῦντες καὶ τῷ πάντων κεχωρίσθαι πᾶσιν ὁμοίως παρόντες), ἐπεὶ δ’ οὖν ταῦτα τοῦτον ἔχει τὸν τρόπον καὶ δέχονται τὴν τε ἀμιγῆ καθαρότητα καὶ τὴν προνοητικὴν ἐπιστασίαν παρὰ τοῦ πατρὸς αὐτῶν οἱ τὸν κόσμον κατευθύνοντες 301 θεοὶ καὶ οἱ τούτων ὁπαδοὶ δαίμονες, ὅτε μὲν ἀμέσως αὐτοὺς ἐπιστρέφει πρὸς ἑαυτὸν ὁ πατήρ, τὸ χωριστὸν αὐτοῖς ἐπιλάμπει καὶ τὸ ἀμιγὲς καὶ ἄχραντον εἶδος τῆς ζωῆς (ὅθεν, οἶμαι, καὶ προστάττει κεχωρίσθαι πάντων καὶ ἐν τῷ Ὀλύμπῳ μένειν ἐξηρημένους καὶ μήτε Ἕλληνας μήτε βαρβάρους ἐπιστρέφεσθαι, ταῦτόν δὲ εἰπεῖν, τῶν διττῶν στοιχείων τῶν ἐγκοσμίων ὑπερανέχειν, ἐν τῇ νήσῃ τῇ ἄχραντῳ μένοντας ἀτρέπτως), ὅτε δὲ διὰ τῆς Θέμιδος, εἰς τὴν πρόνοιαν αὐτῶν τρέπει τῶν δευτέρων καὶ κατευθύνειν παρακελεύεται τὸν κοσμικὸν πόλεμον καὶ ἄλλους ἐπ’ ἄλλας ἀνεγείρει ποιήσεις· τῆς οὖν Θέμιδος μάλιστα δεόνται τῆς συνεχούσης ἐν ἑαυτῇ τοὺς θείους δεσμούς, καθ’ οὓς ἡ πρόνοια συνυφαίνειται τῶν ὅλων. Ὅμηρος μὲν οὖν τοιαῦτα ἅπτα διατίθησιν ἐνθέως, διττὰς δημηγορίας ἐπὶ διταῖς ἐνεργείαις τοῦ Διὸς παραδιδούς. Πλάτων δὲ διὰ τῆς μιᾶς ταύτης δημηγορίας\"}"
+  },
+  {
+   "corrected_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"cts\": \"urn:cts:greekLit:tlg4036.tlg010\", \"edition\": \"qwen36-proclus_timaeus_v3-singlecol\", \"locus\": \"proclus_timaeus_v3_0241.101\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"δεῖ τὸν κόσμον πάντα ἔχειν ἐντὸς τὰ ζῷα καὶ ὅσα θνητὰ διὰ τὴν πρὸς τὸ παράδειγμα ἀφομοίωσιν, οὐχ αὐτὸς ὁ δημιουργὸς καὶ ταῦτα ὑφίστησι; τούτου δὴ τὴν αἰτίαν εὐθὺς ἐπήνεγκεν αὐτός· δι’ ἐμοῦ δὲ ταῦτα γεγόμενα καὶ βίου μετασχόντα θεοῖς ἰσάζει [ν] τοῦν· ἀντικρὺς τὸν εἰρημένον λόγον βεβαιῶν, ὅτι πᾶν τὸ ὑπ’ ἀκινήτου γεγόμενον αἰτίας ἀγέννητόν ἐστι καὶ ἀμετάβλητον, τὸ δὲ ὑπὸ ἀκινήτου μὲν, διὰ μέσης δὲ τῆς κινουμένης τῇ μὲν ἀγέννητον, τῇ δὲ μεταβλητόν· δέχεται γὰρ ἀπὸ μὲν τῆς ἀκινήτου τὸ ἕν, ἀπὸ δὲ τῆς κινουμένης τὸ πλῆθος, καὶ ἀπ’ ἐκείνης μὲν τὸ εἶναι καὶ τὸ εἶδος, ἀπὸ δὲ ταύτης τὸ ἄτομον καὶ τὸ γενέσθαι· δι’ ἃ δὴ σῴζεται μὲν κατὰ τὸ εἶδος, ἀπόλλυται δὲ τὸ καθ’ ἕκαστον. ἆρ’ οὖν, φαίη τις ἂν, ἐπεὶ τὰς λογικὰς ψυχὰς ὁ δημιουργὸς ὑφίστησιν αὐτὸς καθ’ αὑτόν, θεοῖς αὐταὶ ἰσάζονται; καὶ πῶς ‘ὁμωνύμους’ αὐτὰς ταῖς θείαις κατὰ τὸ ἀθάνατον μικρὸν ὑστερον ἀποκαλέσει [41 C]; μῆποτε οὖν τὸ ἰσάζειν τοῦ πᾶν μετ’ ἀσφαλείας προσκεῖσθαι φατέον, οὐ τοῦτο λέγων, ὅτι πάντως ἴσον ἔσται θεοῖς, ἀλλ’ ὅτι ὅμοιον· τὸ γὰρ ἰσάζον εἰς ὁμοιότητα χωρεῖ πρὸς τὸ ἴσον, τὸ δὲ ἴσον σύμβολόν ἐστι τῶν ἐγκοσμίων θεῶν, ὡς αὐτὸς ἐν τῷ Παρμενίδῃ [150 D] παραδέδωκεν· ἄλλως τε καὶ τὸ λογικὸν εἶδος τῆς ζωῆς ἀποκαθαρθὲν καὶ τέλειον γεγόμενον θεῖόν ἐστιν· ὥστε τινὰς μηδὲ θεὸν αὐτὸ προσαγορεύειν ἀπογυγνῶναι διὰ τὸ προβεβλησθαι τὸ θεῖον ἐν αὐτῷ καὶ κατὰ τοῦτο συννηῶσθαι πρὸς τοὺς ὄντως θεούς. τοῦτο μὲν δὴ τοιοῦτον. κἀκεῖνο δὲ ἀκριβῶς εἴρηται τὸ δι’ ἐμοῦ· καὶ γὰρ τὰ θνητὰ τῶν γενῶν ὑπ’ αὐτοῦ γίγνεται, δι’ αὐτοῦ δὲ τὰ αἰτία· κατὰ μίαν γὰρ αἰτίαν ἡνωμένην ἔχει τὸ τε ὑφ’ οὗ καὶ τὸ δι’ οὗ, καὶ ὡς μὲν πατὴρ ὑφ’ ἑαυτοῦ πάντα ποιεῖ, ὡς δὲ δημιουργὸς τὰ αἰτία μὲν δι’ ἑαυτοῦ, τὰ δὲ θνητὰ διηρημένως ὑπ’ αὐτοῦ μὲν, διὰ τῶν νέων δὴ γίγνεται θεῶν. καὶ οὐ διὰ τοῦτο οἰητέον τὴν νέαν ἀτιμάζεσθαι δημιουργίαν,\", \"corrections\": [\"llm\", \"scan-reading-review\"]}",
+   "index": 9560,
+   "locus": "proclus_timaeus_v3_0241.101",
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"cts\": \"urn:cts:greekLit:tlg4036.tlg010\", \"edition\": \"qwen36-proclus_timaeus_v3-singlecol\", \"locus\": \"proclus_timaeus_v3_0241.101\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"δεῖ τὸν κόσμον πάντα ἔχειν ἐντὸς τὰ ζῷα καὶ ὅσα θνητὰ διὰ τὴν πρὸς τὸ παράδειγμα ἀφομοίωσιν, οὐχ αὐτὸς ὁ δημιουργὸς καὶ ταῦτα ὑφίστησι; τούτου δὴ τὴν αἰτίαν εὐθὺς ἐπήνεγκεν αὐτός· δι’ ἐμοῦ δὲ ταῦτα γεγόμενα καὶ βίου μετασχόντα θεοῖς ἰσάζει [ν] τοῦν· ἀντικρὺς τὸν εἰρημένον λόγον βεβαιῶν, ὅτι πᾶν τὸ ὑπ’ ἀκινήτου γεγόμενον αἰτίας ἀγέννητόν ἐστι καὶ ἀμετάβλητον, τὸ δὲ ὑπὸ ἀκινήτου μὲν, διὰ μέσης δὲ τῆς κινουμένης τῇ μὲν ἀγέννητον, τῇ δὲ μεταβλητόν· δέχεται γὰρ ἀπὸ μὲν τῆς ἀκινήτου τὸ ἕν, ἀπὸ δὲ τῆς κινουμένης τὸ πλῆθος, καὶ ἀπ’ ἐκείνης μὲν τὸ εἶναι καὶ τὸ εἶδος, ἀπὸ δὲ ταύτης τὸ ἄτομον καὶ τὸ γενέσθαι· δι’ ἃ δὴ σῴζεται μὲν κατὰ τὸ εἶδος, ἀπόλλυται δὲ τὸ καθ’ ἕκαστον. ἆρ’ οὖν, φαίη τις ἂν, ἐπεὶ τὰς λογικὰς ψυχὰς ὁ δημιουργὸς ὑφίστησιν αὐτὸς καθ’ αὑτόν, θεοῖς αὐταὶ ἰσάζονται; καὶ πῶς ‘ὁμωνύμους’ αὐτὰς ταῖς θείαις κατὰ τὸ ἀθάνατον μικρὸν ὑστερον ἀποκαλέσει [41 C]; μῆποτε οὖν τὸ ἰσάζειν τοῦ πᾶν μετ’ ἀσφαλείας προσκεῖσθαι φατέον, οὐ τοῦτο λέγων, ὅτι πάντως ἴσον ἔσται θεοῖς, ἀλλ’ ὅτι ὅμοιον· τὸ γὰρ ἰσάζον εἰς ὁμοιότητα χωρεῖ πρὸς τὸ ἴσον, τὸ δὲ ἴσον σύμβολόν ἐστι τῶν ἐγκοσμίων θεῶν, ὡς αὐτὸς ἐν τῷ Παρμενίδῃ [150 D] παραδέδωκεν· ἄλλως τε καὶ τὸ λογικὸν εἶδος τῆς ζωῆς ἀποκαθαρθὲν καὶ τέλειον γεγόμενον θεῖόν ἐστιν· ὥστε τινὰς μηδὲ θεὸν αὐτὸ προσαγορεύειν ἀπογυγνῶναι διὰ τὸ προβεβλησθαι τὸ θεῖον ἐν αὐτῷ καὶ κατὰ τοῦτο συννηῶσθαι πρὸς τοὺς ὄντως θεούς. τοῦτο μὲν δὴ τοιοῦτον. κακεῖνο δὲ ἀκριβῶς εἴρηται τὸ δι’ ἐμοῦ· καὶ γὰρ τὰ θνητὰ τῶν γενῶν ὑπ’ αὐτοῦ γίγνεται, δι’ αὐτοῦ δὲ τὰ αἰτία· κατὰ μίαν γὰρ αἰτίαν ἡνωμένην ἔχει τὸ τε ὑφ’ οὗ καὶ τὸ δι’ οὗ, καὶ ὡς μὲν πατὴρ ὑφ’ ἑαυτοῦ πάντα ποιεῖ, ὡς δὲ δημιουργὸς τὰ αἰτία μὲν δι’ ἑαυτοῦ, τὰ δὲ θνητὰ διηρημένως ὑπ’ αὐτοῦ μὲν, διὰ τῶν νέων δὴ γίγνεται θεῶν. καὶ οὐ διὰ τοῦτο οἰητέον τὴν νέαν ἀτιμάζεσθαι δημιουργίαν,\", \"corrections\": [\"llm\"]}"
+  },
+  {
+   "corrected_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"cts\": \"urn:cts:greekLit:tlg4036.tlg010\", \"edition\": \"qwen36-proclus_timaeus_v3-singlecol\", \"locus\": \"proclus_timaeus_v3_0265.101\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"ὐπεροκόσμιον ἀπογεννώσα ψυχήν, πᾶσαν δὲ τὴν ἐγκόσμιον, προϊοῦσα δὲ ἐπὶ πάντα καὶ ζωοποιοῦσα καὶ τὸν ὅλον κόσμον, ἧν δὲ μὲν Ὀρφεύς [frg. 130] ἰσοτελῇ τῷ δημιουργῷ καλεῖ καὶ συνάπτει καὶ συξεύξας μίαν ποιεῖ μητέρα πάντων ὧν δὲ Ζεὺς πατήρ, ὁ δὲ Πλάτων κρατῆρα προσείρηκεν, ὡς πηγὴν ζωῆς ψυχικῆς· οὕτος γὰρ ὁ κρατὴρ ὑποδέχεται τὴν γεννητικὴν ἐνέργειαν τοῦ πατρὸς τῶν ψυχῶν, καὶ κατὰ τοῦτον εἰδοποιεῖται τὸ εἶδος τῶν ψυχῶν, ὅθεν καὶ κράμα προσηγόρευται. ἔχει μὲν οὖν καὶ ὁ Ζεὺς ἐν αὐτῷ βασιλικὴν ψυχήν, ὥσπερ εἶπεν ὁ ἐν τῷ Φιλίβῳ [30D] Σωκράτης, ἔχει δὲ καὶ τὴν πηγὴν ταύτην συνεργαζομένην αὐτῷ τὸν ψυχικὸν διάκοσμον. καὶ οἱ μὲν βάρβαροι τὴν ζωογονικὴν ταύτην αἰτίαν πηγαίαν ψυχὴν ἀποκαλοῦσι μετὰ τῆς πηγαίας ἀρετῆς ἀναφανεῖσαν ἀπὸ τῶν λαγόνων τῆς ὅλης ζωογόνου Θεότητος, ἐν ᾗ περιέχονται πάσης ζωῆς πηγαί, θείας ἀγγελικῆς δαιμονίας ψυχικῆς φυσικῆς. ὁ δὲ θεολόγος ὁ παρ’ Ἕλλησιν [Hes. theog. 453s] Ἥραν αὐτὴν προσείρηκε μετὰ τῆς Ἑστίας ἀναφανεῖσαν ἀπὸ τῆς μεγίστης Ῥέας, ἥ περιείληφεν ἀπάσας τὰς ζωογονικὰς δυνάμεις, ἐπὶ τέλει καὶ αὐτὴν ἀποτίκτουσα τὴν Φύσιν, εἰ καὶ συντάττει τῷ δημιουργῷ τὴν Ἥραν ὡς μητέρα πατρί, καὶ πάσης τῆς Τιτανικῆς διαιρέσεως ἐξάρχον αὐτὴν παραδίδωσι τῆς [τε] ἐν ψυχαῖς θεουμένης κατὰ τὰς μοῖρας διακρίσεως αἰτίαν. ὁ δὲ Πλάτων κρατῆρα, καὶ τὸ κράμα καὶ τὰς μοῖρας ἀπολαμβάνων· ἐκεῖνος γὰρ αἴτιος τῆς τῶν μοιρῶν διαιρέσεως· διὸ καὶ οὐ πρότερον διαιρεῖ, πρὶν ἐν τῷ κρατῆρι τὰ γένη σπαρή. συλλήβδην οὖν ἡμεῖς ἀπὸ τούτων ὁρμηθῖντες εἴπωμεν, ὅτι ἄρα ὡς μὲν ὁ κρατὴρ ἕτερος τοῦ δημιουργοῦ, δῆλον (καὶ γὰρ πανταχοῦ διέστηκεν ὁ κιρνὰς ὁ κρατὴρ τὰ κιρνάμενα ἀλλήλων)· ἐπεὶ δὲ ἕτερος, ὅτι μὲν ψυχογονικὸς ἐστι, καὶ τοῦτο φανερόν (οὔτε γὰρ τὸν νοῦν παράγων οὔτε σωματουργῶν\", \"corrections\": [\"scan-reading-review\"]}",
+   "index": 9718,
+   "locus": "proclus_timaeus_v3_0265.101",
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"cts\": \"urn:cts:greekLit:tlg4036.tlg010\", \"edition\": \"qwen36-proclus_timaeus_v3-singlecol\", \"locus\": \"proclus_timaeus_v3_0265.101\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"ὐπεροκόσμιον ἀπογεννώσα ψυχήν, πᾶσαν δὲ τὴν ἐγκόσμιον, προϊοῦσα δὲ ἐπὶ πάντα καὶ ζωοποιοῦσα καὶ τὸν ὅλον κόσμον, ἧν δὲ μὲν Ὀρφεύς [frg. 130] ἰσοτελῇ τῷ δημιουργῷ καλεῖ καὶ συνάπτει καὶ συξεύξας μίαν ποιεῖ μητέρα πάντων ὧν δὲ Ζεὺς πατήρ, ὁ δὲ Πλάτων κρατῆρα προσείρηκεν, ὡς πηγὴν ζωῆς ψυχικῆς· οὕτος γὰρ ὁ κρατὴρ ὑποδέχεται τὴν γεννητικὴν ἐνέργειαν τοῦ πατρὸς τῶν ψυχῶν, καὶ κατὰ τοῦτον εἰδοποιεῖται τὸ εἶδος τῶν ψυχῶν, ὅθεν καὶ κράμα προσηγόρευται. ἔχει μὲν οὖν καὶ ὁ Ζεὺς ἐν αὐτῷ βασιλικὴν ψυχήν, ὥσπερ εἶπεν ὁ ἐν τῷ Φιλίβῳ [30D] Σωκράτης, ἔχει δὲ καὶ τὴν πηγὴν ταύτην συνεργαζομένην αὐτῷ τὸν ψυχικὸν διάκοσμον. καὶ οἱ μὲν βάρβαροι τὴν ζωογονικὴν ταύτην αἰτίαν πηγαίαν ψυχὴν ἀποκαλοῦσι μετὰ τῆς πηγαίας ἀρετῆς ἀναφανεῖσαν ἀπὸ τῶν λαγόνων τῆς ὅλης ζωογόνου Θεότητος, ἐν ᾗ περιέχονται πάσης ζωῆς πηγαί, θείας ἀγγελικῆς δαιμονίας ψυχικῆς φυσικῆς. ὁ δὲ θεολόγος ὁ παρ’ Ἕλλησιν [Hes. theog. 453s] Ἥραν αὐτὴν προσείρηκε μετὰ τῆς Ἑστίας ἀναφανεῖσαν ἀπὸ τῆς μεγίστης Ῥέας, ἥ περιεῖληφεν ἀπάσας τὰς ζωογονικὰς δυνάμεις, ἐπὶ τέλει καὶ αὐτὴν ἀποτίκτουσα τὴν Φύσιν, εἰ καὶ συντάττει τῷ δημιουργῷ τὴν Ἥραν ὡς μητέρα πατρί, καὶ πάσης τῆς Τιτανικῆς διαιρέσεως ἐξάρχον αὐτὴν παραδίδωσι τῆς [τε] ἐν ψυχαῖς θεουμένης κατὰ τὰς μοῖρας διακρίσεως αἰτίαν. ὁ δὲ Πλάτων κρατῆρα, καὶ τὸ κράμα καὶ τὰς μοῖρας ἀπολαμβάνων· ἐκεῖνος γὰρ αἴτιος τῆς τῶν μοιρῶν διαιρέσεως· διὸ καὶ οὐ πρότερον διαιρεῖ, πρὶν ἐν τῷ κρατῆρι τὰ γένη σπαρή. συλλήβδην οὖν ἡμεῖς ἀπὸ τούτων ὁρμηθῖντες εἴπωμεν, ὅτι ἄρα ὡς μὲν ὁ κρατὴρ ἕτερος τοῦ δημιουργοῦ, δῆλον (καὶ γὰρ πανταχοῦ διέστηκεν ὁ κιρνὰς ὁ κρατὴρ τὰ κιρνάμενα ἀλλήλων)· ἐπεὶ δὲ ἕτερος, ὅτι μὲν ψυχογονικὸς ἐστι, καὶ τοῦτο φανερόν (οὔτε γὰρ τὸν νοῦν παράγων οὔτε σωματουργῶν\"}"
+  },
+  {
+   "corrected_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"cts\": \"urn:cts:greekLit:tlg4036.tlg010\", \"edition\": \"qwen36-proclus_timaeus_v3-singlecol\", \"locus\": \"proclus_timaeus_v3_0283.101\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"αἰτιῶν προϊοῦσαν ἀπεργασίαν· ὑφίστησι γὰρ αὐτὰ καὶ ὁ τῆς σωματικῆς ἀπάσης ὑποστάσεως ποιητής, ὁ τοῖς θεοῖς τὰς ἕδρας ἐν τῷ κόσμῳ προευτρεπίζων (οὕτος γὰρ ὑποδέχεται καὶ τὰς ψυχὰς ἀπὸ τοῦ νοητοῦ στέλλομένας εἰς τὸν κόσμον καὶ δίδωσιν οἴκους ἄλλους ἄλλαις), ὑφίστησι δὲ καὶ αὐτὸς ὁ δημιουργὸς τοῦ παντὸς καὶ πρῶτος οὗτος. διὸ καὶ νῦν αὐτὰς εἰς τὰ ὀχήματα ἐμβιβάζει, δῆλον ὅτι τὸ ὄχημα παραγαγών· οὐ γὰρ ἦν ἐν τοῖς προειρημένοις τοῦτο πλασθέν, ἀλλ’ αὐτὸς ὁ δημιουργὸς καὶ τοῦτο μετὰ τῶν ὅλων ὑποστησας ἐμβιβάζει τὰς ψυχὰς καὶ δίδωσιν αὐταῖς τὴν ἀρχὴν τῶν οἰκείων ὀργάνων· καὶ γὰρ ζώων ἐστὶ δημιουργὸς καὶ πληρωμάτων τοῦ παντός· ὥστε οὐ μόνας ἂν παράγοι τὰς ψυχὰς, ἀλλὰ μετὰ ὀχημάτων οἰκείων. καὶ τὸ θαυμαστὸν ὄντως καὶ ἀπόρρητον τῆς Πλάτωνος διανοίας θέαμα, τὸ μὴ λαβόντα τὸν δημιουργὸν ἀπὸ τῶν ἤδη παρηγμένων ὁλοτήτων πλάσαι τὰ ὀχήματα ταῦτα, καθάπερ οὔδὲ τὰ τῶν πλανήτων οὔδὲ τὰ τῶν ἀπλανῶν, ἀλλ’ αὐτὸν φάναι καὶ ταῦτα ποιῆσαι τῶν νέων θεῶν μόρια δανειζομένων καὶ ἐξ ἐκείνων τὰ σώματα συμπηγνύντων, τοῦτο δ’ οὖν τεκμήριον ἔναργὲς τοῦ καὶ τούτων ἕκαστον τῶν ὀχημάτων αὐτοσύστατόν πῶς εἶναι καὶ μὴ κατὰ ἀφαίρεσιν ἄλλων δεδημιουργημένον, ἵνα μὴ καὶ ἀναχύσεως δέηται τῆς εἰς ἄλλο πάλιν· πᾶν γὰρ τὸ κατὰ ἀποτομὴν ἄλλων ὑφιστάμενον σὺν ἐλαττώσει τοῦ ὅλου πάντως ἀποτεμνόμενον ἀνάγκη τῷ ὅλῳ πάντως ἀποδίδοσθαι· μένειν γὰρ δεῖ τὸ ὅλον ἀεὶ ὅλον ἕκαστον ὄν, διὸ καὶ αἰδίόν ἐστι πᾶν τὸ τοιοῦτον ὄχημα τῆς ψυχῆς καὶ ἀεὶ τὸ αὐτὸ τῆς αὐτῆς ἐξήρτηται· πέφυκε γὰρ οὕτως ἕκαστον, ὡς ὑπὸ τοῦ δημιουργοῦ γέγονε· καὶ πῶς γὰρ ἂν ἔτι τὴν ψυχὴν ἐγκόσμιον φυλάττοιμεν τὸ ὄχημα φθεῖροντες; οὐ γὰρ μηδὲν ἐστὶν ἐν τῷ παντί, τοῦτο πῶς ἔτι λέγειν ἐγκόσμιον δυνατόν; εἴτε γὰρ κρείττους εἶεν τῆς μετὰ τῶν ὀχημάτων ζωῆς, ἔσονται κρείττους καὶ αὐτῶν τῶν θείων ψυχῶν, εἴτε καταδεέστεραι, πῶς γενομένας αὐτὰς εὐθὺς ὁ δημιουργὸς εἰσοικίζει, καθάπερ\", \"corrections\": [\"scan-reading-review\"]}",
+   "index": 9818,
+   "locus": "proclus_timaeus_v3_0283.101",
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"cts\": \"urn:cts:greekLit:tlg4036.tlg010\", \"edition\": \"qwen36-proclus_timaeus_v3-singlecol\", \"locus\": \"proclus_timaeus_v3_0283.101\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"αἰτιῶν προϊοῦσαν ἀπεργασίαν· ὑφίστησι γὰρ αὐτὰ καὶ ὁ τῆς σωματικῆς ἀπάσης ὑποστάσεως ποιητής, ὁ τοῖς θεοῖς τὰς ἕδρας ἐν τῷ κόσμῳ προευτρεπίζων (οὕτος γὰρ ὑποδέχεται καὶ τὰς ψυχὰς ἀπὸ τοῦ νοητοῦ στέλλομένας εἰς τὸν κόσμον καὶ δίδωσιν οἴκους ἄλλους ἄλλαις), ὑφίστησι δὲ καὶ αὐτὸς ὁ δημιουργὸς τοῦ παντὸς καὶ πρῶτος οὗτος. διὸ καὶ νῦν αὐτὰς εἰς τὰ ὀχήματα ἐμβιβάζει, δῆλον ὅτι τὸ ὄχημα παραγαγών· οὐ γὰρ ἦν ἐν τοῖς προειρημένοις τοῦτο πλασθέν, ἀλλ’ αὐτὸς ὁ δημιουργὸς καὶ τοῦτο μετὰ τῶν ὅλων ὑποστησας ἐμβιβάζει τὰς ψυχὰς καὶ δίδωσιν αὐταῖς τὴν ἀρχὴν τῶν οἰκείων ὀργάνων· καὶ γὰρ ζώων ἐστὶ δημιουργὸς καὶ πληρωμάτων τοῦ παντός· ὥστε οὐ μόνας ἂν παράγοι τὰς ψυχὰς, ἀλλὰ μετὰ ὀχημάτων οἰκείων. καὶ τὸ θαυμαστὸν ὄντως καὶ ἀπόρρητον τῆς Πλάτωνος διανοίας θέαμα, τὸ μὴ λαβόντα τὸν δημιουργὸν ἀπὸ τῶν ἤδη παρηγμένων ὁλοτήτων πλάσαι τὰ ὀχήματα ταῦτα, καθάπερ οὔδὲ τὰ τῶν πλανήτων οὔδὲ τὰ τῶν ἀπλανῶν, ἀλλ’ αὐτὸν φάναι καὶ ταῦτα ποιῆσαι τῶν νέων θεῶν μόρια δανειζομένων καὶ ἐξ ἐκείνων τὰ σώματα συμπηγνύντων, τοῦτο δ’ οὖν τεκμήριον ἔναργὲς τοῦ καὶ τούτων ἕκαστον τῶν ὀχημάτων αὐτοσυστατὸν πῶς εἶναι καὶ μὴ κατὰ ἀφαίρεσιν ἄλλων δεδημιουργημένον, ἵνα μὴ καὶ ἀναχύσεως δέηται τῆς εἰς ἄλλο πάλιν· πᾶν γὰρ τὸ κατὰ ἀποτομὴν ἄλλων ὑφιστάμενον σὺν ἐλαττώσει τοῦ ὅλου πάντως ἀποτεμνόμενον ἀνάγκη τῷ ὅλῳ πάντως ἀποδίδοσθαι· μένειν γὰρ δεῖ τὸ ὅλον ἀεὶ ὅλον ἕκαστον ὄν, διὸ καὶ αἰδίόν ἐστι πᾶν τὸ τοιοῦτον ὄχημα τῆς ψυχῆς καὶ ἀεὶ τὸ αὐτὸ τῆς αὐτῆς ἐξήρτηται· πέφυκε γὰρ οὕτως ἕκαστον, ὡς ὑπὸ τοῦ δημιουργοῦ γέγονε· καὶ πῶς γὰρ ἂν ἔτι τὴν ψυχὴν ἐγκόσμιον φυλάττοιμεν τὸ ὄχημα φθεῖροντες; οὐ γὰρ μηδὲν ἐστὶν ἐν τῷ παντί, τοῦτο πῶς ἔτι λέγειν ἐγκόσμιον δυνατόν; εἴτε γὰρ κρείττους εἶεν τῆς μετὰ τῶν ὀχημάτων ζωῆς, ἔσονται κρείττους καὶ αὐτῶν τῶν θείων ψυχῶν, εἴτε καταδεέστεραι, πῶς γενομένας αὐτὰς εὐθὺς ὁ δημιουργὸς εἰσοικίζει, καθάπερ\"}"
+  },
+  {
+   "corrected_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"cts\": \"urn:cts:greekLit:tlg4036.tlg010\", \"edition\": \"qwen36-proclus_timaeus_v3-singlecol\", \"locus\": \"proclus_timaeus_v3_0322.101\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"δὲ μετὰ τῶν ὅλων, ὥσπερ τὰ ἄστρα, καὶ ἔστι πάντα ὄργανα χρόνου· καὶ γὰρ πάντες οἱ ἀπλανεῖς καὶ πᾶς ἐγκόσμιος θεὸς κινούμενοι κατὰ κύκλον πάντως ἔχουσι περιοδικούς χρόνους, καθ’ οὓς ὁ πᾶς μετρεῖται χρόνος τοῦ κοσμικοῦ βίου, καὶ κοινὰς ἔχουσι πρὸς ἐκεῖνον καὶ πρὸς ἀλλήλους ἀποκαταστάσεις. αὐτὸς δὲ τούτων μόνων ἐμνημόνευσεν, ὧν εἶχεν ἐκ τῆς αἰσθήσεως τοὺς ἀποκαταστατικοὺς χρόνους, διελὼν δὲ τὸν κόσμον εἰς τε οὐρανὸν καὶ γένεσιν παρέλαβεν ἀφ’ ἑκατέρου τὸ ἔσχατον κατὰ τὴν θέσιν, σελήνην καὶ γῆν, καὶ ἥρκεσθη τούτοις, διότι περὶ τῆς τῶν ἔσχατων ἤν ψυχῶν διαιρέσεως ὁ λόγος καὶ περὶ τῆς τῶν μερικωτάτων ὀχημάτων σπορᾶς, ἃ καὶ μεταβάλλειν πέφυκε καὶ πελάζειν τοῖς παχυτάτοις τῶν ὀγκῶν καὶ δύνειν κατ’ αὐτῶν. τρίτον δὲ ἐπὶ τούτοις κἀκεῖνο γιγνώσκειν ἄξιον, ὅτι σπείρεται ὄχηματα καὶ περὶ τοὺς ἀπλανεῖς ἀστέρας· πᾶσα γὰρ τοῦ κόσμου μερὶς πλήρης ἐστὶ ψυχῶν μερικῶν ὑπεστρωμένων τοῖς διαζωσαμένοις αὐτὴν θεοῖς καὶ συνεπομένη τοῖς ἐξημμένοις αὐτῶν δαίμοσιν. εἰ δὲ ὑπὲρ τὴν Κρονίαν σφαῖραν γίγνεται τι τῶν μερικῶν τούτων σωμάτων ἢ πάντα ἐν ταῖς πλανωμέναις ἐστὶ κατ’ οἰκειότητα τεταγμένα τῶν ἀπλανῶν ἀστρων, ἐπιστάσεως ἄξιον· ἐπεὶ καὶ αὐτῶν τῶν πλανωμένων ἄλλους πρὸς ἄλλα τῶν ζωδίων ὠκειῶσθαι φασιν οἱ ταῦτα δεινοί. θαυμαστὸν οὖν οὐδέν, εἰ ἐν ταῖς πλανωμέναις ὄντα τὰ τῶν ψυχῶν ὄχηματα συμπεριάγοιτο τὰ μὲν ἄλλοις, τὰ δὲ ἄλλοις τῶν ἀπλανῶν ἀστέρων· εὐλογώτερον γὰρ τοῦτο μᾶλλον ἄν τις δόξειεν, ἢ καὶ ὑπὲρ τὴν Κρονίαν αὐτὰ σφαῖραν ποιεῖν· τῇ γὰρ ποικιλίᾳ τῆς ζωῆς καὶ τῇ εἰς γένεσιν ὁρπὴ καὶ τῇ συμμίκτῳ φύσει τῶν κυκλοφορουμένων καὶ τῶν εὐθυπορούντων οἰκειότερος οὗτος ὁ τόπος. κάλλιον δὲ λέγειν, ὅτι καὶ περὶ τοὺς ἀπλανεῖς γίνεται σπορὰ τῶν ὀχημάτων, καὶ ὅτι ἄνεισι καὶ μέχρι τῆς σφαῖρας ἐκείνης τὰ κεκαθαρμένα καὶ ἀστροειδῆ καὶ εὐλυτα, ζωὴν ἀπλὴν ἔχοντα καὶ κίνησιν\", \"corrections\": [\"scan-reading-review\"]}",
+   "index": 10090,
+   "locus": "proclus_timaeus_v3_0322.101",
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"cts\": \"urn:cts:greekLit:tlg4036.tlg010\", \"edition\": \"qwen36-proclus_timaeus_v3-singlecol\", \"locus\": \"proclus_timaeus_v3_0322.101\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"δὲ μετὰ τῶν ὅλων, ὥσπερ τὰ ἄστρα, καὶ ἔστι πάντα ὄργανα χρόνου· καὶ γὰρ πάντες οἱ ἀπλανεῖς καὶ πᾶς ἐγκόσμιος θεὸς κινούμενοι κατὰ κύκλον πάντως ἔχουσι περιοδικούς χρόνους, καθ’ οὓς ὁ πᾶς μετρεῖται χρόνος τοῦ κοσμικοῦ βίου, καὶ κοινὰς ἔχουσι πρὸς ἐκεῖνον καὶ πρὸς ἀλλήλους ἀποκαταστάσεις. αὐτὸς δὲ τούτων μόνων ἐμνημόνευσεν, ὧν εἶχεν ἐκ τῆς αἰσθήσεως τοὺς ἀποκαταστατικοὺς χρόνους, διελὼν δὲ τὸν κόσμον εἰς τε οὐρανὸν καὶ γένεσιν παρέλαβεν ἀφ’ ἑκατέρου τὸ ἔσχατον κατὰ τὴν θέσιν, σελήνην καὶ γῆν, καὶ ἥρκεσθη τούτοις, διότι περὶ τῆς τῶν ἔσχατων ἤν ψυχῶν διαιρέσεως ὁ λόγος καὶ περὶ τῆς τῶν μερικωτάτων ὀχημάτων σπορᾶς, ἃ καὶ μεταβάλλειν πέφυκε καὶ πελάζειν τοῖς παχυτάτοις τῶν ὀγκῶν καὶ δύνειν κατ’ αὐτῶν. τρίτον δὲ ἐπὶ τούτοις κάκεινο γιγνώσκειν ἄξιον, ὅτι σπείρεται ὄχηματα καὶ περὶ τοὺς ἀπλανεῖς ἀστέρας· πᾶσα γὰρ τοῦ κόσμου μερὶς πλήρης ἐστὶ ψυχῶν μερικῶν ὑπεστρωμένων τοῖς διαζωσαμένοις αὐτὴν θεοῖς καὶ συνεπομένη τοῖς ἐξημμένοις αὐτῶν δαίμοσιν. εἰ δὲ ὑπὲρ τὴν Κρονίαν σφαῖραν γίγνεται τι τῶν μερικῶν τούτων σωμάτων ἢ πάντα ἐν ταῖς πλανωμέναις ἐστὶ κατ’ οἰκειότητα τεταγμένα τῶν ἀπλανῶν ἀστρων, ἐπιστάσεως ἄξιον· ἐπεὶ καὶ αὐτῶν τῶν πλανωμένων ἄλλους πρὸς ἄλλα τῶν ζωδίων ὠκειῶσθαι φασιν οἱ ταῦτα δεινοί. θαυμαστὸν οὖν οὐδέν, εἰ ἐν ταῖς πλανωμέναις ὄντα τὰ τῶν ψυχῶν ὄχηματα συμπεριάγοιτο τὰ μὲν ἄλλοις, τὰ δὲ ἄλλοις τῶν ἀπλανῶν ἀστέρων· εὐλογώτερον γὰρ τοῦτο μᾶλλον ἄν τις δόξειεν, ἢ καὶ ὑπὲρ τὴν Κρονίαν αὐτὰ σφαῖραν ποιεῖν· τῇ γὰρ ποικιλίᾳ τῆς ζωῆς καὶ τῇ εἰς γένεσιν ὁρπὴ καὶ τῇ συμμίκτῳ φύσει τῶν κυκλοφορουμένων καὶ τῶν εὐθυπορούντων οἰκειότερος οὗτος ὁ τόπος. κάλλιον δὲ λέγειν, ὅτι καὶ περὶ τοὺς ἀπλανεῖς γίνεται σπορὰ τῶν ὀχημάτων, καὶ ὅτι ἄνεισι καὶ μέχρι τῆς σφαῖρας ἐκείνης τὰ κεκαθαρμένα καὶ ἀστροειδῆ καὶ εὐλυτα, ζωὴν ἀπλὴν ἔχοντα καὶ κίνησιν\"}"
+  },
+  {
+   "corrected_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"cts\": \"urn:cts:greekLit:tlg4036.tlg010\", \"edition\": \"qwen36-proclus_timaeus_v3-singlecol\", \"locus\": \"proclus_timaeus_v3_0338.101\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"λόγον· πᾶσα γὰρ ἡ γένεσις ἀπὸ ἀτελοῦς ἄρχεται καὶ ὁδῷ πρόεισιν ἐπὶ τὸ τέλειον. καὶ ἐπὶ μὲν τοῦ παντὸς ἀπὸ νοῦ καὶ ψυχῆς ἡ δημιουργία προῆει μέχρι τῶν σωμάτων (ἄχρονος γὰρ ἡ ἀπογέννησις), ἐπὶ δὲ τῶν θνητῶν ζῴων ἀπὸ σωμάτων ἄρχεται ἡ γένεσις· ἐγχρονος γὰρ ἐστι, πᾶν δὲ τὸ κατὰ χρόνον γιγνόμενον ἐκ τοῦ ἀτελοῦς ἄρχεται τῆς γενέσεως, ὥστε καὶ εἴ τι μὴ ἐκ τοῦ ἀτελοῦς ἄρχοιτο, τοῦτο οὐ κατὰ χρόνον γέγονεν· ὥστε τὸ πᾶν οὐ κατὰ χρόνον γέγονεν· οὐ γὰρ σῶμα πρότερον ὑπέστησεν ὁ δημιουργός, ἀλλὰ ψυχήν, ὡς προείρηκεν. ὁ δηλοῖ τὴν λεγομένην γένεσιν ἀγέννητον ἐπ’ αὐτοῦ καὶ τὴν σύνθεσιν ἀθρόαν ὑπάρχειν. καὶ ἐπὶ μὲν τοῦ παντὸς προὑφίστατο τὸ ὅλον τῶν μερῶν καὶ τὸ ἐν τοῦ πλήθους, ἐπὶ δὲ τῶν θνητῶν τὰ πολλὰ πρὸ τοῦ ἑνὸς ἀπογεννᾶται, καὶ συντηκόμενα ταῦτα διὰ τῶν πυκνῶν γόμφων ἐν ἀποτελεῖ· σώματα μὲν γὰρ ἁπλῶ συντήκεται, τὰ δὲ συντακέντα γομφοῦται, τὰ δὲ γομφωθέντα ζωοποιεῖται, τὰ δὲ ζωοποιηθέντα συναρμόζεται πρὸς τὴν ἀθάνατον ψυχήν. ἐκ δὴ τούτων κάκεινο δῆλον, ὅτι τὴν εἴσκρισιν τῆς ψυχῆς κατὰ Πλάτωνα γίγνεσθαι ὀφείλον ἅμα τῇ προόδῳ τοῦ βρέφους· τότε γὰρ τέλειόν ἐστι τὸ κῦμα καὶ οὐ πρότερον· οὐ γὰρ τέλειον αὐτὸ γεγονὸς ἐνδον ἡ φύσις κατέχει μάτην. ὅταν οὖν ἐν γένηται καὶ ὅλον τὸ σῶμα, τότε ἡ ἀθάνατος ψυχὴ περὶ αὐτὸ καταδεῖται. γίγνεται δὲ ἐν, ὅταν τέλειον, τέλειον δέ, ὅταν προέλθῃ· μένον γὰρ ἄλλου μέρος ἐστίν. οὐκ ἄρα εἰς τὸ σπέρμα ἡ ψυχὴ ἐνδεῖται παρὰ τῶν θεῶν οὔδὲ τῷ σπέρματι συγκαταβάλλεται, καθάπερ οἴονται τινες, ἀλλὰ ἤδη γενομένῳ τῷ σώματι συνάπτονται αὐτῆς αἱ περίοδοι· ποῦ γὰρ ἐν τῷ σπέρματι σῶμα ἐν ἐστιν ἐκ πολλῶν καὶ πυκνῶν γόμφων γεγονός; ὅταν ἄρα τέλεον ἀπεργασθῇ τὸ ὄργανον, τότε οἱ θεοὶ συνδέουσι τὴν χρησομένην αὐτῷ ψυχήν. ταῦτα καὶ περὶ τούτου. περίοδους δὲ ψυχῆς λέγει τὰς ἐνεργ-\", \"corrections\": [\"scan-reading-review\"]}",
+   "index": 10235,
+   "locus": "proclus_timaeus_v3_0338.101",
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"cts\": \"urn:cts:greekLit:tlg4036.tlg010\", \"edition\": \"qwen36-proclus_timaeus_v3-singlecol\", \"locus\": \"proclus_timaeus_v3_0338.101\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"λόγον· πᾶσα γὰρ ἡ γένεσις ἀπὸ ἀτελοῦς ἄρχεται καὶ ὁδῷ πρόεισιν ἐπὶ τὸ τέλειον. καὶ ἐπὶ μὲν τοῦ παντὸς ἀπὸ νοῦ καὶ ψυχῆς ἡ δημιουργία προῆει μέχρι τῶν σωμάτων (ἄχρονος γὰρ ἡ ἀπογέννησις), ἐπὶ δὲ τῶν θνητῶν ζῴων ἀπὸ σωμάτων ἄρχεται ἡ γένεσις· ἐγχρονος γὰρ ἐστι, πᾶν δὲ τὸ κατὰ χρόνον γιγνόμενον ἐκ τοῦ ἀτελοῦς ἄρχεται τῆς γενέσεως, ὥστε καὶ εἴ τι μὴ ἐκ τοῦ ἀτελοῦς ἄρχοιτο, τοῦτο οὐ κατὰ χρόνον γέγονεν· ὥστε τὸ πᾶν οὐ κατὰ χρόνον γέγονεν· οὐ γὰρ σῶμα πρότερον ὑπέστησεν ὁ δημιουργός, ἀλλὰ ψυχήν, ὡς προεῖρηκεν. ὁ δηλοῖ τὴν λεγομένην γένεσιν ἀγέννητον ἐπ’ αὐτοῦ καὶ τὴν σύνθεσιν ἀθρόαν ὑπάρχειν. καὶ ἐπὶ μὲν τοῦ παντὸς προὑφίστατο τὸ ὅλον τῶν μερῶν καὶ τὸ ἐν τοῦ πλήθους, ἐπὶ δὲ τῶν θνητῶν τὰ πολλὰ πρὸ τοῦ ἑνὸς ἀπογεννᾶται, καὶ συντηκόμενα ταῦτα διὰ τῶν πυκνῶν γόμφων ἐν ἀποτελεῖ· σώματα μὲν γὰρ ἁπλῶ συντήκεται, τὰ δὲ συντακέντα γομφοῦται, τὰ δὲ γομφωθέντα ζωοποιεῖται, τὰ δὲ ζωοποιηθέντα συναρμόζεται πρὸς τὴν ἀθάνατον ψυχήν. ἐκ δὴ τούτων κάκεινο δῆλον, ὅτι τὴν εἴσκρισιν τῆς ψυχῆς κατὰ Πλάτωνα γίγνεσθαι ὀφείλον ἅμα τῇ προόδῳ τοῦ βρέφους· τότε γὰρ τέλειόν ἐστι τὸ κῦμα καὶ οὐ πρότερον· οὐ γὰρ τέλειον αὐτὸ γεγονὸς ἐνδον ἡ φύσις κατέχει μάτην. ὅταν οὖν ἐν γένηται καὶ ὅλον τὸ σῶμα, τότε ἡ ἀθάνατος ψυχὴ περὶ αὐτὸ καταδεῖται. γίγνεται δὲ ἐν, ὅταν τέλειον, τέλειον δέ, ὅταν προέλθῃ· μένον γὰρ ἄλλου μέρος ἐστίν. οὐκ ἄρα εἰς τὸ σπέρμα ἡ ψυχὴ ἐνδεῖται παρὰ τῶν θεῶν οὔδὲ τῷ σπέρματι συγκαταβάλλεται, καθάπερ οἴονται τινες, ἀλλὰ ἤδη γενομένῳ τῷ σώματι συνάπτονται αὐτῆς αἱ περίοδοι· ποῦ γὰρ ἐν τῷ σπέρματι σῶμα ἐν ἐστιν ἐκ πολλῶν καὶ πυκνῶν γόμφων γεγονός; ὅταν ἄρα τέλεον ἀπεργασθῇ τὸ ὄργανον, τότε οἱ θεοὶ συνδέουσι τὴν χρησομένην αὐτῷ ψυχήν. ταῦτα καὶ περὶ τούτου. περίοδους δὲ ψυχῆς λέγει τὰς ἐνεργ-\"}"
+  },
+  {
+   "corrected_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"cts\": \"urn:cts:greekLit:tlg4036.tlg010\", \"edition\": \"qwen36-proclus_timaeus_v3-singlecol\", \"locus\": \"proclus_timaeus_v3_0339.101\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"γείας αὐτῆς τὰς εἰς τὸ ζῶον προϊούσας καὶ τὰς δυνάμεις τὰς διπτάς, τὴν τε ταύτου· καὶ θάτερον. πᾶσα ἄρα  κάτεισιν ἡ ψυχὴ κατὰ Πλάτωνα· δύο γὰρ μόνους αὐτῇ δέδωκε κύκλους καὶ δύο περιόδους, καὶ ἀμφοτέρας κατήγαγεν. ὥστε, ὅπερ Πλωτῖνός φησι, νεώτερος ἂν εἴη λόγος ὁ μὴ πᾶσαν αὐτὴν κατιέναι διαταττόμενος. τοῦτο μὲν οὖν τοιοῦτον. τοὺς δὲ ‘πυκνοὺς γόμφους’ οἳ μὲν τὴν τῶν τριγώνων στοιχείων συνάρμοσιν ἠκούσαν, ὁ δὲ Ἰάμβλιχος τὴν τῶν φυσικῶν λόγων κοινωνίαν, ὥσπερ τὴν σύντηξιν αὐτῶν τὴν δημιουργικὴν συνοχὴν καὶ ἕνωσιν. ἡμεῖς δὲ εἴπομεν, τίνες οἱ γόμφοι καὶ τίνες αἱ κολλήσεις καὶ τίνες αἱ συντήξεις καὶ τίς ἡ διὰ τούτων πάντων τῇ φύσει προσήκουσα θεωρία. Αἱ δὲ εἰς ποταμὸν ἐνδεθεῖσαι πολὺν οὔτε ἐκράτουν οὔτε ἐκρατοῦντο 43A. Τὴν ψυχὴν τῷ σώματι συνῆψεν ἀμέσως, πάντα τὰ περὶ καθόδου ψυχῆς ὑπεκτεμὼν προβλήματα, τὸν ‘προφήτην’, τοὺς ‘κλήρους’, τοὺς ‘βίους’, τὰς ‘αἱρέσεις’, τὸν ‘δαίμονα’, τὴν ‘ἐν τῷ πεδίῳ τῆς Ἀλήθης κατασκήνωσιν’, τοὺς ‘ὕπνους’, τὸ ‘πόμα τῆς Ἀλήθης’, τὰς ‘βροντὰς’ καὶ πάντα, ὅσα ὁ ἐν Πολιτείᾳ X 617DE 621AB μῦθος διεξῆλθεν. ἀλλ’ οὐδὲ  τὰ μετὰ τὴν ἔξοδον αὐτῆς ἐν τούτοις παραδώσει δέματα, τοὺς ‘ποταμούς’, τὸν ‘Τάρταρον’, τοὺς ‘ἀγρίους ἐκείνους καὶ διαπύρους’ δαίμονας, τοὺς ‘ἄσπαλάθους’, τὸ ‘στόμιον’, τὴν ‘τρίοδον’, τοὺς ‘δικαστάς’, περὶ ὧν ὁ τε ἐν Πολιτείᾳ X 621C 615E 616A καὶ ὁ ἐν Γοργίᾳ 524A 523E καὶ ὁ ἐν Φαίδωνι 111D 112A μῦθος ἀνεδίδασκε. τίς οὖν, φαίης ἂν, αἰτία τῆς τούτων παραλείψεως; ὅτι, φήσω, τὸ πρέπον διασώζει τῇ τοῦ διαλόγου προθέσει καὶ τῆς περὶ ψυχῆς θεωρίας ὅσον φυσικὸν ἐν τούτοις παραλαμβάνει, τὴν πρὸς τὸ σῶμα τῆς ψυχῆς ὁμιλίαν παραδιδούς. ὁ δὴ καὶ Ἀριστοτέλης ζηλῶσας ἐν τῇ Περὶ ψυχῆς πραγματείᾳ φυσικῶς <pg>Q D (5)</pg> 9 s σύνταξιν Q 11 εἴπομεν 5 : εἴπωμεν Q D 12 συντάξεις Q τῇ φύσει om Q 14 s ἐκράτουν οὔτε om D 27 ἀνεδίδασκαν D\", \"corrections\": [\"scan-reading-review\"]}",
+   "index": 10237,
+   "locus": "proclus_timaeus_v3_0339.101",
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"cts\": \"urn:cts:greekLit:tlg4036.tlg010\", \"edition\": \"qwen36-proclus_timaeus_v3-singlecol\", \"locus\": \"proclus_timaeus_v3_0339.101\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"γείας αὐτῆς τὰς εἰς τὸ ζῶον προϊούσας καὶ τὰς δυνάμεις τὰς διπτάς, τὴν τε ταύτου· καὶ θάτερον. πᾶσα ἄρα  κάτεισιν ἡ ψυχὴ κατὰ Πλάτωνα· δύο γὰρ μόνους αὐτῇ δέδωκε κύκλους καὶ δύο περιόδους, καὶ ἀμφοτέρας κατήγαγεν. ὥστε, ὅπερ Πλωτῖνός φησι, νεώτερος ἂν εἴη λόγος ὁ μὴ πᾶσαν αὐτὴν κατιέναι διαταττόμενος. τοῦτο μὲν οὖν τοιοῦτον. τοὺς δὲ ‘πυκνοὺς γόμφους’ οἱ μὲν τὴν τῶν τριγώνων στοιχείων συνάρμοσιν ἠκούσαν, ὁ δὲ Ἰάμβλιχος τὴν τῶν φυσικῶν λόγων κοινωνίαν, ὥσπερ τὴν σύντηξιν αὐτῶν τὴν δημιουργικὴν συνοχὴν καὶ ἕνωσιν. ἡμεῖς δὲ εἴπομεν, τίνες οἱ γόμφοι καὶ τίνες αἱ κολλήσεις καὶ τίνες αἱ συντήξεις καὶ τίς ἡ διὰ τούτων πάντων τῇ φύσει προσήκουσα θεωρία. Αἱ δὲ εἰς ποταμὸν ἐνδεθεῖσαι πολὺν οὔτε ἐκράτουν οὔτε ἐκρατοῦντο 43A. Τὴν ψυχὴν τῷ σώματι συνῆψεν ἀμέσως, πάντα τὰ περὶ καθόδου ψυχῆς ὑπεκτεμὼν προβλήματα, τὸν ‘προφήτην’, τοὺς ‘κλήρους’, τοὺς ‘βίους’, τὰς ‘αἱρέσεις’, τὸν ‘δαίμονα’, τὴν ‘ἐν τῷ πεδίῳ τῆς Ἀλήθης κατασκήνωσιν’, τοὺς ‘ὕπνους’, τὸ ‘πόμα τῆς Ἀλήθης’, τὰς ‘βροντὰς’ καὶ πάντα, ὅσα ὁ ἐν Πολιτείᾳ X 617DE 621AB μῦθος διεξῆλθεν. ἀλλ’ οὐδὲ  τὰ μετὰ τὴν ἔξοδον αὐτῆς ἐν τούτοις παραδώσει δέματα, τοὺς ‘ποταμούς’, τὸν ‘Τάρταρον’, τοὺς ‘ἀγρίους ἐκείνους καὶ διαπύρους’ δαίμονας, τοὺς ‘ἄσπαλάθους’, τὸ ‘στόμιον’, τὴν ‘τρίοδον’, τοὺς ‘δικαστάς’, περὶ ὧν ὁ τε ἐν Πολιτείᾳ X 621C 615E 616A καὶ ὁ ἐν Γοργίᾳ 524A 523E καὶ ὁ ἐν Φαίδωνι 111D 112A μῦθος ἀνεδίδασκε. τίς οὖν, φαίης ἂν, αἰτία τῆς τούτων παραλείψεως; ὅτι, φήσω, τὸ πρέπον διασώζει τῇ τοῦ διαλόγου προθέσει καὶ τῆς περὶ ψυχῆς θεωρίας ὅσον φυσικὸν ἐν τούτοις παραλαμβάνει, τὴν πρὸς τὸ σῶμα τῆς ψυχῆς ὁμιλίαν παραδιδούς. ὁ δὴ καὶ Ἀριστοτέλης ζηλῶσας ἐν τῇ Περὶ ψυχῆς πραγματείᾳ φυσικῶς <pg>Q D (5)</pg> 9 s σύνταξιν Q 11 εἴπομεν 5 : εἴπωμεν Q D 12 συντάξεις Q τῇ φύσει om Q 14 s ἐκράτουν οὔτε om D 27 ἀνεδίδασκαν D\"}"
+  },
+  {
+   "corrected_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"cts\": \"urn:cts:greekLit:tlg4036.tlg010\", \"edition\": \"qwen36-proclus_timaeus_v3-singlecol\", \"locus\": \"proclus_timaeus_v3_0368.102\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"καταμελήσας δέ, χωλὴν τοῦ βίου διαπορευθεὶς ζωήν, ἄτελῆς καὶ ἀνόητος εἰς \\\"Ἅιδου πάλιν ἔρχεται [44 C].\", \"corrections\": [\"freq\", \"scan-reading-review\"]}",
+   "index": 10422,
+   "locus": "proclus_timaeus_v3_0368.102",
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"cts\": \"urn:cts:greekLit:tlg4036.tlg010\", \"edition\": \"qwen36-proclus_timaeus_v3-singlecol\", \"locus\": \"proclus_timaeus_v3_0368.102\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"καταμελήσας δέ, χωλὴν τοῦ βίου διαπορευθεὶς ζωήν, ἄτελῆς καὶ ἀνόητος εἰς \\\"Αἰδοῦ πάλιν ἔρχεται [44 C].\", \"corrections\": [\"freq\"]}"
+  },
+  {
+   "corrected_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"cts\": \"urn:cts:greekLit:tlg4036.tlg010\", \"edition\": \"qwen36-proclus_timaeus_v3-singlecol\", \"locus\": \"proclus_timaeus_v3_0368.103\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"\\\"Ὅτι καὶ ἡ τῆς φύσεως κίνησις δρᾷ τι καὶ ἡ τῆς πολιτικῆς παιδεία, δηλοῖ διὰ τούτων ὁ φιλόσοφος· ἄτελῆ γὰρ ἀποκαλεῖ τὸν μὴ τυχόντα τῆς ὀρθῆς τροφῆς καὶ παιδεύσεως, ὥσπερ ὁ λελωβημένους ἔχων τοὺς πόδας βαδίζει μέν, οὐ καλῶς δέ. οὗτος δὲ οὔτε πάντη τῶν κινητικῶν ἐστέρηται μερῶν οὔτε ἀρτίοις αὐτοῖς χρῆται καὶ τελείοις. κατὰ τὸν C αὐτὸν οὖν τρόπον καὶ ὁ ἑαυτοῦ καταμελήσας (οὗτος δέ ἐστιν ὁ τῷ κάτω βλέπειν ἀφεὶς τὴν ἑαυτοῦ γνώσιν) χωλὴν τοῦ βίου διαπορευθεὶς ὁδόν, ὡς κατὰ θάτερα μόνον προκόψας, ἐφ’ ὅσον ἐκίνησεν ἡ φύσις, ἄτελῆς, φησίν, εἰς \\\"Ἅιδου πάλιν ἔρχεται καὶ ἀνόητος, οὐ δυνηθεὶς τελειώσασθαι τὸν ἑαυτοῦ νοῦν· τὸ δὲ πάλιν, διότι καὶ οἱ ζῶντες ἐκ τῶν τεθνεώτων εἰσί· καὶ τὸ εἰς \\\"Ἅιδου τὸ σκοτεινὸν δηλοῖ καὶ τὸ ἄλαμπές· οὐ γὰρ ποὺ ταύταις παρὰ τὸν ἄγαθὸν ἐστι καὶ φρόνιμον Θεὸν ἡ ἄφιξις, ἀλλὰ διὰ τοῦ καταγωγοῦ στομίου εἰς τὸν ὑποχθόνιον τόπον· τὸ γὰρ ἑαυτὸ μὴ\", \"corrections\": [\"scan-reading-review\"]}",
+   "index": 10423,
+   "locus": "proclus_timaeus_v3_0368.103",
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"cts\": \"urn:cts:greekLit:tlg4036.tlg010\", \"edition\": \"qwen36-proclus_timaeus_v3-singlecol\", \"locus\": \"proclus_timaeus_v3_0368.103\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"\\\"Ὅτι καὶ ἡ τῆς φύσεως κίνησις δρᾷ τι καὶ ἡ τῆς πολιτικῆς παιδεία, δηλοῖ διὰ τούτων ὁ φιλόσοφος· ἄτελῆ γὰρ ἀποκαλεῖ τὸν μὴ τυχόντα τῆς ὀρθῆς τροφῆς καὶ παιδεύσεως, ὥσπερ ὁ λελωβημένους ἔχων τοὺς πόδας βαδίζει μέν, οὐ καλῶς δέ. οὗτος δὲ οὔτε πάντη τῶν κινητικῶν ἐστέρηται μερῶν οὔτε ἀρτίοις αὐτοῖς χρῆται καὶ τελείοις. κατὰ τὸν C αὐτὸν οὖν τρόπον καὶ ὁ ἑαυτοῦ καταμελήσας (οὗτος δέ ἐστιν ὁ τῷ κάτω βλέπειν ἀφεὶς τὴν ἑαυτοῦ γνώσιν) χωλὴν τοῦ βίου διαπορευθεὶς ὁδόν, ὡς κατὰ θάτερα μόνον προκόψας, ἐφ’ ὅσον ἐκίνησεν ἡ φύσις, ἄτελῆς, φησίν, εἰς \\\"Αἰδοῦ πάλιν ἔρχεται καὶ ἀνόητος, οὐ δυνηθεὶς τελειώσασθαι τὸν ἑαυτοῦ νοῦν· τὸ δὲ πάλιν, διότι καὶ οἱ ζῶντες ἐκ τῶν τεθνεώτων εἰσί· καὶ τὸ εἰς \\\"Αἰδοῦ τὸ σκοτεινὸν δηλοῖ καὶ τὸ ἄλαμπές· οὐ γὰρ ποὺ ταύταις παρὰ τὸν ἄγαθὸν ἐστι καὶ φρόνιμον Θεὸν ἡ ἄφιξις, ἀλλὰ διὰ τοῦ καταγωγοῦ στομίου εἰς τὸν ὑποχθόνιον τόπον· τὸ γὰρ ἑαυτὸ μὴ\"}"
+  },
+  {
+   "corrected_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v3-dpi400\", \"locus\": \"proclus_timaeus_v3_0485.15\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"πιμελή 396, 15\", \"ocr_dpi\": 400}",
+   "index": 12636,
+   "locus": "proclus_timaeus_v3_0485.15",
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v3-dpi400\", \"locus\": \"proclus_timaeus_v3_0485.15\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"πимελή 396, 15\", \"ocr_dpi\": 400}"
+  }
+ ],
+ "schema": "proclus-in-timaeum-reanchored-places-v1",
+ "stamp": "scan-reading-review",
+ "what": "Forms that two earlier records settled on rows of Proclus, In Timaeum vols. 2-3 that have left the served file, written on the served row that carries the same printed words, and the Greek letters of the one token with Cyrillic letters in the restored pages."
+}

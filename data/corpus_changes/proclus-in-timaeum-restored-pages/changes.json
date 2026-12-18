@@ -1,0 +1,2319 @@
+{
+ "counts": {
+  "label_before qwen36-proclus_timaeus_v2": 164,
+  "label_before qwen36-proclus_timaeus_v3": 112,
+  "pages": {
+   "proclus_timaeus_v2_0339": 31,
+   "proclus_timaeus_v3_0377": 7,
+   "proclus_timaeus_v3_0393": 3,
+   "proclus_timaeus_v3_0412": 31,
+   "proclus_timaeus_v3_0436": 15,
+   "proclus_timaeus_v3_0447": 47,
+   "proclus_timaeus_v3_0466": 16,
+   "proclus_timaeus_v3_0467": 18,
+   "proclus_timaeus_v3_0473": 36,
+   "proclus_timaeus_v3_0479": 2,
+   "proclus_timaeus_v3_0485": 30,
+   "proclus_timaeus_v3_0527": 40
+  },
+  "rows": 276,
+  "rows_stamped": 11,
+  "rows_v2": 31,
+  "rows_v3": 245,
+  "tokens": 2831,
+  "tokens_v2": 110,
+  "tokens_v3": 2721
+ },
+ "earlier_records": {
+  "data/corpus_changes/proclus-in-timaeum-two-readings/changes.json": "The record that serves each page of vols. 2-3 once. Its gaps name these twelve pages as served by no reading and to come back with a record of their own; this is that record. It reads the served file through this record's peel.",
+  "data/corpus_changes/proclus.in-platonis-timaeum-commentaria.reocr-coverage.json": "The 13 July 2026 ingest. Its bytes stay as they are. Its note that the rows it dropped were near-empty stubs of vols. 2 and 3 is wrong for these pages: they held the only reading of them."
+ },
+ "inputs": {
+  "data/corpus/proclus.in-platonis-timaeum-commentaria.jsonl": "5ad46c38a300ee26f8550969fc8e8834ce8abcfd056afcff24b721a5cd715237"
+ },
+ "invariants": {
+  "input_rows_unchanged": 13233,
+  "loci_new": 276,
+  "pages_checked_for_repeated_text": 12,
+  "pages_in_order": 837,
+  "rows_restored_with_label_only_changed": 276
+ },
+ "issue": "https://github.com/open-greek/open-greek-corpus/issues/177",
+ "labels": {
+  "v2": "qwen36-proclus_timaeus_v2-dpi400",
+  "v3": "qwen36-proclus_timaeus_v3-dpi400"
+ },
+ "labels_before": [
+  "qwen36-proclus_timaeus_v2",
+  "qwen36-proclus_timaeus_v3"
+ ],
+ "later_repairs": {
+  "cyrillic_letters": [
+   {
+    "locus": "proclus_timaeus_v3_0485.15",
+    "token": "πимελή"
+   }
+  ],
+  "note": "The restored rows were not served while the corpus-wide repairs of August to December 2026 ran. Measured on them with each repair's own rule: no spacing breathing before a capital (composition of 7 August); no form of the grave repairs of 10 and 11 August and their revivals, and no grave on a non-final syllable; no code-point notation (30 November); no breathing inside a word (the measure of the breathing record of 24 November). One token has Cyrillic letters (cyrillic_letters). The Cyrillic-letter and breathing records check the served file without this record's rows (through `peel`); the token is left as it is, for the Cyrillic-letter record to take up on the served file."
+ },
+ "not_restored": {
+  "note": "Rows labelled qwen36-proclus_timaeus_v2 or _v3 that the 13 July 2026 ingest dropped and this record does not restore. On vol. 2 pp. 179 and 234 and vol. 3 pp. 18, 53 and 126 they are another reading of a page that the single-column reading serves, which holds 79 to 90 per cent of their runs of five base tokens. Vol. 3 pp. 496 and 504 are the scan's second copies of the index pages 486 and 494; the record of the two readings lists them among its gaps (gaps.fixed.second_copies_deleted_on_13_july_2026).",
+  "pages": {
+   "proclus_timaeus_v2_0179": 2,
+   "proclus_timaeus_v2_0234": 6,
+   "proclus_timaeus_v3_0018": 6,
+   "proclus_timaeus_v3_0053": 3,
+   "proclus_timaeus_v3_0126": 5,
+   "proclus_timaeus_v3_0496": 20,
+   "proclus_timaeus_v3_0504": 20
+  },
+  "rows": 62
+ },
+ "outputs": {
+  "data/corpus/proclus.in-platonis-timaeum-commentaria.jsonl": "1a8dfb119ae29525035cdf6598012d8cba97d02dd421cd91bdf905f968f96734"
+ },
+ "pre_ingest": {
+  "rows": 12896,
+  "sha256": "c95024776a35c9774e76e84d4468cd36dcbf1ead516abfd52920d3a09113f815",
+  "what": "data/corpus/proclus.in-platonis-timaeum-commentaria.jsonl as it was served before the ingest of 13 July 2026: the `old.sha256` of data/corpus_changes/proclus.in-platonis-timaeum-commentaria.reocr-coverage.json, which says that ingest replaced it."
+ },
+ "qualification": "The rows are served as the pass of these pages read them, with their old OCR errors; restoring them changes no word. They certify no spelling.",
+ "recorded_at": "2026-12-16T01:51:00+00:00",
+ "reversal": "python3 scripts/restore_proclus_timaeus_pages.py undo restores the exact input (the served file without the restored rows); it refuses while a later change sits on the file. Derived indexes, registries and reports are then rebuilt normally.",
+ "rows": [
+  {
+   "label_after": "qwen36-proclus_timaeus_v2-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v2_0339.1",
+   "new_index": 7746,
+   "original_index": 7202,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v2_0339.1\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"μεσότητες\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v2-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v2_0339.2",
+   "new_index": 7747,
+   "original_index": 7213,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v2_0339.2\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"τ ἁρμ ἁρι ἁρμονική ἁριθμητική ἁρμ ἁρι\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v2-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v2_0339.3",
+   "new_index": 7748,
+   "original_index": 7224,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v2_0339.3\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"ο ζ Θ ιβ ιη ιη κζ λζ νδ νδ πα ρη ρξβ\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v2-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v2_0339.4",
+   "new_index": 7749,
+   "original_index": 7227,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v2_0339.4\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"ι\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v2-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v2_0339.5",
+   "new_index": 7750,
+   "original_index": 7228,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v2_0339.5\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"π\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v2-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v2_0339.6",
+   "new_index": 7751,
+   "original_index": 7229,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v2_0339.6\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"λ\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v2-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v2_0339.7",
+   "new_index": 7752,
+   "original_index": 7230,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v2_0339.7\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"α\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v2-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v2_0339.8",
+   "new_index": 7753,
+   "original_index": 7231,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v2_0339.8\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"σ\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v2-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v2_0339.9",
+   "new_index": 7754,
+   "original_index": 7232,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v2_0339.9\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"ι\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v2-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v2_0339.10",
+   "new_index": 7755,
+   "original_index": 7203,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v2_0339.10\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"ο\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v2-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v2_0339.11",
+   "new_index": 7756,
+   "original_index": 7204,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v2_0339.11\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"ς\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v2-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v2_0339.12",
+   "new_index": 7757,
+   "original_index": 7205,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v2_0339.12\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"ζ, η, Θ, ιβ, ιζ, ιη, κδ, , λβ, λζ, μη, νδ, πα, ρη, ρξβ\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v2-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v2_0339.13",
+   "new_index": 7758,
+   "original_index": 7206,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v2_0339.13\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"ὕπόλογός ἐστιν ἀριθμὸς ἐλάττων τοῦ μείζονος, πρόλογος δὲ\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v2-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v2_0339.14",
+   "new_index": 7759,
+   "original_index": 7207,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v2_0339.14\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"τὸ ἀνάπαλιν\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v2-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v2_0339.15",
+   "new_index": 7760,
+   "original_index": 7208,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v2_0339.15\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"ἁρμ μεσότ\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v2-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v2_0339.16",
+   "new_index": 7761,
+   "original_index": 7209,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v2_0339.16\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"ρρβ σιζ συμ σνζ σπη τπδ\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v2-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v2_0339.17",
+   "new_index": 7762,
+   "original_index": 7210,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v2_0339.17\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"ἐπη' ἐπη' λειμμα ἐπη' ἐπιγ'\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v2-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v2_0339.18",
+   "new_index": 7763,
+   "original_index": 7211,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v2_0339.18\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"ἐπιγ'\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v2-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v2_0339.19",
+   "new_index": 7764,
+   "original_index": 7212,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v2_0339.19\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"διπλᾶ\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v2-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v2_0339.20",
+   "new_index": 7765,
+   "original_index": 7214,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v2_0339.20\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"τπδ υλβ υπζ φιβ φος ἐπη' ἐπη' λειμμα\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v2-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v2_0339.21",
+   "new_index": 7766,
+   "original_index": 7215,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v2_0339.21\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"διπλάσιος\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v2-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v2_0339.22",
+   "new_index": 7767,
+   "original_index": 7216,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v2_0339.22\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"τπδ\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v2-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v2_0339.23",
+   "new_index": 7768,
+   "original_index": 7217,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v2_0339.23\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"ψξη αρνβ\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v2-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v2_0339.24",
+   "new_index": 7769,
+   "original_index": 7218,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v2_0339.24\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \",αφλζ ,γυνζ\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v2-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v2_0339.25",
+   "new_index": 7770,
+   "original_index": 7219,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v2_0339.25\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"γρβ νρ'\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v2-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v2_0339.26",
+   "new_index": 7771,
+   "original_index": 7220,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v2_0339.26\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"μ τξη\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v2-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v2_0339.27",
+   "new_index": 7772,
+   "original_index": 7221,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v2_0339.27\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"μεσότητες\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v2-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v2_0339.28",
+   "new_index": 7773,
+   "original_index": 7222,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v2_0339.28\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"ἁρμ ἁρι\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v2-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v2_0339.29",
+   "new_index": 7774,
+   "original_index": 7223,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v2_0339.29\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"τπδ φιβ φος ψξη\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v2-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v2_0339.30",
+   "new_index": 7775,
+   "original_index": 7225,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v2_0339.30\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"διπλᾶ\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v2-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v2_0339.31",
+   "new_index": 7776,
+   "original_index": 7226,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v2_0339.31\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"3 πα : πδ M. 4 πα : πδ M 11 φος : φοΘ M\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v3_0377.1",
+   "new_index": 10458,
+   "original_index": 9776,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v3_0377.1\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"περὶ μακροβιότητος 1. 464ᵇ 465ᵃ: 116, 20 (p. XL) II 289, 18 III\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v3_0377.2",
+   "new_index": 10459,
+   "original_index": 9777,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v3_0377.2\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"metaph. (ἐν τῇ Μετὰ Τὰ Φυσικά 413, 16) α 1. 980 s: I 109, 31\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v3_0377.3",
+   "new_index": 10460,
+   "original_index": 9778,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v3_0377.3\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"phys. ausc. (ἐν τῇ Φυσικῇ 237, 18. 473, 7 sch. ἐν τῷ ὀγδόῳ τῆς\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v3_0377.4",
+   "new_index": 10461,
+   "original_index": 9779,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v3_0377.4\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"Φυσικῆς Ἀκροάσεως [8. 9?] 462, 19 sch. ἐν τῷ δευτέρῳ τῆς\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v3_0377.5",
+   "new_index": 10462,
+   "original_index": 9780,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v3_0377.5\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"Φυσικῆς Ἀκροάσεως III 145, 20) α 2. 185ᵃ 12 s: I 237, 18\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v3_0377.6",
+   "new_index": 10463,
+   "original_index": 9781,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v3_0377.6\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"πολλὰ παρὰ πολλῶν ἀντεῖρηται) β 4. 196ᵃ 33 s: I 253, 30 s.\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v3_0377.7",
+   "new_index": 10464,
+   "original_index": 9782,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v3_0377.7\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"probl. (Ἀριστοτελικὰ Προβλήματα I 357, 3 ss) γ 5. 871ᵇ 12. 26\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v3_0393.1",
+   "new_index": 10524,
+   "original_index": 9842,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v3_0393.1\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"PORPHYRIVS (passim ὁ φιλόσοφος, ὁ μετὰ Πλωτίνον φιλόσοφος I 277, 11, οἱ περὶ Π. III 234, 18) 14, 29. 18, 31. 19, 26. 24, 12. 27, 22. 29, 31. 51, 12. 56, 15. 63, 29. 64, 7. 66, 29. 77, 22. 94, 7. 109, 25. 116, 27. 119, 16. 146, 8. 147, 6. 30. 152, 12. 156, 26. 159, 12. 25. 162, 33. 165, 16. 171, 17. 174, 24. 194, 16. 202, 3. 204, 24. 207, 23. 208, 30. 216, 22. 219, 20. 257, 3. 271, 30. 275, 22. 277, 11. 300, 1. 306, 32. 322, 1. 23. 332, 9. 352, 13. 366, 14. 382, 13. 391, 5. 422, 15. 431, 20. 437, 32. 439, 30. 440, 16. 456, 31. 467, 11 (sch.) II 11, 11. 104, 31. 105, 3. 109, 3. 117, 7. 154, 7. 162, 27. 171, 9. 214, 4. 215, 4. 247, 18. 253, 26. 282, 15. 300, 24. 301, 5. 31. 306, 2. 7. 309, 12. 311, 31 III 33, 31. 64, 10. 65, 1. 272, 17 (uit. Plot. 14: I 86, 24)\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v3_0393.2",
+   "new_index": 10525,
+   "original_index": 9843,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v3_0393.2\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"PRAXIPHANES ὁ τοῦ Θεοφράστου ἐταῖρος 14, 20\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v3_0393.3",
+   "new_index": 10526,
+   "original_index": 9844,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v3_0393.3\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"οἱ πρεσβύτεροι 62, 8. 303, 27 II 139, 11. 212, 14 III 1, 15. 8, 25\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v3",
+   "locus": "proclus_timaeus_v3_0412.1",
+   "new_index": 10912,
+   "original_index": 10230,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v3\", \"locus\": \"proclus_timaeus_v3_0412.1\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"ἀντιπαρώνυμος II 177, 6\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v3",
+   "locus": "proclus_timaeus_v3_0412.2",
+   "new_index": 10913,
+   "original_index": 10241,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v3\", \"locus\": \"proclus_timaeus_v3_0412.2\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"ἀντισπερονθέναι III 350, 16\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v3",
+   "locus": "proclus_timaeus_v3_0412.3",
+   "new_index": 10914,
+   "original_index": 10252,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v3\", \"locus\": \"proclus_timaeus_v3_0412.3\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"ἀντισπεπόνθῃσις II 199, 20\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v3",
+   "locus": "proclus_timaeus_v3_0412.4",
+   "new_index": 10915,
+   "original_index": 10255,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v3\", \"locus\": \"proclus_timaeus_v3_0412.4\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"κατ’ ἀντιπέραν 70, 14\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v3",
+   "locus": "proclus_timaeus_v3_0412.5",
+   "new_index": 10916,
+   "original_index": 10256,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v3\", \"locus\": \"proclus_timaeus_v3_0412.5\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"ἀντισεριάγεσθαι III 123, 28. 139, 30\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v3",
+   "locus": "proclus_timaeus_v3_0412.6",
+   "new_index": 10917,
+   "original_index": 10257,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v3\", \"locus\": \"proclus_timaeus_v3_0412.6\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"ἀντισρόσωπον III 345, 6\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v3",
+   "locus": "proclus_timaeus_v3_0412.7",
+   "new_index": 10918,
+   "original_index": 10258,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v3\", \"locus\": \"proclus_timaeus_v3_0412.7\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"ἀντίρροπα αἰτία 413, 24\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v3",
+   "locus": "proclus_timaeus_v3_0412.8",
+   "new_index": 10919,
+   "original_index": 10259,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v3\", \"locus\": \"proclus_timaeus_v3_0412.8\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"ἀ. δύναμις III 136, 13\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v3",
+   "locus": "proclus_timaeus_v3_0412.9",
+   "new_index": 10920,
+   "original_index": 10260,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v3\", \"locus\": \"proclus_timaeus_v3_0412.9\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"ἀντιστρέφειν (log.) 292, 21. 328, 20. 23. 329, 3. 12 II 4, 7. 13. 58, 23. 60, 18. 28. 33. 174, 9 III 327, 20. 340, 7. 342, 22. 344, 27\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v3",
+   "locus": "proclus_timaeus_v3_0412.10",
+   "new_index": 10921,
+   "original_index": 10231,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v3\", \"locus\": \"proclus_timaeus_v3_0412.10\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"ἀντιστροφή 296, 1\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v3",
+   "locus": "proclus_timaeus_v3_0412.11",
+   "new_index": 10922,
+   "original_index": 10232,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v3\", \"locus\": \"proclus_timaeus_v3_0412.11\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"τὸ ἀντίστρωφον (log.) 292, 23. 405, 10\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v3",
+   "locus": "proclus_timaeus_v3_0412.12",
+   "new_index": 10923,
+   "original_index": 10233,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v3\", \"locus\": \"proclus_timaeus_v3_0412.12\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"ἀντιτάττειν 79, 1. 174, 12. 391, 2 II 128, 11\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v3",
+   "locus": "proclus_timaeus_v3_0412.13",
+   "new_index": 10924,
+   "original_index": 10234,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v3\", \"locus\": \"proclus_timaeus_v3_0412.13\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"τὸ ἀντίτυπον 143, 6. 9 II 13, 8. 11. 281, 17 III 331, 18 adi. comp. II 17, 14 ἀντιτύπως II 11, 12\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v3",
+   "locus": "proclus_timaeus_v3_0412.14",
+   "new_index": 10925,
+   "original_index": 10235,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v3\", \"locus\": \"proclus_timaeus_v3_0412.14\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"ἀντίφασις 280, 14\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v3",
+   "locus": "proclus_timaeus_v3_0412.15",
+   "new_index": 10926,
+   "original_index": 10236,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v3\", \"locus\": \"proclus_timaeus_v3_0412.15\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"ἀντιφάσκειν III 212, 28\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v3",
+   "locus": "proclus_timaeus_v3_0412.16",
+   "new_index": 10927,
+   "original_index": 10237,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v3\", \"locus\": \"proclus_timaeus_v3_0412.16\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"ἀντιφθέγγεσθαι 438, 4 III 42, 15\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v3",
+   "locus": "proclus_timaeus_v3_0412.17",
+   "new_index": 10928,
+   "original_index": 10238,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v3\", \"locus\": \"proclus_timaeus_v3_0412.17\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"ἀντίφραξις III 85, 6\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v3",
+   "locus": "proclus_timaeus_v3_0412.18",
+   "new_index": 10929,
+   "original_index": 10239,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v3\", \"locus\": \"proclus_timaeus_v3_0412.18\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"ἀντιφράττειν II 44, 11 ss\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v3",
+   "locus": "proclus_timaeus_v3_0412.19",
+   "new_index": 10930,
+   "original_index": 10240,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v3\", \"locus\": \"proclus_timaeus_v3_0412.19\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"ἀντοικοι 120, 19\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v3",
+   "locus": "proclus_timaeus_v3_0412.20",
+   "new_index": 10931,
+   "original_index": 10242,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v3\", \"locus\": \"proclus_timaeus_v3_0412.20\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"ἀντοχή 75, 10\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v3",
+   "locus": "proclus_timaeus_v3_0412.21",
+   "new_index": 10932,
+   "original_index": 10243,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v3\", \"locus\": \"proclus_timaeus_v3_0412.21\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"ἀντρον 333, 28. 334, 5 (Pherec.)\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v3",
+   "locus": "proclus_timaeus_v3_0412.22",
+   "new_index": 10933,
+   "original_index": 10244,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v3\", \"locus\": \"proclus_timaeus_v3_0412.22\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"ἀντωπεῖν πρὸς τὸ φῶς 19, 16. 115, 4\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v3",
+   "locus": "proclus_timaeus_v3_0412.23",
+   "new_index": 10934,
+   "original_index": 10245,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v3\", \"locus\": \"proclus_timaeus_v3_0412.23\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"ἀνυμνεῖν 166, 14. 173, 9. 191, 29. 279, 2. 303, 28. 308, 19. 316, 10. 15. 317, 19. 336, 7. 359, 24. 370, 18. 450, 23 II 198, 20. 274, 18 III 317, 7\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v3",
+   "locus": "proclus_timaeus_v3_0412.24",
+   "new_index": 10935,
+   "original_index": 10246,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v3\", \"locus\": \"proclus_timaeus_v3_0412.24\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"ἀνυπόθετος 196, 20. 350, 15\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v3",
+   "locus": "proclus_timaeus_v3_0412.25",
+   "new_index": 10936,
+   "original_index": 10247,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v3\", \"locus\": \"proclus_timaeus_v3_0412.25\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"ἀνυπόστατος 232, 17 (e coni.)\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v3",
+   "locus": "proclus_timaeus_v3_0412.26",
+   "new_index": 10937,
+   "original_index": 10248,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v3\", \"locus\": \"proclus_timaeus_v3_0412.26\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"ἀνυφαίνειν III 287, 12\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v3",
+   "locus": "proclus_timaeus_v3_0412.27",
+   "new_index": 10938,
+   "original_index": 10249,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v3\", \"locus\": \"proclus_timaeus_v3_0412.27\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"ἄνωφερές πῦρ II 38, 26 III 114, 9. 115, 3. 14 III 114, 33\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v3",
+   "locus": "proclus_timaeus_v3_0412.28",
+   "new_index": 10939,
+   "original_index": 10250,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v3\", \"locus\": \"proclus_timaeus_v3_0412.28\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"ἄογνος 396, 19 s\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v3",
+   "locus": "proclus_timaeus_v3_0412.29",
+   "new_index": 10940,
+   "original_index": 10251,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v3\", \"locus\": \"proclus_timaeus_v3_0412.29\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"ἀορασία III 153, 5\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v3",
+   "locus": "proclus_timaeus_v3_0412.30",
+   "new_index": 10941,
+   "original_index": 10253,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v3\", \"locus\": \"proclus_timaeus_v3_0412.30\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"ἀοριστία 39, 4. 11. 40, 13. 146, 21 II 219, 6. 222, 3. 277, 18 III 92, 14. 124, 17. 193, 8\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v3",
+   "locus": "proclus_timaeus_v3_0412.31",
+   "new_index": 10942,
+   "original_index": 10254,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v3\", \"locus\": \"proclus_timaeus_v3_0412.31\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"ἀόριστος (saepius δνάς) 21, 10. 23, 6. 38, 16. 146, 15. 176, 31. 179, 3. 190, 19. 192, 19. 218, 9. 245, 2. 247, 11. 321, 3. 356, 26. 366, 5. 374, 26. 375, 26. 28 s 386, 2. 466, 13 (sch.)\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v3",
+   "locus": "proclus_timaeus_v3_0436.1",
+   "new_index": 11540,
+   "original_index": 10858,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v3\", \"locus\": \"proclus_timaeus_v3_0436.1\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"ἑδράζειν 371, 23. 415, 2 II 222, 26 III 15, 7. 192, 18\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v3",
+   "locus": "proclus_timaeus_v3_0436.2",
+   "new_index": 11541,
+   "original_index": 10865,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v3\", \"locus\": \"proclus_timaeus_v3_0436.2\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"ἑδραῖος (Pl.) 97, 9. 359, 8 II 45, 5\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v3",
+   "locus": "proclus_timaeus_v3_0436.3",
+   "new_index": 11542,
+   "original_index": 10866,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v3\", \"locus\": \"proclus_timaeus_v3_0436.3\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"ἑδραιότης II 43, 24. 49, 7\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v3",
+   "locus": "proclus_timaeus_v3_0436.4",
+   "new_index": 11543,
+   "original_index": 10867,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v3\", \"locus\": \"proclus_timaeus_v3_0436.4\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"ἑδραστικός III 138, 19\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v3",
+   "locus": "proclus_timaeus_v3_0436.5",
+   "new_index": 11544,
+   "original_index": 10868,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v3\", \"locus\": \"proclus_timaeus_v3_0436.5\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"εἴδησις 223, 28\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v3",
+   "locus": "proclus_timaeus_v3_0436.6",
+   "new_index": 11545,
+   "original_index": 10869,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v3\", \"locus\": \"proclus_timaeus_v3_0436.6\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"εἰδητικός opp. ὀλιxός 205, 16. 218, 10. 263, 21. 299, 24. 324, 12. 435, 14 III 102, 8. 20. 110, 26. 28 -ώς III 110, 19\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v3",
+   "locus": "proclus_timaeus_v3_0436.7",
+   "new_index": 11546,
+   "original_index": 10870,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v3\", \"locus\": \"proclus_timaeus_v3_0436.7\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"εἰδικός opp. ὀλιxός 72, 9. 213, 14. 263, 24. 285, 25 II 209, 5. 220, 8. 10 comp. II 1, 5\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v3",
+   "locus": "proclus_timaeus_v3_0436.8",
+   "new_index": 11547,
+   "original_index": 10871,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v3\", \"locus\": \"proclus_timaeus_v3_0436.8\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"εἰδοποιεῖν 186, 30. 270, 23. 388, 5. 17. 395, 7. 416, 28 II 161, 4. 201, 27. 202, 30 III 191, 9. 227, 21 s 241, 13. 248, 23. 249, 8. 312, 21\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v3",
+   "locus": "proclus_timaeus_v3_0436.9",
+   "new_index": 11548,
+   "original_index": 10872,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v3\", \"locus\": \"proclus_timaeus_v3_0436.9\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"εἰδοποιία 327, 11. 340, 10. 387, 26. 29 II 202, 21. 281, 19 III 4, 10\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v3",
+   "locus": "proclus_timaeus_v3_0436.10",
+   "new_index": 11549,
+   "original_index": 10859,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v3\", \"locus\": \"proclus_timaeus_v3_0436.10\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"εἰδοποιός 154, 17. 25. 300, 9. 425, 26 II 25, 5. 126, 12 III 113, 31. 248, 2\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v3",
+   "locus": "proclus_timaeus_v3_0436.11",
+   "new_index": 11550,
+   "original_index": 10860,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v3\", \"locus\": \"proclus_timaeus_v3_0436.11\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"ὕλη, ὑποκείμενον δύναμις ὄγκοι οὐσία (εἶναι) ἁρμονία, ὑπαρξις (οὐσία), δύναμις, ἐνέργεια κατ’ εἶδος\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v3",
+   "locus": "proclus_timaeus_v3_0436.12",
+   "new_index": 11551,
+   "original_index": 10861,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v3\", \"locus\": \"proclus_timaeus_v3_0436.12\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"εἰδωλικός 387, 15 II 82, 26\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v3",
+   "locus": "proclus_timaeus_v3_0436.13",
+   "new_index": 11552,
+   "original_index": 10862,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v3\", \"locus\": \"proclus_timaeus_v3_0436.13\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"εἴδωλον 58, 11. 127, 15. 134, 22. 27. 232, 25. 280, 29. 285, 17. 323, 18. 336, 29. 340, 12 II 80, 23. 82, 28. 85, 9. 204, 18 III 27, 15. 44, 14. 72, 2. 88, 17. 324, 28. 330, 11 ss\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v3",
+   "locus": "proclus_timaeus_v3_0436.14",
+   "new_index": 11553,
+   "original_index": 10863,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v3\", \"locus\": \"proclus_timaeus_v3_0436.14\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"εἰκαστος 370, 10 II 116, 16. 27 III 327, 22 εἰκαίως II 116, 15\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v3",
+   "locus": "proclus_timaeus_v3_0436.15",
+   "new_index": 11554,
+   "original_index": 10864,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v3\", \"locus\": \"proclus_timaeus_v3_0436.15\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"εἰκας 26, 16. 81, 16. 85, 29\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v3_0447.1",
+   "new_index": 11850,
+   "original_index": 11168,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v3_0447.1\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"ἐπιφοιτᾶν III 3, 22. 5, 32\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v3_0447.2",
+   "new_index": 11851,
+   "original_index": 11179,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v3_0447.2\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"ἐπιφοιτήσεις θεῶν II 305, 11\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v3_0447.3",
+   "new_index": 11852,
+   "original_index": 11190,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v3_0447.3\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"ἐπιφορά 330, 19\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v3_0447.4",
+   "new_index": 11853,
+   "original_index": 11201,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v3_0447.4\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"ἐπόμενον et ἐπομένως u.\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v3_0447.5",
+   "new_index": 11854,
+   "original_index": 11210,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v3_0447.5\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"ἔπεσθαι\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v3_0447.6",
+   "new_index": 11855,
+   "original_index": 11211,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v3_0447.6\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"ἐποπτικώτερον adu. 204, 26\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v3_0447.7",
+   "new_index": 11856,
+   "original_index": 11212,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v3_0447.7\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"ἐπορέγειν III 206, 31\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v3_0447.8",
+   "new_index": 11857,
+   "original_index": 11213,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v3_0447.8\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"ἐποχεῖσθαι 142, 6. 300, 16\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v3_0447.9",
+   "new_index": 11858,
+   "original_index": 11214,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v3_0447.9\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"ἐποχετεύειν III 5, 2. 182,\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v3_0447.10",
+   "new_index": 11859,
+   "original_index": 11169,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v3_0447.10\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"ἐπτακαιδέκατος II 180, 1\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v3_0447.11",
+   "new_index": 11860,
+   "original_index": 11170,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v3_0447.11\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"ἐπτακαιεικοσαπλάσιος II\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v3_0447.12",
+   "new_index": 11861,
+   "original_index": 11171,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v3_0447.12\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"8 cf. εἰκοσικαιεπταπλάσιος\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v3_0447.13",
+   "new_index": 11862,
+   "original_index": 11172,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v3_0447.13\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"ἐπτακαιεικοσάς II 215, 16\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v3_0447.14",
+   "new_index": 11863,
+   "original_index": 11173,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v3_0447.14\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"cf. εἴκοσιεπτάς\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v3_0447.15",
+   "new_index": 11864,
+   "original_index": 11174,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v3_0447.15\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"ἐπτάκυκλος II 203, 4\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v3_0447.16",
+   "new_index": 11865,
+   "original_index": 11175,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v3_0447.16\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"ἐπτάλογος II 203, 3\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v3_0447.17",
+   "new_index": 11866,
+   "original_index": 11176,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v3_0447.17\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"ἐπταμελὴς II 209, 14\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v3_0447.18",
+   "new_index": 11867,
+   "original_index": 11177,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v3_0447.18\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"ἐπταμερὴς 137, 5 II 203, 3.\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v3_0447.19",
+   "new_index": 11868,
+   "original_index": 11178,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v3_0447.19\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"ἐπταπλασιάζειν II 270, 26\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v3_0447.20",
+   "new_index": 11869,
+   "original_index": 11180,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v3_0447.20\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"ἐπτάς 137, 5. 151, 13 ss 166,\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v3_0447.21",
+   "new_index": 11870,
+   "original_index": 11181,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v3_0447.21\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"cf. ἑβδομάς\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v3_0447.22",
+   "new_index": 11871,
+   "original_index": 11182,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v3_0447.22\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"ἐπτάτομος III 60, 9\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v3_0447.23",
+   "new_index": 11872,
+   "original_index": 11183,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v3_0447.23\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"Ἑργάτις (or.) 420, 13\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v3_0447.24",
+   "new_index": 11873,
+   "original_index": 11184,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v3_0447.24\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"Ἑργοτεχνίτης (or.) 142, 23 II\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v3_0447.25",
+   "new_index": 11874,
+   "original_index": 11185,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v3_0447.25\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"τὸ ἑρηρεισμένον II 23, 29\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v3_0447.26",
+   "new_index": 11875,
+   "original_index": 11186,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v3_0447.26\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"ἑρεύνη III 49, 15\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v3_0447.27",
+   "new_index": 11876,
+   "original_index": 11187,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v3_0447.27\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"Ἑρίθυνια III 144, 11\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v3_0447.28",
+   "new_index": 11877,
+   "original_index": 11188,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v3_0447.28\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"Ἑριχθόνιος 101, 7\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v3_0447.29",
+   "new_index": 11878,
+   "original_index": 11189,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v3_0447.29\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"Ἑρμαῖνος 148, 5 II 294, 32.\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v3_0447.30",
+   "new_index": 11879,
+   "original_index": 11191,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v3_0447.30\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"276, 26. 279, 19 -ώς 36, 9\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v3_0447.31",
+   "new_index": 11880,
+   "original_index": 11192,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v3_0447.31\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"Ἑρμῆς 34, 18. 46, 21. 79, 1.\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v3_0447.32",
+   "new_index": 11881,
+   "original_index": 11193,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v3_0447.32\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"Ἑρμοκρατής 9, 3. 15, 18. 23,\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v3_0447.33",
+   "new_index": 11882,
+   "original_index": 11194,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v3_0447.33\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"τὰ ἑρπετά 372, 23\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v3_0447.34",
+   "new_index": 11883,
+   "original_index": 11195,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v3_0447.34\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"ἑρύειν 88, 17\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v3_0447.35",
+   "new_index": 11884,
+   "original_index": 11196,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v3_0447.35\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"ἕρως 42, 16. 212, 21. 354, 13\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v3_0447.36",
+   "new_index": 11885,
+   "original_index": 11197,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v3_0447.36\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"Ἔρως 158, 21. 169, 14. 20.\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v3_0447.37",
+   "new_index": 11886,
+   "original_index": 11198,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v3_0447.37\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"ἑσοπτροειδής II 80, 25\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v3_0447.38",
+   "new_index": 11887,
+   "original_index": 11199,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v3_0447.38\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"ἑσόπτρον 142, 26 II 80, 20. 22\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v3_0447.39",
+   "new_index": 11888,
+   "original_index": 11200,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v3_0447.39\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"ἑσπερέθουσα Ἑρίθυνια III\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v3_0447.40",
+   "new_index": 11889,
+   "original_index": 11202,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v3_0447.40\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"ἑσπέριος II 264, 7\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v3_0447.41",
+   "new_index": 11890,
+   "original_index": 11203,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v3_0447.41\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"ἑστία τῶν γενῶν II 133, 27\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v3_0447.42",
+   "new_index": 11891,
+   "original_index": 11204,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v3_0447.42\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"τοῦ ὄντος II 155, 4 τοῦ\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v3_0447.43",
+   "new_index": 11892,
+   "original_index": 11205,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v3_0447.43\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"ἀριθμοῦ II 222, 12\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v3_0447.44",
+   "new_index": 11893,
+   "original_index": 11206,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v3_0447.44\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"Ἑστία III 137, 23. 25. 138, 2.\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v3_0447.45",
+   "new_index": 11894,
+   "original_index": 11207,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v3_0447.45\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"ἑστιοῦχος δύναμις terrae III\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v3_0447.46",
+   "new_index": 11895,
+   "original_index": 11208,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v3_0447.46\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"ἑσχάτως I 59, 5. 87, 12.\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v3_0447.47",
+   "new_index": 11896,
+   "original_index": 11209,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v3_0447.47\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"ἑτερόδοξος 287, 24\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v3",
+   "locus": "proclus_timaeus_v3_0466.1",
+   "new_index": 12266,
+   "original_index": 11584,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v3\", \"locus\": \"proclus_timaeus_v3_0466.1\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"7 ss 93, 22. 29. 95, 15. 23. 99, 17. 108, 6. 24. 124, 15 ss 125, 8. 143, 17. 148, 5 ss 161, 5. 193 ss 219, 7 passim τῆς ψυχῆς, ψυχικοί 8, 23. 225, 12. 249, 1. 252, 7. 255, 9. 317, 9. 341, 14 s Π 119, 21. 123, 30. 124, 7. 126, 24. 127, 9. 129, 7. 141, 9. 193, 30. 200, 29 saepe φυσικοί cf. adi. ἄνθρώπων, σωμάτων, εἰκόνων 5, 10. 12, 24 ss 29, 1. 246, 23. 387, 27 Π 135, 21 ἀρμονικοί, numerorum sim. 4, 32. 47, 20. 388, 8 Π 22 ss 30 ss 36, 14. 51, 7. 52, 13. 67, 17 ss 126, 21 s 136, 3. 12. 163, 28. 164, 2 s 167, 14. 168 ss 199, 10. 201, 19 ss 203, 1 ss 210 ss 214 s 216 ss 220 ss 229, 13. 236, 5. 239, 9. 261, 1. 265, 17 ss 270, 27. 275, 19. 283, 17 III 21, 17. 260, 33. 326, 13 ss 327 s 337 ss opp. ὕλη, ὑποκείμενον 39, 2 ss 143, 30. 157, 18 Π 119, 21 III 328, 2 coni. uel opp. εἶδος 3, 16 ss 89, 11. 154, 3. 350, 2 ss 395, 18. Π 37, 4 ss 263, 4 III 188, 13. 198, 15 ss opp. νοῦς, νόησις 9, 17. 90, 19. 246 ss 251, 2. 13 III 54, 8. 206, 5. 324, 18. 355, 10 ss λογοῦν Π 244, 11 λοιδορεῖσθαι τῷ δημιουργῷ (de gnosticis) 333, 7 λοιμικὰ νόσηματα 213, 25 Λοκρίς Siciliae 70, 12 Euboae 70, 15 Λοκροί = Locris Siciliae 70, 14. 17 Τίμαιος ὁ Λοκρός u. ind. I λόξος κύκλος sim. Π 237, 33. 261, 27 s 278, 13 III 36, 31. 55, 24. 79, 1. 83, 27. 148, 9 -ώς III 147, 30. 148, 13\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v3",
+   "locus": "proclus_timaeus_v3_0466.2",
+   "new_index": 12267,
+   "original_index": 11592,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v3\", \"locus\": \"proclus_timaeus_v3_0466.2\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"λόξωσις 96, 25 Π 260, 13 III 73, 28\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v3",
+   "locus": "proclus_timaeus_v3_0466.3",
+   "new_index": 12268,
+   "original_index": 11593,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v3\", \"locus\": \"proclus_timaeus_v3_0466.3\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"λογεύειν 220, 19 III 170, 6\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v3",
+   "locus": "proclus_timaeus_v3_0466.4",
+   "new_index": 12269,
+   "original_index": 11594,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v3\", \"locus\": \"proclus_timaeus_v3_0466.4\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"λόχοι 61, 23\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v3",
+   "locus": "proclus_timaeus_v3_0466.5",
+   "new_index": 12270,
+   "original_index": 11595,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v3\", \"locus\": \"proclus_timaeus_v3_0466.5\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"λυμαίνεσθαι III 303, 11\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v3",
+   "locus": "proclus_timaeus_v3_0466.6",
+   "new_index": 12271,
+   "original_index": 11596,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v3\", \"locus\": \"proclus_timaeus_v3_0466.6\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"τὸ λυμαντικόν 34, 1. 77, 12\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v3",
+   "locus": "proclus_timaeus_v3_0466.7",
+   "new_index": 12272,
+   "original_index": 11597,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v3\", \"locus\": \"proclus_timaeus_v3_0466.7\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"μὰ τοὺς λόγους 463, 16 (sch.)\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v3",
+   "locus": "proclus_timaeus_v3_0466.8",
+   "new_index": 12273,
+   "original_index": 11598,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v3\", \"locus\": \"proclus_timaeus_v3_0466.8\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"μάγοι 208, 18\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v3",
+   "locus": "proclus_timaeus_v3_0466.9",
+   "new_index": 12274,
+   "original_index": 11599,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v3\", \"locus\": \"proclus_timaeus_v3_0466.9\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"Μακεδονικὸν ὅρος 181, 12\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v3",
+   "locus": "proclus_timaeus_v3_0466.10",
+   "new_index": 12275,
+   "original_index": 11585,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v3\", \"locus\": \"proclus_timaeus_v3_0466.10\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"μακροβιώτατα animalia III 280, 28\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v3",
+   "locus": "proclus_timaeus_v3_0466.11",
+   "new_index": 12276,
+   "original_index": 11586,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v3\", \"locus\": \"proclus_timaeus_v3_0466.11\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"μακροπορώτερος 116, 20 Π 289, 18 III 23, 26. 29, 26. 93, 30\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v3",
+   "locus": "proclus_timaeus_v3_0466.12",
+   "new_index": 12277,
+   "original_index": 11587,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v3\", \"locus\": \"proclus_timaeus_v3_0466.12\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"μανώσεις 10, 10\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v3",
+   "locus": "proclus_timaeus_v3_0466.13",
+   "new_index": 12278,
+   "original_index": 11588,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v3\", \"locus\": \"proclus_timaeus_v3_0466.13\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"μαργάρων συλλογή 462, 14 (sch.)\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v3",
+   "locus": "proclus_timaeus_v3_0466.14",
+   "new_index": 12279,
+   "original_index": 11589,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v3\", \"locus\": \"proclus_timaeus_v3_0466.14\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"μεγαλορρημοσύνη III 246, 28\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v3",
+   "locus": "proclus_timaeus_v3_0466.15",
+   "new_index": 12280,
+   "original_index": 11590,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v3\", \"locus\": \"proclus_timaeus_v3_0466.15\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"μεγαλουργός 64, 19. 26. 111, 16. 113, 5 III 165, 21. 178, 26\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v3",
+   "locus": "proclus_timaeus_v3_0466.16",
+   "new_index": 12281,
+   "original_index": 11591,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v3\", \"locus\": \"proclus_timaeus_v3_0466.16\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"μεγαλοφωνία 62, 15. 64, 15. 25\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v3",
+   "locus": "proclus_timaeus_v3_0467.1",
+   "new_index": 12282,
+   "original_index": 11600,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v3\", \"locus\": \"proclus_timaeus_v3_0467.1\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"μεγαλόφωνος 64, 4\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v3",
+   "locus": "proclus_timaeus_v3_0467.2",
+   "new_index": 12283,
+   "original_index": 11610,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v3\", \"locus\": \"proclus_timaeus_v3_0467.2\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"μεθαρμόζειν II 191, 4\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v3",
+   "locus": "proclus_timaeus_v3_0467.3",
+   "new_index": 12284,
+   "original_index": 11611,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v3\", \"locus\": \"proclus_timaeus_v3_0467.3\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"μεθεκτός 16, 24. 226, 18. 364, 17 ss 365, 9 s 404, 1. 405, 20. 406, 7. 408, 4. 414, 3 II 46, 4. 6. 29. 121, 28. 146, 20. 251, 14. 17. 21. 304, 10 III 204, 4. 16. 19. 205, 9. 206, 15. 209, 15. 215, 9. 220, 13. 252, 11\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v3",
+   "locus": "proclus_timaeus_v3_0467.4",
+   "new_index": 12285,
+   "original_index": 11612,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v3\", \"locus\": \"proclus_timaeus_v3_0467.4\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"μέθεξις 147, 27. 363, 23. 364, 6. 434, 20 II 116, 30. 117, 1. 202, 20. 28. 304, 1. 27 III 10, 26. 31, 31. 32, 3. 10. 34, 2. 6. 72, 9. 186, 29. 207, 10\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v3",
+   "locus": "proclus_timaeus_v3_0467.5",
+   "new_index": 12286,
+   "original_index": 11613,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v3\", \"locus\": \"proclus_timaeus_v3_0467.5\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"κατὰ μ. 232, 1. 234, 24 ss 363, 10. 12. 27. 364, 23. 405, 24 II 44, 7. 46, 10. 12. 15. 102, 24 al. μεθέξει I 363, 15\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v3",
+   "locus": "proclus_timaeus_v3_0467.6",
+   "new_index": 12287,
+   "original_index": 11614,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v3\", \"locus\": \"proclus_timaeus_v3_0467.6\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"μειοῦν III 56, 3 I 121, 25 (μειοῖ pro μένει ci Elter)\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v3",
+   "locus": "proclus_timaeus_v3_0467.7",
+   "new_index": 12288,
+   "original_index": 11615,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v3\", \"locus\": \"proclus_timaeus_v3_0467.7\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"μείωσις 140, 2 II 88, 1. 5 III 34, 30. 140, 8\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v3",
+   "locus": "proclus_timaeus_v3_0467.8",
+   "new_index": 12289,
+   "original_index": 11616,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v3\", \"locus\": \"proclus_timaeus_v3_0467.8\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"Μέλανθος 88, 11 ss\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v3",
+   "locus": "proclus_timaeus_v3_0467.9",
+   "new_index": 12290,
+   "original_index": 11617,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v3\", \"locus\": \"proclus_timaeus_v3_0467.9\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"μελίκρατον II 253, 28\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v3",
+   "locus": "proclus_timaeus_v3_0467.10",
+   "new_index": 12291,
+   "original_index": 11601,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v3\", \"locus\": \"proclus_timaeus_v3_0467.10\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"μέλος 126, 11. 355, 5. 14 II 198, 13\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v3",
+   "locus": "proclus_timaeus_v3_0467.11",
+   "new_index": 12292,
+   "original_index": 11602,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v3\", \"locus\": \"proclus_timaeus_v3_0467.11\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"μελωδεῖσθαι III 253, 1\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v3",
+   "locus": "proclus_timaeus_v3_0467.12",
+   "new_index": 12293,
+   "original_index": 11603,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v3\", \"locus\": \"proclus_timaeus_v3_0467.12\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"μένειν opp. προῦεναι, κατιέναι 11, 6. 25. 12, 12. 17. 20. 27, 27. 38, 15. 52, 16. 18. 62, 29. 32. 88, 2. 106, 26 ss passim\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v3",
+   "locus": "proclus_timaeus_v3_0467.13",
+   "new_index": 12294,
+   "original_index": 11604,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v3\", \"locus\": \"proclus_timaeus_v3_0467.13\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"μεμερισμένως III 243, 10\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v3",
+   "locus": "proclus_timaeus_v3_0467.14",
+   "new_index": 12295,
+   "original_index": 11605,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v3\", \"locus\": \"proclus_timaeus_v3_0467.14\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"μερικὴ ψυχή 5, 3. 27, 11. 52, 22. 54, 1. 6. 58, 16. 24. 77, 11. 89, 14. 90, 8. 110, 23. 113, 23. 115, 29. 136, 11. 138, 12. 140, 9. 141, 15. 142, 1. 152, 8 passim νοῦς 128, 9. 168, 29. 231, 22. 232, 7. 244, 11. 245, 10 ss 246, 30. 247, 13. 25. 256, 15. 364, 24. 376, 17. 432, 8 II 141, 6 III 232, 18 s 245, 29. 269, 14 θεοί, δαίμονες\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v3",
+   "locus": "proclus_timaeus_v3_0467.15",
+   "new_index": 12296,
+   "original_index": 11606,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v3\", \"locus\": \"proclus_timaeus_v3_0467.15\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"μερικώτερον 99, 17. 162, 31. 174, 29. 177, 28. 204, 26 II 204, 29. 236, 22\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v3",
+   "locus": "proclus_timaeus_v3_0467.16",
+   "new_index": 12297,
+   "original_index": 11607,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v3\", \"locus\": \"proclus_timaeus_v3_0467.16\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"μερίς 58, 18. 97, 5. 138, 22. 139, 14. 163, 6. 12. 15. 21. 179, 20. 186, 11 al.\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v3",
+   "locus": "proclus_timaeus_v3_0467.17",
+   "new_index": 12298,
+   "original_index": 11608,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v3\", \"locus\": \"proclus_timaeus_v3_0467.17\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"μερισμός 11, 3. 71, 25. 183, 28. 439, 32. 446, 3 II 92, 5. 101, 8. 128, 24. 139, 34. 145, 23. 146, 16. 30. 152, 1. 165, 8. 194, 23. 195, 30. 197, 6. 198, 6. 200, 29 s al.\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v3",
+   "locus": "proclus_timaeus_v3_0467.18",
+   "new_index": 12299,
+   "original_index": 11609,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v3\", \"locus\": \"proclus_timaeus_v3_0467.18\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"μέρος 1, 19 ss 4, 29 ss 6, 2. 36, 18. 43, 30. 72, 25. 73, 13.\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v3_0473.1",
+   "new_index": 12403,
+   "original_index": 11721,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v3_0473.1\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"νοοειδής 247, 25. 407, 12\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v3_0473.2",
+   "new_index": 12404,
+   "original_index": 11732,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v3_0473.2\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"νοοποιός 311, 20. 24\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v3_0473.3",
+   "new_index": 12405,
+   "original_index": 11743,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v3_0473.3\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"νενοωμένος Π111,29 ΙΙΙ82,18\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v3_0473.4",
+   "new_index": 12406,
+   "original_index": 11751,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v3_0473.4\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"-α400,27. 401,11 Π290,29\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v3_0473.5",
+   "new_index": 12407,
+   "original_index": 11752,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v3_0473.5\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"νοσοποιός 162, 26\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v3_0473.6",
+   "new_index": 12408,
+   "original_index": 11753,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v3_0473.6\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"τὸ νότιον 109, 26 II 75, 28\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v3_0473.7",
+   "new_index": 12409,
+   "original_index": 11754,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v3_0473.7\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"III 77, 6. 81, 8 νοτιώτερος\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v3_0473.8",
+   "new_index": 12410,
+   "original_index": 11755,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v3_0473.8\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"νοητός u. adi. πρωτίστος,\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v3_0473.9",
+   "new_index": 12411,
+   "original_index": 11756,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v3_0473.9\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"πρώτος 415, 27. 428, 17 II\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v3_0473.10",
+   "new_index": 12412,
+   "original_index": 11722,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v3_0473.10\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"276, 22. 277, 10 νοερός\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v3_0473.11",
+   "new_index": 12413,
+   "original_index": 11723,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v3_0473.11\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"ὑπεροκόσμιος 419, 21 II 143,\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v3_0473.12",
+   "new_index": 12414,
+   "original_index": 11724,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v3_0473.12\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"28 III 252, 11 ἀμέθεκτος,\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v3_0473.13",
+   "new_index": 12415,
+   "original_index": 11725,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v3_0473.13\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"μεθεκτός sim. 372, 14. 403,\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v3_0473.14",
+   "new_index": 12416,
+   "original_index": 11726,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v3_0473.14\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"146, 20. 251, 4ss οὐσιώ-\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v3_0473.15",
+   "new_index": 12417,
+   "original_index": 11727,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v3_0473.15\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"64, 17ss 269, 7 ἄυλος II\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v3_0473.16",
+   "new_index": 12418,
+   "original_index": 11728,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v3_0473.16\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"ἀμέριστος II 142, 29. 143, 7\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v3_0473.17",
+   "new_index": 12419,
+   "original_index": 11729,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v3_0473.17\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"χωριστός, ἀχώριστος403, 32ss\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v3_0473.18",
+   "new_index": 12420,
+   "original_index": 11730,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v3_0473.18\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"κόσμιος sim. 305, 19. 408, 2.\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v3_0473.19",
+   "new_index": 12421,
+   "original_index": 11731,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v3_0473.19\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"144, 23. 146, 1. 252, 7 εἰς\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v3_0473.20",
+   "new_index": 12422,
+   "original_index": 11733,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v3_0473.20\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"ὅλος 323, 15s 361, 1. 369,\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v3_0473.21",
+   "new_index": 12423,
+   "original_index": 11734,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v3_0473.21\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"4. 245, 28. 270, 8 θεῖος\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v3_0473.22",
+   "new_index": 12424,
+   "original_index": 11735,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v3_0473.22\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"(ἐνθεος 398, 9 III 315, 28)\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v3_0473.23",
+   "new_index": 12425,
+   "original_index": 11736,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v3_0473.23\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"28. 356, 21 θεῖος, ἄγγελικός,\", \"ocr_dpi\": 400, \"corrections\": [\"dehyphenation\"]}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v3_0473.24",
+   "new_index": 12426,
+   "original_index": 11737,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v3_0473.24\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"δαιμόνιος III 126, 21\", \"ocr_dpi\": 400, \"corrections\": [\"dehyphenation\"]}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v3_0473.25",
+   "new_index": 12427,
+   "original_index": 11738,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v3_0473.25\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"δημιουργικός 3, 4. 8, 26. 11,\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v3_0473.26",
+   "new_index": 12428,
+   "original_index": 11739,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v3_0473.26\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"κοσμοῦργός 361, 9 τεχνικός\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v3_0473.27",
+   "new_index": 12429,
+   "original_index": 11740,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v3_0473.27\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"147, 7ss ἱατρικός 320, 18\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v3_0473.28",
+   "new_index": 12430,
+   "original_index": 11741,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v3_0473.28\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"γνωστικός, ζωτικός, λογικός\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v3_0473.29",
+   "new_index": 12431,
+   "original_index": 11742,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v3_0473.29\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"64, 17ss v. παθητικός est\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v3_0473.30",
+   "new_index": 12432,
+   "original_index": 11744,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v3_0473.30\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"φαντασία 244, 21 III 158, 8\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v3_0473.31",
+   "new_index": 12433,
+   "original_index": 11745,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v3_0473.31\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"νόθος I 257, 30ss Δίος 305,\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v3_0473.32",
+   "new_index": 12434,
+   "original_index": 11746,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v3_0473.32\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"26 πατρικὸς II 112, 8\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v3_0473.33",
+   "new_index": 12435,
+   "original_index": 11747,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v3_0473.33\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"Διονυσιακός II 198, 8 ἡλιακός\", \"ocr_dpi\": 400, \"corrections\": [\"dehyphenation\"]}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v3_0473.34",
+   "new_index": 12436,
+   "original_index": 11748,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v3_0473.34\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"159, 27 σελήνιακός 159,\", \"ocr_dpi\": 400, \"corrections\": [\"dehyphenation\"]}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v3_0473.35",
+   "new_index": 12437,
+   "original_index": 11749,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v3_0473.35\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"26 ἀνθρωπικός, θνητός\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v3_0473.36",
+   "new_index": 12438,
+   "original_index": 11750,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v3_0473.36\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"222, 5 coni. θεοί, ψυχή,\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v3",
+   "locus": "proclus_timaeus_v3_0479.1",
+   "new_index": 12493,
+   "original_index": 11811,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v3\", \"locus\": \"proclus_timaeus_v3_0479.1\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"κόσμος, ἄστρα, τὸ νοητὸν γῆ, γένεσις, ξυλα τὰ ὑπὸ τοῦ οὐρανοῦ τὰ ὑπὸ σελήνην ἐν \\\"Αἰδου\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v3",
+   "locus": "proclus_timaeus_v3_0479.2",
+   "new_index": 12494,
+   "original_index": 11812,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v3\", \"locus\": \"proclus_timaeus_v3_0479.2\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"οὐσία (cf. δύναμις, ἐνέργεια, κατ' ἐνέργειαν, εἶδος, ζωή) ad interpretationem: 271, 18. 423, 21. 435, 20. 442, 23 II 96, 33. 123, 21 ss 133, 27. 139 ss 158, 1 ss 199, 8. 259, 20. 298, 12. 301, 11 III 337, 25 ss πρώτη, πρωτίστη 443, 8 III 33, 21 s 115, 23 νοητή 96, 6. 230, 7. 242, 6 s 256, 31. 361, 2. 440, 1. 441, 17 II 127, 5. 139, 14 ss III 41, 30. 101, 16. 105, 23. 205, 22 νοερὰ 36, 11. 256, 31. 302, 12. 309, 17. 332, 25. 348, 22. 394, 9. 402, 15. 403, 28. 408, 1. 410, 16 II 46, 6. 54, 2. 110, 27. 139, 14 ss 141 ss 145, 1. 25. 147, 23. 151, 30. 152, 33. 155, 10. 241, 30 III 151, 24. 191, 4. 310, 20 λογική, μαθηματική 251, 17 II 23, 17 III 294, 25. 319, 18. 351, 25 ψυχική 230, 26 II 104, 1. 105, 5. 110, 27. 123, 29. 124, 9. 125, 23. 136, 22. 137, 3. 140, 3. 141, 30. 143, 10. 162, 5. 238, 11. 280, 21 III 19, 4. 25, 21. 136, 6. 248, 4. 253, 18 θεία 131, 27. 211, 18. 348, 22. 363, 6. 407, 2. 410, 12. II 46, 18. 247, 24. 259, 11. 281, 5. 283, 12 III 104, 4. 147, 2 δημιουργική III 23, 27. 82, 2. 228, 13. cf. 24, 7. 25, 11 ἀγγελική 131, 27 αἰσθητή, γεννητή 143, 16. 255, 13. 256, 32. 327, 7 II 84, 19. 27 s 86, 20. 127, 5. 263, 16 III 33, 21 ἐγκόσμιοι II 160, 26 ἀσώματος, ἄυλος, χωριστή sim. 11, 11. 12, 27. 233, 6 II 139, 16. 149, 22. 165, 31. 193, 30 III 180, 12. 188, 1. 197, 29 s 204, 9 πέμπτη 6, 32 II 49, 26. 50, 1 syn. ὤν, εἶναι 10, 1. 16. 33, 19. 49, 9 s 60, 11. 72, 29. 78, 14. 85, 20 ss 106, 28. 113, 6. 114, 19. 117, 23. 127, 18. 128, 4. 135, 12. 138, 28. 141, 25. 159, 29. 161, 26. 162, 1. 174, 7. 183, 8. 207, 22 passim coni. ταυτόν, ἕτερον, κίνησις, στάσις (Pl.) II 119, 23. 126, 27. 133. 137 s\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v3",
+   "locus": "proclus_timaeus_v3_0485.1",
+   "new_index": 12622,
+   "original_index": 11940,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v3\", \"locus\": \"proclus_timaeus_v3_0485.1\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"περιχωρεῖν 106, 23\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v3",
+   "locus": "proclus_timaeus_v3_0485.2",
+   "new_index": 12623,
+   "original_index": 11951,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v3\", \"locus\": \"proclus_timaeus_v3_0485.2\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"Πέρσαι 172, 5. 208, 18\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v3",
+   "locus": "proclus_timaeus_v3_0485.3",
+   "new_index": 12624,
+   "original_index": 11962,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v3\", \"locus\": \"proclus_timaeus_v3_0485.3\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"Περσεφόνη 177, 13\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v3",
+   "locus": "proclus_timaeus_v3_0485.4",
+   "new_index": 12625,
+   "original_index": 11964,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v3\", \"locus\": \"proclus_timaeus_v3_0485.4\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"Περσικὸς στόλος 172, 2. 10\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v3",
+   "locus": "proclus_timaeus_v3_0485.5",
+   "new_index": 12626,
+   "original_index": 11965,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v3\", \"locus\": \"proclus_timaeus_v3_0485.5\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"Περσίς II 154, 8\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v3",
+   "locus": "proclus_timaeus_v3_0485.6",
+   "new_index": 12627,
+   "original_index": 11966,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v3\", \"locus\": \"proclus_timaeus_v3_0485.6\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"πέψις II 63, 7 III 330, 27\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v3",
+   "locus": "proclus_timaeus_v3_0485.7",
+   "new_index": 12628,
+   "original_index": 11967,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v3\", \"locus\": \"proclus_timaeus_v3_0485.7\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"πηγαῖος 317, 20. 318 s 445, 25\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v3",
+   "locus": "proclus_timaeus_v3_0485.8",
+   "new_index": 12629,
+   "original_index": 11968,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v3\", \"locus\": \"proclus_timaeus_v3_0485.8\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"πηγή (or.) 3, 28. 96, 14. 158,\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v3",
+   "locus": "proclus_timaeus_v3_0485.9",
+   "new_index": 12630,
+   "original_index": 11969,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v3\", \"locus\": \"proclus_timaeus_v3_0485.9\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"πηγύναι (or.) 317, 25 III 124,\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v3",
+   "locus": "proclus_timaeus_v3_0485.10",
+   "new_index": 12631,
+   "original_index": 11941,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v3\", \"locus\": \"proclus_timaeus_v3_0485.10\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"πηλικότης II 227, 8 s\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v3",
+   "locus": "proclus_timaeus_v3_0485.11",
+   "new_index": 12632,
+   "original_index": 11942,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v3\", \"locus\": \"proclus_timaeus_v3_0485.11\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"Πηνελόπη III 332, 28\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v3",
+   "locus": "proclus_timaeus_v3_0485.12",
+   "new_index": 12633,
+   "original_index": 11943,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v3\", \"locus\": \"proclus_timaeus_v3_0485.12\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"πῆξις II 64, 16 III 125, 1. 132,\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v3",
+   "locus": "proclus_timaeus_v3_0485.13",
+   "new_index": 12634,
+   "original_index": 11944,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v3\", \"locus\": \"proclus_timaeus_v3_0485.13\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"πιθανολογεῖν III 63, 1\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v3",
+   "locus": "proclus_timaeus_v3_0485.14",
+   "new_index": 12635,
+   "original_index": 11945,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v3\", \"locus\": \"proclus_timaeus_v3_0485.14\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"πιθήκειον σῶμα III 295, 9\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v3",
+   "locus": "proclus_timaeus_v3_0485.15",
+   "new_index": 12636,
+   "original_index": 11946,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v3\", \"locus\": \"proclus_timaeus_v3_0485.15\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"πимελή 396, 15\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v3",
+   "locus": "proclus_timaeus_v3_0485.16",
+   "new_index": 12637,
+   "original_index": 11947,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v3\", \"locus\": \"proclus_timaeus_v3_0485.16\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"πίστις 142, 19. 212, 21. 339, 2.\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v3",
+   "locus": "proclus_timaeus_v3_0485.17",
+   "new_index": 12638,
+   "original_index": 11948,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v3\", \"locus\": \"proclus_timaeus_v3_0485.17\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"πιστοῦσθαι 186, 23 III 61, 26.\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v3",
+   "locus": "proclus_timaeus_v3_0485.18",
+   "new_index": 12639,
+   "original_index": 11949,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v3\", \"locus\": \"proclus_timaeus_v3_0485.18\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"πλαγιάζεσθαι II 262, 1. 275,\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v3",
+   "locus": "proclus_timaeus_v3_0485.19",
+   "new_index": 12640,
+   "original_index": 11950,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v3\", \"locus\": \"proclus_timaeus_v3_0485.19\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"πλαγιασμὸς III 344, 16\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v3",
+   "locus": "proclus_timaeus_v3_0485.20",
+   "new_index": 12641,
+   "original_index": 11952,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v3\", \"locus\": \"proclus_timaeus_v3_0485.20\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"πλαγιότης III 342, 5. 21. 25\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v3",
+   "locus": "proclus_timaeus_v3_0485.21",
+   "new_index": 12642,
+   "original_index": 11953,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v3\", \"locus\": \"proclus_timaeus_v3_0485.21\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"πλανᾶσθαι 320, 12 II 97, 16 ss\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v3",
+   "locus": "proclus_timaeus_v3_0485.22",
+   "new_index": 12643,
+   "original_index": 11954,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v3\", \"locus\": \"proclus_timaeus_v3_0485.22\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"III 259, 4. 278, 14 οὐράνια\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v3",
+   "locus": "proclus_timaeus_v3_0485.23",
+   "new_index": 12644,
+   "original_index": 11955,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v3\", \"locus\": \"proclus_timaeus_v3_0485.23\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"σώματα πλανώμενα I 132, 5\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v3",
+   "locus": "proclus_timaeus_v3_0485.24",
+   "new_index": 12645,
+   "original_index": 11956,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v3\", \"locus\": \"proclus_timaeus_v3_0485.24\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"πλανόμενοι ἄστρες 317,\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v3",
+   "locus": "proclus_timaeus_v3_0485.25",
+   "new_index": 12646,
+   "original_index": 11957,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v3\", \"locus\": \"proclus_timaeus_v3_0485.25\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"ἡ πλανωμένη (scil. σφαῖρα)\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v3",
+   "locus": "proclus_timaeus_v3_0485.26",
+   "new_index": 12647,
+   "original_index": 11958,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v3\", \"locus\": \"proclus_timaeus_v3_0485.26\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"19 αἱ πλ. II 259, 2. 263,\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v3",
+   "locus": "proclus_timaeus_v3_0485.27",
+   "new_index": 12648,
+   "original_index": 11959,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v3\", \"locus\": \"proclus_timaeus_v3_0485.27\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"τὸ πλανώμενον (scil. ἄστρον)\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v3",
+   "locus": "proclus_timaeus_v3_0485.28",
+   "new_index": 12649,
+   "original_index": 11960,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v3\", \"locus\": \"proclus_timaeus_v3_0485.28\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"19. 24 πλανητὸς II 97, 19\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v3",
+   "locus": "proclus_timaeus_v3_0485.29",
+   "new_index": 12650,
+   "original_index": 11961,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v3\", \"locus\": \"proclus_timaeus_v3_0485.29\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"πλάνητες 76, 22. 24 III 56, 9.\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v3",
+   "locus": "proclus_timaeus_v3_0485.30",
+   "new_index": 12651,
+   "original_index": 11963,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v3\", \"locus\": \"proclus_timaeus_v3_0485.30\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"πλανήτης II 264, 18 III 55,\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v3_0527.1",
+   "new_index": 13419,
+   "original_index": 12806,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v3_0527.1\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"28 II 276, 7 (δυοῖν τινων)\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v3_0527.2",
+   "new_index": 13420,
+   "original_index": 12817,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v3_0527.2\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"συστοιχίαις (δυσιλ ci Kroll)\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v3_0527.3",
+   "new_index": 13421,
+   "original_index": 12828,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v3_0527.3\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"τω τίνα\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v3_0527.4",
+   "new_index": 13422,
+   "original_index": 12839,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v3_0527.4\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"uerborum: διαφέρετον 388,\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v3_0527.5",
+   "new_index": 13423,
+   "original_index": 12841,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v3_0527.5\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"24 II 290, 1 δέοντες III\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v3_0527.6",
+   "new_index": 13424,
+   "original_index": 12842,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v3_0527.6\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"265, 28 ἐγραφέτην II\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v3_0527.7",
+   "new_index": 13425,
+   "original_index": 12843,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v3_0527.7\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"301, 5 ἐγενέσθην II 311,\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v3_0527.8",
+   "new_index": 13426,
+   "original_index": 12844,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v3_0527.8\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"8 διεστήχατον 257, 22 II\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v3_0527.9",
+   "new_index": 13427,
+   "original_index": 12845,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v3_0527.9\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"tium: κατὰ γ’ ἐμὴν (sc. δό-\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v3_0527.10",
+   "new_index": 13428,
+   "original_index": 12807,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v3_0527.10\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"ξαν) I 77, 24 τὴν πρώτην\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v3_0527.11",
+   "new_index": 13429,
+   "original_index": 12808,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v3_0527.11\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"(sc. ὁδόν) I 212, 29 κατὰ\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v3_0527.12",
+   "new_index": 13430,
+   "original_index": 12809,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v3_0527.12\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"κενῆς (sc. ὁδοῦ) II 167, 27\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v3_0527.13",
+   "new_index": 13431,
+   "original_index": 12810,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v3_0527.13\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"κατὰ μίαν (sc. ὁρθὴν γωνίαν)\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v3_0527.14",
+   "new_index": 13432,
+   "original_index": 12811,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v3_0527.14\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"II 34, 14 ss cf. πρὸς ὁρθάς\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v3_0527.15",
+   "new_index": 13433,
+   "original_index": 12812,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v3_0527.15\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"3 πόθεν εἰ I 320, 13\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v3_0527.16",
+   "new_index": 13434,
+   "original_index": 12813,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v3_0527.16\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"πῶς ὅτι I 165, 4\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v3_0527.17",
+   "new_index": 13435,
+   "original_index": 12814,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v3_0527.17\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"minum (cf. ἐτυμολογεῖν):\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v3_0527.18",
+   "new_index": 13436,
+   "original_index": 12815,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v3_0527.18\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"ἀγαλμα III 6, 24 s αἰσθησις\", \"ocr_dpi\": 400, \"corrections\": [\"dehyphenation\"]}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v3_0527.19",
+   "new_index": 13437,
+   "original_index": 12816,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v3_0527.19\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"III 332, 4 ss εἰπεῖν III\", \"ocr_dpi\": 400, \"corrections\": [\"dehyphenation\"]}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v3_0527.20",
+   "new_index": 13438,
+   "original_index": 12818,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v3_0527.20\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"243, 26 ἐνθους I 64, 14.\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v3_0527.21",
+   "new_index": 13439,
+   "original_index": 12819,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v3_0527.21\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"28 ἐνεώς II 215, 20 θεσμός\", \"ocr_dpi\": 400, \"corrections\": [\"dehyphenation\"]}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v3_0527.22",
+   "new_index": 13440,
+   "original_index": 12820,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v3_0527.22\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"III 301, 20 s νομός I\", \"ocr_dpi\": 400, \"corrections\": [\"dehyphenation\"]}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v3_0527.23",
+   "new_index": 13441,
+   "original_index": 12821,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v3_0527.23\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"97, 16 νόμος III 301, 23\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v3_0527.24",
+   "new_index": 13442,
+   "original_index": 12822,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v3_0527.24\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"(I 158, 32?) οὐρανός I 273,\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v3_0527.25",
+   "new_index": 13443,
+   "original_index": 12823,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v3_0527.25\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"5 προῖων (πολλὸς φέων III\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v3_0527.26",
+   "new_index": 13444,
+   "original_index": 12824,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v3_0527.26\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"27, 7 s cf. 59, 5 φεύσας πολύς)\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v3_0527.27",
+   "new_index": 13445,
+   "original_index": 12825,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v3_0527.27\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"πρόνοια I 415, 3. 22\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v3_0527.28",
+   "new_index": 13446,
+   "original_index": 12826,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v3_0527.28\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"Ῥέα III 179, 9 s Τηθύς\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v3_0527.29",
+   "new_index": 13447,
+   "original_index": 12827,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v3_0527.29\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"18 s 188, 8 χρόνος (u. χορό-\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v3_0527.30",
+   "new_index": 13448,
+   "original_index": 12829,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v3_0527.30\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"νος) Ωκεανός III 177, 25 s\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v3_0527.31",
+   "new_index": 13449,
+   "original_index": 12830,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v3_0527.31\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"τησιν ἀπαντῶν I 289, 13\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v3_0527.32",
+   "new_index": 13450,
+   "original_index": 12831,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v3_0527.32\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"ἐπανισοῦν τὴν ἀνισότητα III\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v3_0527.33",
+   "new_index": 13451,
+   "original_index": 12832,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v3_0527.33\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"140, 7 ἐπιτήδευμα ἐπιτηδεύεσθαι\", \"ocr_dpi\": 400, \"corrections\": [\"dehyphenation\"]}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v3_0527.34",
+   "new_index": 13452,
+   "original_index": 12833,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v3_0527.34\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"I 35, 20 κινεῖσθαι\", \"ocr_dpi\": 400, \"corrections\": [\"dehyphenation\"]}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v3_0527.35",
+   "new_index": 13453,
+   "original_index": 12834,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v3_0527.35\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"κίνησιν I 289, 25. 303,\", \"ocr_dpi\": 400, \"corrections\": [\"dehyphenation\"]}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v3_0527.36",
+   "new_index": 13454,
+   "original_index": 12835,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v3_0527.36\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"7 σιωπᾶν . . . σιωπήν I 303,\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v3_0527.37",
+   "new_index": 13455,
+   "original_index": 12836,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v3_0527.37\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"8 στρέφεσθαι στροφάς III\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v3_0527.38",
+   "new_index": 13456,
+   "original_index": 12837,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v3_0527.38\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"negationes μή, μηκέτι, μηδέ,\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v3_0527.39",
+   "new_index": 13457,
+   "original_index": 12838,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v3_0527.39\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"τὸ ‘μὴ μόνον’, τὸ ‘μὴ ἐπεισό-\", \"ocr_dpi\": 400}"
+  },
+  {
+   "label_after": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "locus": "proclus_timaeus_v3_0527.40",
+   "new_index": 13458,
+   "original_index": 12840,
+   "original_line": "{\"urn\": \"proclus.in-platonis-timaeum-commentaria\", \"edition\": \"qwen36-proclus_timaeus_v2\", \"locus\": \"proclus_timaeus_v3_0527.40\", \"source\": \"ocr\", \"license\": \"PD\", \"text\": \"κτον’, τὸ ‘μὴ καλόν’ sim.\", \"ocr_dpi\": 400}"
+  }
+ ],
+ "rows_sha256": "e52a7fd65302a617f8e99e7df6bcc6f8a4dcf9045f350d0b07c975bda28605ba",
+ "schema": "proclus-in-timaeum-restored-pages-v1",
+ "shared_with_secondary": {
+  "proclus_timaeus_v2_0339": {
+   "data/corpus_secondary/proclus.in-platonis-timaeum-commentaria.first-reading.jsonl:proclus_timaeus_v2_0184": 7
+  }
+ },
+ "source": {
+  "made": "An OCR pass of these pages that was served until 13 July 2026 under the labels qwen36-proclus_timaeus_v2 and qwen36-proclus_timaeus_v3; every row carries ocr_dpi 400. No record gives its model, render, layout or prompt. The rows are in the earliest version of the file on record, of 10 July 2026; before the ingest only the corpus's de-hyphenation of 11 July 2026 changed them, in 11 rows that it stamped.",
+  "scan_page": "A locus page N is page N of the volume's PDF, Internet Archive leaf n{N-1}; it is not Diehl's printed page, which the first reading's running heads carry.",
+  "scans": {
+   "v2": {
+    "item": "diehl-procli-diadochi-in-platonis-timaevm-commentaria-gr-lat-t.-2-1904",
+    "pdf_md5": "b62052f946c748fb020d5d12cc3b228e",
+    "pdf_sha1": "5e66e999adc306128212c990750cff3f8a4b2714",
+    "url": "https://archive.org/details/diehl-procli-diadochi-in-platonis-timaevm-commentaria-gr-lat-t.-2-1904"
+   },
+   "v3": {
+    "item": "diehl-procli-diadochi-in-platonis-timaevm-commentaria-gr-lat-t.-3-1906",
+    "pdf_md5": "d64e5132926b19f5106131bcead3659c",
+    "pdf_sha1": "aa88c261bb5483bcfc34c74f6c96449d36abf2f6",
+    "url": "https://archive.org/details/diehl-procli-diadochi-in-platonis-timaevm-commentaria-gr-lat-t.-3-1906"
+   }
+  }
+ },
+ "what": "Twelve scan pages of Proclus, In Timaeum vols. 2-3 that the ingest of 13 July 2026 dropped, served again: the rows of the file as it was before that ingest, each with its edition label changed and nothing else."
+}

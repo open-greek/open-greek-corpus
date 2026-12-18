@@ -1,64 +1,69 @@
 {
  "urn": "proclus.in-platonis-timaeum-commentaria",
  "cts": "urn:cts:greekLit:tlg4036.tlg010",
- "edition": "qwen36-proclus_timaeus_v1-masked",
+ "edition": "qwen36-proclus_timaeus_v1",
  "run_slug": "proclus_timaeus_v1",
  "source_scan": {
   "public_id": "diehl-procli-diadochi-in-platonis-timaevm-commentaria-gr-lat-t.-1-1903",
   "source": "archive.org",
-  "pages_ocr": 529
+  "pdf": "Diehl - Procli Diadochi in Platonis Timaevm commentaria, [gr-lat], t.1, 1903.pdf",
+  "pdf_md5": "81d4b5e6a92db13a9c8eb5f7c8df9644",
+  "pdf_sha1": "6f96cbd9c46af919744d10c602798a17df4e425e"
  },
- "model": "Qwen/Qwen3.6-27B-FP8",
- "serving_stack": {
-  "engine": "vLLM",
-  "images": {
-   "Ada (sm_89)": "vllm/vllm-openai:v0.24.0",
-   "Blackwell RTX PRO 6000 (sm_120)": "vllm/vllm-openai:latest"
-  },
-  "quantization": "fp8 (block-128; vision tower + embeddings bf16)",
-  "flags": "--max-model-len 16384 --max-num-seqs 16 (Ada) / 48 (Blackwell) --gpu-memory-utilization 0.92 --reasoning-parser qwen3 --default-chat-template-kwargs {enable_thinking:false}"
- },
- "render_dpi": 430,
- "native_dpi": "see source scan",
- "render_is_native": false,
- "image_resolution": {
-  "client_max_side": 6000,
-  "jpeg_quality": 92,
-  "model_max_pixels": "16.78 MP (16384 visual tokens @ 32x32 px/token)"
- },
- "layout_handling": {
-  "method": "geometric-column-mask",
-  "columns": 2,
-  "running_head_excluded": true,
-  "apparatus": "cropped and OCR'd SEPARATELY (bottom COD./HES. block), stored out-of-line so gloss/line numbers cannot bleed into lemmas",
-  "column_split": "central gutter = min-ink column via vertical ink projection",
-  "margins": "text margins via ink projection; degenerate/near-blank crops skipped"
- },
- "prompt_specials": {
-  "diacritic_awareness_clause": "Sperrsatz diacritic-awareness clause: transcribe entry-initial breathing/accent/iota-subscript exactly; ᾠ/ᾤ/ᾦ is one letter, not φ",
-  "omega_iota_subscript_handler": "n/a (not an omega lexicon)",
-  "printed_page_capture": "printed page/column number captured as <pg>N</pg>"
- },
- "throughput": {
-  "pages_per_hr": 1458.1,
-  "masker": "geometric-projection"
- },
- "date": "2026-07-13",
- "note": "3-volume work (Diehl Teubner I-III). Vol.1 was masked 2-col re-OCR; vols 2-3 are the single-column coverage add (batch-2 held ingest, 2026-07-13), replacing near-empty stubs. See the `volumes` array for per-volume run params. Metadata only; derived reproducibly from run params + _timing.json.",
+ "page_offset": -1,
+ "model": "Qwen3.6-27B-FP8",
+ "campaign": "reocr-phase2-2026-07-08",
+ "date": "2026-12-16",
+ "note": "Diehl's Teubner edition in three volumes (1903, 1904, 1906), read by Qwen3.6-27B from the Internet Archive scans named in `volumes`, each with its PDF's md5 and sha1. A locus page N is page N of the volume's PDF, Internet Archive leaf n{N-1} (page_offset -1); it is not Diehl's printed page. Volumes 2 and 3 were read twice, and each scan page of them serves one reading, the other kept in data/corpus_secondary/ (data/corpus_changes/proclus-in-timaeum-two-readings/changes.json). Each served row carries the label of its reading (`volumes`). Twelve pages of vols. 2-3 that neither reading holds serve an earlier pass, restored on 16 December 2026 (the -dpi400 labels; data/corpus_changes/proclus-in-timaeum-restored-pages/changes.json). Rewritten on 15 December 2026: until then this record described only the masked vol. 1 run of `staged_never_served`, which was never served, and the single-column reading.",
  "volumes": [
   {
    "volume": "vol.1 (books I; Diehl Teubner t.1, 1903)",
-   "edition": "qwen36-proclus_timaeus_v1-masked",
+   "edition": "qwen36-proclus_timaeus_v1",
    "run_slug": "proclus_timaeus_v1",
    "source_scan": {
     "public_id": "diehl-procli-diadochi-in-platonis-timaevm-commentaria-gr-lat-t.-1-1903",
     "source": "archive.org",
-    "pages_ocr": 529
+    "pdf": "Diehl - Procli Diadochi in Platonis Timaevm commentaria, [gr-lat], t.1, 1903.pdf",
+    "pdf_md5": "81d4b5e6a92db13a9c8eb5f7c8df9644",
+    "pdf_sha1": "6f96cbd9c46af919744d10c602798a17df4e425e"
    },
-   "render_dpi": 430,
-   "layout_columns": 2,
-   "layout_method": "geometric-column-mask",
-   "throughput_pages_per_hr": 1458.1
+   "page_offset": -1,
+   "model": "Qwen3.6-27B-FP8",
+   "campaign": "reocr-phase2-2026-07-08",
+   "inventory": "data/inventory/reocr_provenance.json",
+   "note": "Whole pages, the running head kept as a row. The campaign inventory gives the model and the t.1 PDF; its `columns: 2` is the campaign's default for its entries, not a record of this run, and no record gives the render or the layout handling."
+  },
+  {
+   "volume": "vol.2 (books II-III; Diehl Teubner t.2, 1904)",
+   "edition": "qwen36-proclus_timaeus_v2-fullpage",
+   "label_before": "qwen36-proclus_timaeus_v1",
+   "reading": "first reading",
+   "source_scan": {
+    "public_id": "diehl-procli-diadochi-in-platonis-timaevm-commentaria-gr-lat-t.-2-1904",
+    "source": "archive.org",
+    "pdf": "Diehl - Procli Diadochi in Platonis Timaevm commentaria, [gr-lat], t.2, 1904.pdf",
+    "pdf_md5": "b62052f946c748fb020d5d12cc3b228e",
+    "pdf_sha1": "5e66e999adc306128212c990750cff3f8a4b2714"
+   },
+   "page_offset": -1,
+   "model": "Qwen3.6-27B-FP8",
+   "note": "The first, whole-page reading: the running head, the text and the apparatus of each page in page order. Its rows were served under volume 1's label, qwen36-proclus_timaeus_v1, before the 13 July 2026 ingest, and keep that label until the record that serves each page once (data/corpus_changes/proclus-in-timaeum-two-readings/changes.json) relabels them. As far as is known they come from the July 2026 Qwen3.6-27B re-OCR campaign reocr-phase2-2026-07-08, whose inventory entry (data/inventory/reocr_provenance.json, base proclus_timaeus_v1) names only the t.1 PDF. No record gives the render, the layout handling or the prompt of this reading."
+  },
+  {
+   "volume": "vol.3 (books IV-V; Diehl Teubner t.3, 1906)",
+   "edition": "qwen36-proclus_timaeus_v3-fullpage",
+   "label_before": "qwen36-proclus_timaeus_v1",
+   "reading": "first reading",
+   "source_scan": {
+    "public_id": "diehl-procli-diadochi-in-platonis-timaevm-commentaria-gr-lat-t.-3-1906",
+    "source": "archive.org",
+    "pdf": "Diehl - Procli Diadochi in Platonis Timaevm commentaria, [gr-lat], t.3, 1906.pdf",
+    "pdf_md5": "d64e5132926b19f5106131bcead3659c",
+    "pdf_sha1": "aa88c261bb5483bcfc34c74f6c96449d36abf2f6"
+   },
+   "page_offset": -1,
+   "model": "Qwen3.6-27B-FP8",
+   "note": "The first, whole-page reading: the running head, the text and the apparatus of each page in page order. Its rows were served under volume 1's label, qwen36-proclus_timaeus_v1, before the 13 July 2026 ingest, and keep that label until the record that serves each page once (data/corpus_changes/proclus-in-timaeum-two-readings/changes.json) relabels them. As far as is known they come from the July 2026 Qwen3.6-27B re-OCR campaign reocr-phase2-2026-07-08, whose inventory entry (data/inventory/reocr_provenance.json, base proclus_timaeus_v1) names only the t.1 PDF. No record gives the render, the layout handling or the prompt of this reading."
   },
   {
    "volume": "vol.2 (books II-III; Diehl Teubner t.2, 1904)",
@@ -67,12 +72,18 @@
    "source_scan": {
     "public_id": "diehl-procli-diadochi-in-platonis-timaevm-commentaria-gr-lat-t.-2-1904",
     "source": "archive.org",
+    "pdf": "Diehl - Procli Diadochi in Platonis Timaevm commentaria, [gr-lat], t.2, 1904.pdf",
+    "pdf_md5": "b62052f946c748fb020d5d12cc3b228e",
+    "pdf_sha1": "5e66e999adc306128212c990750cff3f8a4b2714",
     "pages_ocr": 320
    },
    "render_dpi": 350,
    "layout_columns": 1,
    "layout_method": "geometric single-column crop (running head + page number dropped via ink-projection; NO left/right split - the whole body is one crop; bottom apparatus kept inline)",
-   "throughput_pages_per_hr": 716.4
+   "throughput_pages_per_hr": 716.4,
+   "page_offset": -1,
+   "reading": "single-column reading",
+   "record": "data/corpus_changes/proclus.in-platonis-timaeum-commentaria.reocr-coverage.json"
   },
   {
    "volume": "vol.3 (books IV-V; Diehl Teubner t.3, 1906)",
@@ -81,12 +92,121 @@
    "source_scan": {
     "public_id": "diehl-procli-diadochi-in-platonis-timaevm-commentaria-gr-lat-t.-3-1906",
     "source": "archive.org",
+    "pdf": "Diehl - Procli Diadochi in Platonis Timaevm commentaria, [gr-lat], t.3, 1906.pdf",
+    "pdf_md5": "d64e5132926b19f5106131bcead3659c",
+    "pdf_sha1": "aa88c261bb5483bcfc34c74f6c96449d36abf2f6",
     "pages_ocr": 362
    },
    "render_dpi": 350,
    "layout_columns": 1,
    "layout_method": "geometric single-column crop (running head + page number dropped via ink-projection; NO left/right split - the whole body is one crop; bottom apparatus kept inline)",
-   "throughput_pages_per_hr": 772.1
+   "throughput_pages_per_hr": 772.1,
+   "page_offset": -1,
+   "reading": "single-column reading",
+   "record": "data/corpus_changes/proclus.in-platonis-timaeum-commentaria.reocr-coverage.json"
+  },
+  {
+   "volume": "vol.2 (books II-III; Diehl Teubner t.2, 1904)",
+   "edition": "qwen36-proclus_timaeus_v2-dpi400",
+   "label_before": "qwen36-proclus_timaeus_v2",
+   "reading": "earlier pass, restored",
+   "source_scan": {
+    "public_id": "diehl-procli-diadochi-in-platonis-timaevm-commentaria-gr-lat-t.-2-1904",
+    "source": "archive.org",
+    "pdf": "Diehl - Procli Diadochi in Platonis Timaevm commentaria, [gr-lat], t.2, 1904.pdf",
+    "pdf_md5": "b62052f946c748fb020d5d12cc3b228e",
+    "pdf_sha1": "5e66e999adc306128212c990750cff3f8a4b2714"
+   },
+   "page_offset": -1,
+   "ocr_dpi": 400,
+   "pages": [
+    339
+   ],
+   "record": "data/corpus_changes/proclus-in-timaeum-restored-pages/changes.json",
+   "note": "An OCR pass of pages of vols. 2-3, served until the ingest of 13 July 2026 dropped its rows as stubs of the volumes, under the labels qwen36-proclus_timaeus_v2 and qwen36-proclus_timaeus_v3, which did not name the volume (index pages of vol. 3 carried _v2). Every row carries ocr_dpi 400. No record gives its model (its labels begin qwen36, as the other runs' do), render, layout or prompt. Its rows on the pages that neither reading holds are served again by the record named, each with this label in place of its old one (label_before); its other rows are not served. Here scan page 339 (Diehl's printed p. 331, in the Scholia), 31 rows."
+  },
+  {
+   "volume": "vol.3 (books IV-V; Diehl Teubner t.3, 1906)",
+   "edition": "qwen36-proclus_timaeus_v3-dpi400",
+   "label_before": [
+    "qwen36-proclus_timaeus_v2",
+    "qwen36-proclus_timaeus_v3"
+   ],
+   "reading": "earlier pass, restored",
+   "source_scan": {
+    "public_id": "diehl-procli-diadochi-in-platonis-timaevm-commentaria-gr-lat-t.-3-1906",
+    "source": "archive.org",
+    "pdf": "Diehl - Procli Diadochi in Platonis Timaevm commentaria, [gr-lat], t.3, 1906.pdf",
+    "pdf_md5": "d64e5132926b19f5106131bcead3659c",
+    "pdf_sha1": "aa88c261bb5483bcfc34c74f6c96449d36abf2f6"
+   },
+   "page_offset": -1,
+   "ocr_dpi": 400,
+   "pages": [
+    377,
+    393,
+    412,
+    436,
+    447,
+    466,
+    467,
+    473,
+    479,
+    485,
+    527
+   ],
+   "record": "data/corpus_changes/proclus-in-timaeum-restored-pages/changes.json",
+   "note": "An OCR pass of pages of vols. 2-3, served until the ingest of 13 July 2026 dropped its rows as stubs of the volumes, under the labels qwen36-proclus_timaeus_v2 and qwen36-proclus_timaeus_v3, which did not name the volume (index pages of vol. 3 carried _v2). Every row carries ocr_dpi 400. No record gives its model (its labels begin qwen36, as the other runs' do), render, layout or prompt. Its rows on the pages that neither reading holds are served again by the record named, each with this label in place of its old one (label_before); its other rows are not served. Here eleven scan pages of the indexes of vol. 3, 245 rows."
   }
- ]
+ ],
+ "scan_gaps": {
+  "vol.2 printed pp. 148-149": "Absent from the Internet Archive scan of vol. 2; other copies of the volume hold them."
+ },
+ "staged_never_served": {
+  "edition": "qwen36-proclus_timaeus_v1-masked",
+  "run_slug": "proclus_timaeus_v1",
+  "source_scan": {
+   "public_id": "diehl-procli-diadochi-in-platonis-timaevm-commentaria-gr-lat-t.-1-1903",
+   "source": "archive.org",
+   "pages_ocr": 529
+  },
+  "model": "Qwen/Qwen3.6-27B-FP8",
+  "serving_stack": {
+   "engine": "vLLM",
+   "images": {
+    "Ada (sm_89)": "vllm/vllm-openai:v0.24.0",
+    "Blackwell RTX PRO 6000 (sm_120)": "vllm/vllm-openai:latest"
+   },
+   "quantization": "fp8 (block-128; vision tower + embeddings bf16)",
+   "flags": "--max-model-len 16384 --max-num-seqs 16 (Ada) / 48 (Blackwell) --gpu-memory-utilization 0.92 --reasoning-parser qwen3 --default-chat-template-kwargs {enable_thinking:false}"
+  },
+  "render_dpi": 430,
+  "native_dpi": "see source scan",
+  "render_is_native": false,
+  "image_resolution": {
+   "client_max_side": 6000,
+   "jpeg_quality": 92,
+   "model_max_pixels": "16.78 MP (16384 visual tokens @ 32x32 px/token)"
+  },
+  "layout_handling": {
+   "method": "geometric-column-mask",
+   "columns": 2,
+   "running_head_excluded": true,
+   "apparatus": "cropped and OCR'd SEPARATELY (bottom COD./HES. block), stored out-of-line so gloss/line numbers cannot bleed into lemmas",
+   "column_split": "central gutter = min-ink column via vertical ink projection",
+   "margins": "text margins via ink projection; degenerate/near-blank crops skipped"
+  },
+  "prompt_specials": {
+   "diacritic_awareness_clause": "Sperrsatz diacritic-awareness clause: transcribe entry-initial breathing/accent/iota-subscript exactly; ᾠ/ᾤ/ᾦ is one letter, not φ",
+   "omega_iota_subscript_handler": "n/a (not an omega lexicon)",
+   "printed_page_capture": "printed page/column number captured as <pg>N</pg>"
+  },
+  "throughput": {
+   "pages_per_hr": 1458.1,
+   "masker": "geometric-projection"
+  },
+  "volume": "vol.1 (books I; Diehl Teubner t.1, 1903)",
+  "date": "2026-07-12",
+  "note": "A masked two-column re-OCR of vol. 1 (running head excluded, apparatus OCR'd separately), described here on 12 July 2026 as metadata only, \"text replacements are staged for review\". Its text was never served: no version of data/corpus/proclus.in-platonis-timaeum-commentaria.jsonl holds this label. The fields are as that description gave them."
+ }
 }

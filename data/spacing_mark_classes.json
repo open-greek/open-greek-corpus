@@ -3,12 +3,12 @@
  "issue": "open-greek/open-greek-corpus#35",
  "discriminator": "only vowels and rho take a breathing, so a dasia before a consonant is not one; and a mark before a word that already carries its own breathing is not one either. A breathing sits on the second vowel of a diphthong, so ῾εἰ is already breathed: testing only the letter after the mark misses that and mis-files 267 tokens.",
  "NOT_A_DISPOSITION": "three of the four are mechanically fixable and the fourth, aphaeresis, must not be touched. Which to act on is not a measurement.",
- "total": 5234,
+ "total": 5213,
  "counting_basis": "Greek regex runs in the checked frequency projection: shared collated attestations count once; unresolved, damaged, restored, and incomplete readings are excluded where explicit lexical eligibility is supplied",
  "by_class": {
   "punctuation_only": {
    "tokens": 2407,
-   "share": 0.4599,
+   "share": 0.4617,
    "forms": 5,
    "works": 193,
    "by_source": {
@@ -25,13 +25,13 @@
    ]
   },
   "quotation_mark": {
-   "tokens": 1815,
-   "share": 0.3468,
-   "forms": 823,
-   "works": 191,
+   "tokens": 1806,
+   "share": 0.3464,
+   "forms": 815,
+   "works": 190,
    "by_source": {
     "first1k": 1385,
-    "ocr": 416,
+    "ocr": 407,
     "byzantine_vernacular": 9,
     "perseus": 5
    },
@@ -45,12 +45,12 @@
    ]
   },
   "aphaeresis": {
-   "tokens": 689,
-   "share": 0.1316,
-   "forms": 405,
-   "works": 133,
+   "tokens": 677,
+   "share": 0.1299,
+   "forms": 393,
+   "works": 132,
    "by_source": {
-    "ocr": 491,
+    "ocr": 479,
     "byzantine_vernacular": 111,
     "first1k": 87
    },
@@ -65,7 +65,7 @@
   },
   "uncomposed_breathing": {
    "tokens": 323,
-   "share": 0.0617,
+   "share": 0.062,
    "forms": 228,
    "works": 130,
    "by_source": {

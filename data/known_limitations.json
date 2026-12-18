@@ -4,20 +4,20 @@
  "generated_from": {
   "completeness": {
    "path": "data/inventory/completeness-batch-report.json",
-   "sha256": "c9d3f8e33484b834eca0c25c86adb538f58b4862de7143114e0bc685b12bf4ae"
+   "sha256": "3cf715991920d1a9df275a216f2c3b5ed687a70b454dec799105edf170a2bfec"
   },
   "corpus_catalog": {
    "path": "data/corpus_catalog.tsv",
-   "sha256": "17142af7dcf4669d060f2562d24f1580254609ff1470024661a33bfa26bb9ffa"
+   "sha256": "f091151fb4a7e11d54fa10f7e5fae23d7bcce2dddc99c3d19bf8d213b9a57fcf"
   },
-  "corpus_sha256": "3dff4dbc1a4ab37c4a3ff94fb529bfc33959ea5d5e4ef3bf2194084ed1eda550",
+  "corpus_sha256": "5c6275776dd83d2a0babaec7eef32a493a2d0d607280dcdc919ac7d82e827ad3",
   "correction_stamp_gap": {
    "path": "data/correction_stamp_gap.json",
-   "sha256": "2ac61b95a870534708d319eea83611c76a5c4b84feb019448f7e928fc8f90afc"
+   "sha256": "0fe61ec2c4764eae686a1c53195d0ed9ed2c6b6c6a8e86a934af04a2dafbc233"
   },
   "nonfinal_graves": {
    "path": "data/nonfinal_graves.json",
-   "sha256": "a8a13144e1887c960fec30198430f27d505b4b9da14cbbd3bb5ae8ee41165049"
+   "sha256": "1268c4322408af147e1d57ebc770877cfa916c99286a8c8d06404ba06d7bf327"
   },
   "source_components": {
    "artifact": "data/source_component_tokens.json",
@@ -53,7 +53,7 @@
      "works": 528
     },
     "first1k": {
-     "analysis_tokens": 21865691,
+     "analysis_tokens": 21865695,
      "passages": 269504,
      "works": 1041
     },
@@ -78,8 +78,8 @@
      "works": 3
     },
     "ocr": {
-     "analysis_tokens": 24611031,
-     "passages": 1281023,
+     "analysis_tokens": 24415772,
+     "passages": 1278159,
      "works": 1247
     },
     "perseus": {
@@ -108,7 +108,7 @@
      "works": 3
     }
    },
-   "corpus_sha256": "3dff4dbc1a4ab37c4a3ff94fb529bfc33959ea5d5e4ef3bf2194084ed1eda550",
+   "corpus_sha256": "5c6275776dd83d2a0babaec7eef32a493a2d0d607280dcdc919ac7d82e827ad3",
    "counting_basis": "Greek regex runs in the checked frequency projection: shared collated attestations count once; unresolved, damaged, restored, and incomplete readings are excluded where explicit lexical eligibility is supplied",
    "mixed_works": {
     "apollonius-geom.conica": {
@@ -292,15 +292,15 @@
     }
    },
    "scope": "Source, edition and license describe components. Correction stamps do not establish correction coverage of another component; mixed OCR/digital works have no assessed whole-work correction status.",
-   "sha256": "f7c92008b3e676e3fe832f9c877743397507693a36aacb0e5cb8a7fb0acd0556",
+   "sha256": "b9b27c94075d63c221ac332ea3d2065e0d50aaac12196b9bec06eda6c082ffb8",
    "totals": {
-    "analysis_tokens": 65092548,
+    "analysis_tokens": 64897293,
     "mixed_ocr_analysis_tokens": 552999,
     "mixed_works": 4,
-    "ocr_analysis_tokens": 28962391,
-    "ocr_passages": 1292437,
+    "ocr_analysis_tokens": 28767132,
+    "ocr_passages": 1289573,
     "ocr_works": 1446,
-    "passages": 1910223,
+    "passages": 1907359,
     "works": 3940
    }
   }
@@ -324,19 +324,19 @@
    "current_measurement": {
     "global_raw_bounds_status": "withheld-component-provenance-unassessed",
     "legacy_homogeneous_work_bucket": {
-     "lower_bound_share": 0.0321,
-     "lower_bound_tokens": 2089790,
+     "lower_bound_share": 0.0322,
+     "lower_bound_tokens": 2089761,
      "lower_bound_works": 389,
      "scope": "Stamp-gap bounds within homogeneous works classified raw by the catalog; not global raw-OCR bounds.",
      "tokens_in_stamp_gap": 472361,
-     "upper_bound_share": 0.0394,
-     "upper_bound_tokens": 2562151,
+     "upper_bound_share": 0.0395,
+     "upper_bound_tokens": 2562122,
      "upper_bound_works": 411,
      "works_in_stamp_gap": 22
     },
     "mixed_ocr_tokens": 552999,
     "mixed_works": 4,
-    "ocr_component_tokens": 28962391
+    "ocr_component_tokens": 28767132
    },
    "issue": "https://github.com/open-greek/open-greek-corpus/issues/2",
    "key": "raw-ocr-coverage",
@@ -346,9 +346,9 @@
   },
   {
    "current_measurement": {
-    "forms": 25431,
-    "share": 0.000631,
-    "tokens": 41081,
+    "forms": 25413,
+    "share": 0.000632,
+    "tokens": 41038,
     "works": 1648
    },
    "issue": "https://github.com/open-greek/open-greek-corpus/issues/31",
@@ -851,6 +851,74 @@
    "reopen_when": "The RV recension is to be served as a text of its own, from a source that has its entries complete.",
    "status": "accepted-measured-limitation",
    "why_no_bulk_action_remains": "Wellmann prints nine chapters of the main text in square brackets, eight of them entries of the RV recension under the number of a neighbouring chapter, and prints the other entries of that recension below the text. The source marks three of the nine as deleted text. Of the other six it marks the printed chapter number, or part of it, as deleted and, in five, the last word. The corpus serves no text that its source marks as deleted and no other entry below the text, so the nine bracketed chapters and the two entries that the source file holds as passages are treated alike and are not served. The words that were served until corpus-2026-11-14, counted with their printed numbers and RV headings, are kept in the record of the change."
+  },
+  {
+   "current_measurement": {
+    "pages_found_out_of_order": [
+     {
+      "order": "in bands",
+      "page": 349,
+      "passages": [
+       "2026"
+      ]
+     },
+     {
+      "order": "in bands, some words twice",
+      "page": 352,
+      "passages": [
+       "2039",
+       "2040",
+       "2041"
+      ]
+     },
+     {
+      "order": "a line at a time",
+      "page": 355,
+      "passages": [
+       "2059"
+      ]
+     },
+     {
+      "order": "a line at a time",
+      "page": 364,
+      "passages": [
+       "2103"
+      ]
+     },
+     {
+      "order": "a line at a time, some words twice",
+      "page": 379,
+      "passages": [
+       "2180",
+       "2181",
+       "2182",
+       "2183",
+       "2184"
+      ]
+     }
+    ],
+    "printed": {
+     "columns": 3,
+     "edition": "Ruelle",
+     "page_count": 37,
+     "pages": "345-381",
+     "volume": 2
+    },
+    "served": {
+     "first_passage": "2000",
+     "first_word": "ἄβυσσος.",
+     "last_passage": "2195",
+     "last_word": "νοητόν,",
+     "passages": 196,
+     "words": 11377
+    },
+    "work": "damascius.in-parmenidem"
+   },
+   "issue": "https://github.com/open-greek/open-greek-corpus/issues/179",
+   "key": "damascius-in-parmenidem-index-order",
+   "reopen_when": "A rebuild orders the lines of each page of the index from the line geometry of the Munich scan, column by column between the letter headings, keeps the corrected words, and is checked by eye page by page, as the linked issue describes. The tag that ships it removes this entry.",
+   "status": "accepted-measured-limitation",
+   "why_no_bulk_action_remains": "Words of the index that were read on the page are corrected where they stand, but the order cannot be mended word by word. On some pages the file reads the three columns in bands across the page, or a line at a time, so that words of one entry stand among the words of another, and on some pages it gives words twice. Setting the order right means ordering every page again from the line geometry of the scan, with an eye check of each page, a rebuild of its own. An eye check has found the five pages listed out of order; how many of the 37 pages are out of order is not known until that rebuild."
   }
  ],
  "resolved_coverage_findings": [
@@ -15085,7 +15153,7 @@
     },
     "preserved_index_passages": 501,
     "publication": {
-     "declared_release": "corpus-2026-12-04",
+     "declared_release": "corpus-2026-12-19",
      "reopen_when": "A newly identified surviving Greek source, missing edition page, incorrect work boundary, or invalidated source/reading audit changes this coverage evidence.",
      "tracker_close_criterion": "Close only after these audited corpus bytes are in a tagged release; name that tag in the closing comment."
     },
@@ -16228,7 +16296,7 @@
      }
     },
     "publication": {
-     "declared_release": "corpus-2026-12-04",
+     "declared_release": "corpus-2026-12-19",
      "reopen_when": "A newly identified surviving Greek source, missing edition page, incorrect work boundary, or invalidated source/reading audit changes this coverage evidence.",
      "tracker_close_criterion": "Close only after these audited corpus bytes are in a tagged release; name that tag in the closing comment."
     },
@@ -16261,7 +16329,7 @@
     },
     "complete": true,
     "publication": {
-     "declared_release": "corpus-2026-12-04",
+     "declared_release": "corpus-2026-12-19",
      "reopen_when": "A newly identified surviving Greek source, missing edition page, incorrect work boundary, or invalidated source/reading audit changes this coverage evidence.",
      "tracker_close_criterion": "Close only after these audited corpus bytes are in a tagged release; name that tag in the closing comment."
     },
@@ -16366,7 +16434,7 @@
     },
     "complete": true,
     "publication": {
-     "declared_release": "corpus-2026-12-04",
+     "declared_release": "corpus-2026-12-19",
      "reopen_when": "A newly identified surviving Greek source, missing edition page, incorrect work boundary, or invalidated source/reading audit changes this coverage evidence.",
      "tracker_close_criterion": "Close only after these audited corpus bytes are in a tagged release; name that tag in the closing comment."
     },
@@ -16461,7 +16529,7 @@
     ],
     "complete": true,
     "publication": {
-     "declared_release": "corpus-2026-12-04",
+     "declared_release": "corpus-2026-12-19",
      "reopen_when": "A newly identified surviving Greek source, missing edition page, incorrect work boundary, or invalidated source/reading audit changes this coverage evidence.",
      "tracker_close_criterion": "Close only after these audited corpus bytes are in a tagged release; name that tag in the closing comment."
     },
