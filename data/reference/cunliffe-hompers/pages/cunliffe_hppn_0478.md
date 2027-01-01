@@ -1,0 +1,27 @@
+<pg>463</pg>
+<tab/>Δρύας². Father of Lycurgus¹ Z 130.
+<tab/>Δρύω T. S. Achilles T 455.
+<tab/>Δύμας¹. Father of Asius¹ and Hecabe II 718.
+<tab/>Δύμας² (ναυσικλειτός). Athene takes the form of his daughter in Nausicaa's dream § 22.
+<tab/>Δυναμένη. A Nereid Σ 43.
+<tab/>Δύσπαρις. See Lexicon.
+<tab/>Δωδωναῖος. Adj. fr. next. Of Zeus II 233.
+<tab/>Δωδώνη (δυσχείμερος). In Epeirus with an oracle of Zeus (but (B 750) the Thessalian Enienes and Peraebians are said to have dwelt about it). The prayer of Achilles to Zeus of Dodona II 234: its oak and Odysseus's consultation § 327, τ 296.
+<tab/>Δωριέες (τρυχάικες). In Odysseus's tale to Penelope one of the five divisions of the inhabitants of Crete τ 177.
+<tab/>Δώριον. A town of Pylos where the Muses took from Thamyris his power of song B 594.
+<tab/>Δωρίς. A Nereid Σ 45.
+<tab/>Δωτώ. A Nereid Σ 43.
+
+<tab/>Εἰδοθέη. Daughter of Proteus. Encounters Menelaus in Pharos δ 366, her advice to him 371, how he carried it out 431.
+<tab/>Εἰλείθυια. See Lexicon.
+<tab/>Εἰλέσιον. A Boeotian town B 499.
+<tab/>Εἰρέτρια. A town of Euboea B 537.
+<tab/>Ἐκάβη (ἡπιόδωρος). Daughter of Dymas¹, full sister of Asius¹ and wife of Priam (for her children see under Πρίαμος) Z 251; collects the aged women to pray to Athene Z 286, her gift to A. 288, 293; Z 451, II 718; vainly beseeches Hector to take refuge from Achilles X 79; X 234; she sees H.'s corpse being dragged away X 405, her lament 430; summoned by Priam Ω 193, she tries to dissuade him from going to the ships 200, she speeds him on his way 283; her lament over Hector's ransomed corpse Ω 747.
+<tab/>Ἐκαμήδη (εὐπλόκαμος). Daughter of Arsinoiis. Given to Nestor when Tenedos was sacked. Doing service in N.'s hut Λ 624, Ξ 6.
+<tab/>Ἐκτόρεος. Adj. fr. Ἐκτωρ. Of or pertaining to Hector B 416, K 46, Ω 276, 579.
+<tab/>Ἐκτορίδης. Patr. fr. next. Of Astyanax Z 401.
+<tab/>Ἐκτωρ (ἀνδροφόνος, βόην ἀγαλός, βροτολογυῶ ἴσος Ἄρηϊ, Διὶ μήτιν ἀτάλαντος, διίφιλος, διός, θοῦ ἀτάλαντος Ἄρηϊ, θρασύς, ἱππόδαμος, κλυτός, (μέγας) κορυθαίολος, κρατερὸς μῆστωρ φόβοιο, μεγάθυμος, μέγας, ὀβριμος, πελώριος, ποιμὴν λαῶν, φαίδιμος, φλογὶ εἴκελος ἀλκήν, χαλκοκορυθής). Patr. Πριαμίδης. Son of Priam and Hecabe and father of Astyanax. The leader of the Trojans B 816; reproaches Paris for shrinking from Menelaus Γ 38, proposes a duel between P. and M. 86; Sarpedon reproaches him for neglecting the allies E 471, he leads the fight 590, the wounded Sarpedon appeals to him in vain 684, he does much execution 703; Helenus¹ advises him to retire to the city and collect the aged women to pray to Athene Z 77, he goes 116, he encounters the Trojan wives 237, and his mother, whom he charges to collect the aged women 251, he proceeds to the house of Paris and reproaches him 313, his conversation with Helen 343, he proceeds to his own house but does not find Andromache there 370, he encounters her with Astyanax on his way back 392, their conversation 405, he leaves her 494, and encounters Paris returning also to the field 514, they join in the fight H 1; he proposes a duel between himself and a Greek champion H 67, Aias¹ meets him 206, the fight broken off by the heralds 279, H. and A. exchange arms 303; H. comes to attack Nestor Θ 87, who is rescued by Diomedes 99; H. urges the Trojans on Θ 173, and addresses his horses 185, he hems in the Greeks 213, disables Teucrus 320, drives the Greeks to the ships 337; after sunset summons an assembly Θ 485, advises his people to bivouac on the field 497; he induces Dolon to go as a scout to the ships K 303, 314; in the morning leads his people to the fight Λ 56, Zeus withdraws him 163, and sends Iris to advise him to refrain while Agamemnon is in the field 186, when A. is disabled leads his people on 284, is struck by Diomedes and retires 349, but with Cebriones renews the fight 521, M 40; his horses refuse the ditch M 50, on the advice of Poulydamas advances on foot 80, an unfavourable omen 200 does not deter him 231, 251, he leads an attack on the wall 438, and breaks down the gate with a stone 445; he leads the fight within the wall N 136, Ξ 388, Aias¹ disables him with a stone Ξ 409; Apollo sent by Zeus restores his strength and he renews the fight O 244, 262, lays hold of the ship of Protesilaus 704, and calls for fire 718; the ship set on fire Π 122; after he has retreated to the Scaean gate Apollo in the guise of Asius¹ urges him back to the fight Π 721, he gives the final blow to Patroclus 818, urged by Apollo in the guise of Mentes¹ he joins the fight round the corpse of P. P 75, he strips the corpse 122, 125, and assumes the armour 188, Apollo in the guise of Phoenops³ urges him on 582; the corpse is rescued by the Greeks Σ 231; he spurns the advice of Poulydamas to retire to the city Σ 285; on the advice of Apollo shrinks from Achilles Τ 379, but advances to meet him on seeing the wounded Polydorus¹ 419, Apollo snatches H. away 443; he awaits Achilles under the walls in spite of the entreaty of his father X 35, and of his mother 79, he flees before A. 136, Athene in the guise of Deiphobus beguiles him 226, Achilles wounds him fatally 326, his dying speech 356; A. drags his corpse to the ships X 395; he drags the corpse thrice daily round the grave-mound of Patroclus Ω 14; Priam bears the ransomed corpse to the city Ω 689, the lament of Andromache 725, of Hecabe 748, of Helen 762, the funeral 785; etc.
+<tab/>Ἔλασος T. S. Patroclus Π 696.
+<tab/>Ἔλατος¹ T. S. Agamemnon Z 33.
+<tab/>Ἔλατος². A suitor. S. Eumaeus χ 267.
+<tab/>Ἐλατρεύς. A Phaeacian θ 111, 129.

@@ -46,9 +46,9 @@ the flat export cannot.
 
 ## Scope: lexicon only
 
-Cunliffe's companion index of Homeric proper and place names is a separate, later
-work still under United States copyright (public domain only from 1 January 2027).
-It is deliberately not included in this public repository.
+Cunliffe's [Homeric Proper and Place Names](../cunliffe-hompers/) appeared
+separately in 1931. The independent transcription of that supplement keeps
+its printed readings distinct from the digital edition of the 1924 lexicon.
 
 ## License
 
